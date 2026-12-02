@@ -18,7 +18,8 @@ description: Editorial, brand, pricing and image rules for the Anime Radar Tokyo
 | value | cheap finds: prize figures (Banpresto, SEGA, FuRyu, Taito…) and other bargains at used/second-hand shops (Suruga-ya, Mandarake, Lashinbang, Book-Off…), price/quality comparisons | 30% |
 | discover | per-character item lists, rare/unknown merch, non-figure items | 30% |
 
-Series focus: ONE PIECE first, then Dragon Ball, Naruto, Hunter x Hunter, Jujutsu Kaisen, Demon Slayer, Pokémon, Bleach, other hits.
+Series grouping (new releases): one series per post ("New ONE PIECE figures", "New NARUTO figures"). Mixing series is OK only for headline main characters (Luffy, Naruto, Goku, Gon, Itadori, Tanjiro…) in a cross-series post. Side characters (e.g. Iruka) only appear inside their own series' post — never as filler in a mixed post.
+Series focus: ONE PIECE first (aim for at least one ONE PIECE post most days), then Dragon Ball, Naruto, Hunter x Hunter, Jujutsu Kaisen, Demon Slayer, Pokémon, Bleach, other hits.
 Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, interior goods, collabs — not figures only.
 
 ## Volume
@@ -68,8 +69,8 @@ Every post sets `format` + `facts` in its JSON (render.py draws a stamp and a ke
 
 ## Output = Reel
 - Every post is published as an Instagram Reel: `python reel.py <post.json> media/<date>/post-<n>.mp4 --still media/<date>/post-<n>.png`
-  (8 s seamless loop, 1080x1920: products float + light sweep, always fully readable). Keep the PNG too.
-- Buffer: video asset = the mp4 raw URL, metadata.instagram {type: reel, shouldShareToFeed: true}.
+  (3 s seamless loop, native 1080x1920 layout clear of the Reels UI: products float + light sweep, always fully readable). Keep the PNG too.
+- Buffer: video asset = the mp4 raw URL, metadata.instagram {type: reel, shouldShareToFeed: true}, schedulingType **notification** (the owner publishes from the Instagram app so trending audio can be added).
 
 ## Design
 - render.py templates only (Tokyo night neon: navy background, pink=drops, cyan=value, yellow=discover).

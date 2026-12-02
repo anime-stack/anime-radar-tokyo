@@ -256,7 +256,7 @@ def glass_panel(im, box, radius=22, frost=0.10, border_alpha=70):
     im.paste(b, (x0, y0), b)
 
 
-def render(post, out, collect=None):
+def render(post, out, collect=None, canvas="feed"):
     """collect: optional list; when given, products are NOT drawn but appended as
     (layer, shadow_alpha, (px, py), panel_box) for animation (reel.py)."""
     validate(post)
@@ -268,34 +268,58 @@ def render(post, out, collect=None):
     if fmt == "budget":
         items.sort(key=lambda it: yen_value(it.get("price")) or 10**9)
 
-    im = Image.new("RGB", (W, H), NIGHT)
-    blobs = Image.new("RGB", (W, H), NIGHT)
+    reel = canvas == "reel"
+    W_, H_ = (1080, 1920) if reel else (W, H)
+    ML, MR = (48, 96) if reel else (48, 48)      # reel: keep clear of the right-hand Reels buttons
+    Y0 = 210 if reel else 0                       # reel: below the Reels top bar
+    ys = H_ / H
+    im = Image.new("RGB", (W_, H_), NIGHT)
+    blobs = Image.new("RGB", (W_, H_), NIGHT)
     bd = ImageDraw.Draw(blobs)
     for (cx, cy, r, col) in [(180, 560, 330, acc), (930, 900, 360, (110, 60, 220)),
                              (300, 1200, 300, (0, 120, 200)), (900, 420, 260, (150, 40, 160))]:
+        cy = int(cy * ys)
         bd.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
     im = Image.blend(im, blobs.filter(ImageFilter.GaussianBlur(160)), 0.55)
     d = ImageDraw.Draw(im)
-    M = 48
+    M = ML
 
     # 1) stamp: what kind of news this is
     stamp = (post.get("stamp") or FORMATS.get(fmt, theme["label"])).upper()
     sf = font("display", 30)
     sw = tw(d, stamp, sf)
-    d.rounded_rectangle([M, 36, M + sw + 40, 88], radius=26, fill=acc)
-    d.text((M + 20, 62), stamp, font=sf, fill=NIGHT, anchor="lm")
+    d.rounded_rectangle([M, Y0 + 36, M + sw + 40, Y0 + 88], radius=26, fill=acc)
+    d.text((M + 20, Y0 + 62), stamp, font=sf, fill=NIGHT, anchor="lm")
     if post.get("kicker"):
-        d.text((M + sw + 60, 62), post["kicker"].upper(), font=font("semi", 26), fill=SOFT, anchor="lm")
+        kf = font("semi", 26)
+        k = post["kicker"].upper()
+        while tw(d, k, kf) > W_ - MR - (M + sw + 60) and kf.size > 16:
+            kf = font("semi", kf.size - 2)
+        d.text((M + sw + 60, Y0 + 62), k, font=kf, fill=SOFT, anchor="lm")
     # 2) title
     title = post["title"].upper()
-    tf = fit_one_line(d, title, "display", W - 2 * M, 78, 48)
-    im = neon_text(im, (M, 150), title, tf, acc)
+    title_h = 0
+    if reel:  # up to two big lines
+        size = 92
+        while True:
+            tf = font("display", size)
+            lines = wrap_two_lines(d, title, tf, W_ - M - MR)
+            if not lines[-1].endswith("…") or size <= 52:
+                break
+            size -= 4
+        for i, line in enumerate(lines):
+            im = neon_text(im, (M, Y0 + 150 + i * (tf.size + 8)), line, tf, acc)
+        title_h = (len(lines) - 1) * (tf.size + 8) + max(0, tf.size - 78)
+    else:
+        tf = fit_one_line(d, title, "display", W_ - M - MR, 78, 48)
+        im = neon_text(im, (M, 150), title, tf, acc)
     d = ImageDraw.Draw(im)
+    Y1 = Y0 + title_h
     # 3) key facts strip
     facts = post.get("facts", [])[:4]
-    top = 222
+    top = Y1 + 222
     if facts:
-        bar = (M, 204, W - M, 290)
+        bar = (M, Y1 + 204, W_ - MR, Y1 + 290)
         glass_panel(im, bar, radius=20, frost=0.08, border_alpha=60)
         d = ImageDraw.Draw(im)
         seg = (bar[2] - bar[0]) / len(facts)
@@ -310,13 +334,13 @@ def render(post, out, collect=None):
             while tw(d, v, vff) > seg - 36 and vff.size > 18:
                 vff = font("display", vff.size - 2)
             d.text((cx, bar[1] + 60), v, font=vff, fill=(255, 255, 255), anchor="lm")
-        top = 306
+        top = Y1 + 306
 
     # 4) grid
     cols, rows = LAYOUTS[len(items)]
     gap = 16
-    bottom = H - 96
-    cw = (W - 2 * M - gap * (cols - 1)) // cols
+    bottom = (H_ - 330) if reel else (H_ - 96)
+    cw = (W_ - M - MR - gap * (cols - 1)) // cols
     ch = (bottom - top - gap * (rows - 1)) // rows
     side = cols == 2 and rows == 3
     price_f = font("display", 46 if cols == 2 else 34)
@@ -406,14 +430,14 @@ def render(post, out, collect=None):
     if credits:
         line = "Images: " + ", ".join(credits)
         cf = font("reg", 16)
-        while tw(d, line, cf) > W - 2 * M and len(line) > 10:
+        while tw(d, line, cf) > W_ - M - MR and len(line) > 10:
             line = line[:-2]
-        d.text((M, H - 80), line, font=cf, fill=SOFT, anchor="lm")
+        d.text((M, bottom + 28), line, font=cf, fill=SOFT, anchor="lm")
     foot = post.get("footer", "")
     if fx:
         foot += f" · USD ≈ at ¥{fx['jpy_per_usd']}/$"
-    d.text((M, H - 48), foot, font=font("reg", 20), fill=SOFT, anchor="lm")
-    d.text((W - M, H - 48), HANDLE, font=font("bold", 22), fill=acc, anchor="rm")
+    d.text((M, bottom + 60), foot, font=font("reg", 20), fill=SOFT, anchor="lm")
+    d.text((W_ - MR, bottom + 60), HANDLE, font=font("bold", 22), fill=acc, anchor="rm")
 
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
