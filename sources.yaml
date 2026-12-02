@@ -1,0 +1,47 @@
+# Where the daily run looks for products. Add/remove freely.
+# image_license: what to record when using images from this source.
+makers:
+  - name: Good Smile Company
+    urls: [https://www.goodsmile.com/en/]
+    image_license: official
+    credit: Good Smile Company
+  - name: Tamashii Nations (Bandai Spirits)
+    urls: [https://tamashiiweb.com/?wovn=en]
+    image_license: official
+    credit: TAMASHII NATIONS
+  - name: Kotobukiya
+    urls: [https://www.kotobukiya.co.jp/en/]
+    image_license: official
+    credit: Kotobukiya
+  - name: Ichiban Kuji (Bandai Spirits)
+    urls: [https://1kuji.com/]
+    image_license: official
+    credit: BANDAI SPIRITS
+  - name: Banpresto prizes (Bandai Spirits)
+    urls: [https://bsp-prize.jp/]
+    image_license: official
+    credit: BANDAI SPIRITS
+  - name: SEGA Prize
+    urls: [https://segaplaza.jp/]
+    image_license: official
+    credit: SEGA
+  - name: FuRyu
+    urls: [https://charahiroba.com/]
+    image_license: official
+    credit: FuRyu
+  - name: MegaHouse
+    urls: [https://www.megahobby.jp/]
+    image_license: official
+    credit: MegaHouse
+retailers:   # overseas prices, preorder status, restocks
+  - name: AmiAmi
+    urls: [https://www.amiami.com/eng/]
+    image_license: retailer
+    credit: AmiAmi
+  - name: Crunchyroll Store
+    urls: [https://store.crunchyroll.com/]
+    image_license: retailer
+    credit: Crunchyroll Store
+reference_only:   # research only, never use images
+  - name: MyFigureCollection
+    urls: [https://myfigurecollection.net/]

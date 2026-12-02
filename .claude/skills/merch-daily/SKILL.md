@@ -1,0 +1,49 @@
+---
+name: merch-daily
+description: Daily run for Anime Radar Tokyo — plan, research, render, review and save Instagram posts as Buffer drafts. Use when asked to make today's posts.
+---
+
+# Daily run
+
+Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never publish — drafts only.
+
+## 0. Setup
+- `pip install pillow` only if `python -c "import PIL"` fails.
+- Today = date in Asia/Tokyo. Make `work/` (git-ignored) and `media/<today>/`.
+
+## 1. Plan (target: N posts, default 3)
+- `python ledger.py recent 14` and `python ledger.py mix 10` → pick pillars to move toward 40/30/30.
+- Pick N themes, each = pillar + series (+ angle). No series + pillar repeated back to back.
+- Read `sources.yaml` for where to look.
+
+## 2. Research each theme
+- Find 4, 6 or 9 real products. For each: name, maker, price + type, release month, source_url, image URL, image_license, credit.
+- `python ledger.py check-product <product_id>` → skip DUPLICATE (product_id = maker-slug + official product code/JAN, or maker-slug + url slug).
+- Download images to `work/` with curl (`curl -L --max-time 30 -o work/x.jpg URL`). Skip a product if the download fails or is < 200px.
+- If a theme can't reach 4 verified products → swap to a backup theme from another pillar. Never guess data.
+
+## 3. Render
+- Write `work/post-<n>.json` (schema in render.py), run `python render.py work/post-<n>.json media/<today>/post-<n>.png`.
+- Exit 2 (QA_FAIL) → fix the data or drop/swap products, re-run. Never draft a failed render.
+- Open the PNG (Read tool) and check: text not cut, prices visible, images not broken, title matches content.
+
+## 4. Caption
+- Follow caption style in merch-rules. Check spelling, prices and names against your research notes.
+
+## 5. Publish images (public URLs)
+- `git add media/<today> ledger && git commit -m "posts <today>"` then push to `main`
+  (`git push origin HEAD:main`). Images must be on main so the URL stays valid until Buffer publishes.
+- URL = `https://raw.githubusercontent.com/anime-stack/anime-radar-tokyo/main/media/<today>/post-<n>.png`
+- Confirm each URL returns HTTP 200 (`curl -sI URL | head -1`) before drafting.
+
+## 6. Buffer drafts (Buffer connector)
+- Organization "My organization", channel anime.radar.tokyo, channelId `6b100ac38541f09ecb1b866c`.
+- `create_post`: saveToDraft true, schedulingType automatic, metadata.instagram {type: post, shouldShareToFeed: true},
+  assets = [{image: {url, metadata: {altText}}}] (several images = carousel), text = caption.
+- On 429: wait retryAfter, retry once. On other errors: note it, continue with the next post.
+
+## 7. Record + report
+- For each product used: `python ledger.py add-product '<json>'`.
+- For each post: `python ledger.py add-post '<json>'` with buffer_post_id and status (drafted / failed).
+- Write `reports/<today>.md`: posts made (title, pillar, products, Buffer id), skipped items and why, anything needing the owner's check.
+- Commit and push ledger + report to `main`.

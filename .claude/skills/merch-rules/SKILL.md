@@ -1,0 +1,53 @@
+---
+name: merch-rules
+description: Editorial, brand, pricing and image rules for the Anime Radar Tokyo Instagram account. Read before planning, writing or reviewing any post.
+---
+
+# Anime Radar Tokyo — rules
+
+## Account
+- Instagram @anime.radar.tokyo — "Anime merch radar, tuned to Japan". English only.
+- Audience: overseas anime fans who buy merch but don't check makers/stores daily (light buyers + collectors).
+- Goal now: followers who will later buy from our own EC. No selling, no affiliate links yet.
+- Promise: Discover more. Collect smarter. Never miss a drop.
+
+## Pillars (initial target mix, adjust from results)
+| pillar | content | target |
+|---|---|---|
+| drops | new releases, preorders, restocks | 40% |
+| value | budget picks, price/quality comparisons | 30% |
+| discover | per-character item lists, rare/unknown merch, non-figure items | 30% |
+
+Series focus: ONE PIECE first, then Dragon Ball, Naruto, Hunter x Hunter, Jujutsu Kaisen, Demon Slayer, Pokémon, Bleach, other hits.
+Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, interior goods, collabs — not figures only.
+
+## Volume
+- 3–5 posts per day while growing. Never pad with weak posts: fewer good posts beats a filler post.
+- Never repeat a product within 30 days (except a restock post). Avoid the same series + pillar twice in a row.
+
+## Facts and prices — no guessing
+- Every product needs: exact official name, maker, price, release month, source_url. Missing any → drop the product.
+- Cross-check price and release date against a second source when possible; if they disagree, use the manufacturer and note it.
+- Label price type on the image footer: "JP retail, tax incl." or "US store price". Never mix JP and overseas prices in one grid unless labelled per item.
+- Prices exclude shipping/tax unless stated. Record price_checked date.
+- Never invent products, never use AI-generated product images.
+
+## Images
+- Allowed image_license values: own-photo, press-permitted, licensed-api, official (maker image), retailer (store image).
+- official / retailer require `credit` (e.g. "Good Smile Company", "AmiAmi"). Credit appears on the image and in the caption.
+- Not allowed: fan photos, MyFigureCollection user photos, watermarked images, AI images.
+- If a rights holder asks for removal → delete the post immediately and log it in ledger/posts.csv notes.
+
+## Caption style
+- Line 1: hook that matches the image title (e.g. "6 new One Piece figures dropping in March 👀").
+- Short bullet list: number · name · price · release.
+- Call to action: save / share / "which one are you getting?".
+- Credit line: "Images: <credits>. Prices: <type>, checked <date>."
+- "Fan-run · not affiliated with any brand." is in the bio; do not repeat it every post.
+- 8–12 hashtags: base set + series/character tags.
+  Base: #animemerch #animefigures #figurecollector #animecollection #japanmerch #animegoods #figurecollection #otaku
+- Max 2,200 characters. No links in captions.
+
+## Design
+- render.py templates only (Tokyo night neon: navy background, pink=drops, cyan=value, yellow=discover).
+- 4, 6 or 9 items per image. Carousel: cover image first, then detail images (max 10).
