@@ -1,7 +1,8 @@
 """Ledger helper: duplicate checks and record keeping (CSV, no external services).
 
 Commands:
-  python ledger.py check-product <product_id>          -> OK / DUPLICATE (posted within 30 days)
+  python ledger.py check-product <product_id> <format> -> OK / DUPLICATE (same product in same format within 7 days)
+  python ledger.py check-combo "<id1>|<id2>|..."        -> OK / DUPLICATE (exact same product set posted before)
   python ledger.py recent [days]                        -> recent posts (pillar, series, title)
   python ledger.py mix [n]                              -> pillar counts in the last n posts
   python ledger.py add-product '<json>'                 -> append to ledger/products.csv
@@ -23,10 +24,10 @@ PRODUCT_FIELDS = [
     "image_url", "source_url", "image_license", "credit",
 ]
 POST_FIELDS = [
-    "post_id", "created", "pillar", "series", "title", "product_ids",
+    "post_id", "created", "pillar", "format", "series", "title", "product_ids",
     "image_urls", "buffer_post_id", "status", "notes",
 ]
-PRODUCT_COOLDOWN_DAYS = 30
+PRODUCT_COOLDOWN_DAYS = 7   # per product + format; reuse in a different format/angle is fine
 
 
 def _read(path):
@@ -45,7 +46,7 @@ def _append(path, fields, row):
         w.writerow({k: row.get(k, "") for k in fields})
 
 
-def posted_product_ids(days):
+def posted_product_ids(days, fmt=None):
     cutoff = date.today() - timedelta(days=days)
     ids = set()
     for p in _read(POSTS):
@@ -53,7 +54,7 @@ def posted_product_ids(days):
             d = datetime.fromisoformat(p["created"]).date()
         except ValueError:
             continue
-        if d >= cutoff:
+        if d >= cutoff and (fmt is None or p.get("format", "") == fmt):
             ids.update(x for x in p["product_ids"].split("|") if x)
     return ids
 
@@ -62,7 +63,12 @@ def main(argv):
     cmd = argv[1] if len(argv) > 1 else ""
     if cmd == "check-product":
         pid = argv[2]
-        print("DUPLICATE" if pid in posted_product_ids(PRODUCT_COOLDOWN_DAYS) else "OK")
+        fmt = argv[3] if len(argv) > 3 else None
+        print("DUPLICATE" if pid in posted_product_ids(PRODUCT_COOLDOWN_DAYS, fmt) else "OK")
+    elif cmd == "check-combo":
+        combo = frozenset(x for x in argv[2].split("|") if x)
+        seen = any(frozenset(x for x in p["product_ids"].split("|") if x) == combo for p in _read(POSTS))
+        print("DUPLICATE" if seen else "OK")
     elif cmd == "recent":
         days = int(argv[2]) if len(argv) > 2 else 14
         cutoff = date.today() - timedelta(days=days)

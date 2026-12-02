@@ -22,9 +22,14 @@ Series grouping (new releases): one series per post ("New ONE PIECE figures", "N
 Series focus: ONE PIECE first (aim for at least one ONE PIECE post most days), then Dragon Ball, Naruto, Hunter x Hunter, Jujutsu Kaisen, Demon Slayer, Pokémon, Bleach, other hits.
 Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, interior goods, collabs — not figures only.
 
-## Volume
-- 3–5 posts per day while growing. Never pad with weak posts: fewer good posts beats a filler post.
-- Never repeat a product within 30 days (except a restock post). Avoid the same series + pillar twice in a row.
+## Volume and angles
+- 10 posts per day (one daily batch). Quality still first: a weak post is replaced by a new angle, not padded.
+- The same product may appear again under a different angle. Angles to rotate:
+  new releases by series · character collections ("every Luffy figure") · price tiers ("under $30") ·
+  high vs low ("$25 vs $150", same character) · this month's releases calendar · Ichiban Kuji prize breakdown ·
+  restocks · used/prize bargains · "which would you buy?" comparisons.
+- Reuse rules: same product + same format at most once per 7 days (`ledger.py check-product <id> <format>`);
+  never repeat an exact product set (`ledger.py check-combo`). Avoid the same series + format back to back.
 
 ## Facts and prices — no guessing
 - Every product needs: exact official name, maker, price, release month, source_url. Missing any → drop the product.
@@ -70,7 +75,7 @@ Every post sets `format` + `facts` in its JSON (render.py draws a stamp and a ke
 ## Output = Reel
 - Every post is published as an Instagram Reel: `python reel.py <post.json> media/<date>/post-<n>.mp4 --still media/<date>/post-<n>.png`
   (3 s seamless loop, native 1080x1920 layout clear of the Reels UI: products float + light sweep, always fully readable). Keep the PNG too.
-- Buffer: video asset = the mp4 raw URL, metadata.instagram {type: reel, shouldShareToFeed: true}, schedulingType **notification** (the owner publishes from the Instagram app so trending audio can be added).
+- Buffer: video asset = the mp4 raw URL, metadata.instagram {type: reel, shouldShareToFeed: true}, schedulingType per slot: overnight posts automatic, morning posts notification (owner adds trending audio in the Instagram app) — see merch-daily step 6.
 
 ## Design
 - render.py templates only (Tokyo night neon: navy background, pink=drops, cyan=value, yellow=discover).

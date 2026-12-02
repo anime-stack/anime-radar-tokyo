@@ -14,14 +14,14 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 - Try `python -m pip install "rembg[cpu]"` for AI background removal (optional; render.py falls back to plain-background removal if it fails).
 - Today = date in Asia/Tokyo. Make `work/` (git-ignored) and `media/<today>/`.
 
-## 1. Plan (target: N posts, default 3)
+## 1. Plan (target: N posts, default 10)
 - `python ledger.py recent 14` and `python ledger.py mix 10` → pick pillars to move toward 40/30/30.
 - Pick N themes, each = pillar + format + series (+ angle) — see Post formats in merch-rules. No series + pillar repeated back to back.
 - Read `sources.yaml` for where to look.
 
 ## 2. Research each theme
 - Find 4 or 6 real products (9 only for an overview post — see merch-rules Design). For each: name, maker, price + type, release month, source_url, image URL, image_license, credit.
-- `python ledger.py check-product <product_id>` → skip DUPLICATE (product_id = maker-slug + official product code/JAN, or maker-slug + url slug).
+- `python ledger.py check-product <product_id> <format>` → skip DUPLICATE; `python ledger.py check-combo "id1|id2|..."` before rendering (product_id = maker-slug + official product code/JAN, or maker-slug + url slug).
 - Download images to `work/` with curl (`curl -L --max-time 30 -o work/x.jpg URL`). Skip a product if the download fails or is < 200px.
 - If a theme can't reach 4 verified products → swap to a backup theme from another pillar. Never guess data.
 
@@ -43,8 +43,13 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 - Confirm each URL returns HTTP 200 (`curl -sI URL | head -1`) before drafting.
 
 ## 6. Buffer drafts (Buffer connector)
+- Drafts only — the owner checks every post and schedules it himself. Never schedule or publish.
+- Order and slots (JST, next day). Posts 1–5 = overnight, auto-publish → schedulingType **automatic**.
+  Posts 6–10 = morning, owner adds audio → schedulingType **notification**.
+  Suggested slots: 1) 02:00 2) 03:10 3) 04:20 4) 05:30 5) 06:40 6) 08:00 7) 09:10 8) 10:20 9) 11:30 10) 12:40.
+  Put the strongest posts in the US-evening slots (6–10). Create the drafts in slot order.
 - Organization "My organization", channel anime.radar.tokyo, channelId `6b100ac38541f09ecb1b866c`.
-- `create_post`: saveToDraft true, schedulingType notification (owner adds audio in the Instagram app), metadata.instagram {type: reel, shouldShareToFeed: true},
+- `create_post`: saveToDraft true, schedulingType per slot (above), metadata.instagram {type: reel, shouldShareToFeed: true},
   assets = [{video: {url: <mp4 raw URL>, metadata: {thumbnailOffset: 0}}}], text = caption.
   Image fallback only if the reel failed: type post + [{image: {url: <png URL>, metadata: {altText}}}].
 - On 429: wait retryAfter, retry once. On other errors: note it, continue with the next post.
@@ -52,5 +57,5 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 ## 7. Record + report
 - For each product used: `python ledger.py add-product '<json>'`.
 - For each post: `python ledger.py add-post '<json>'` with buffer_post_id and status (drafted / failed).
-- Write `reports/<today>.md`: posts made (title, pillar, products, Buffer id), skipped items and why, anything needing the owner's check.
+- Write `reports/<today>.md`: a schedule table first (slot time, auto/notification, title, Buffer id) so the owner can schedule quickly, then posts made (title, pillar, format, products), skipped items and why, anything needing the owner's check.
 - Commit and push ledger + report to `main`.
