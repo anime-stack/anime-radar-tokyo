@@ -10,8 +10,8 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 ## 0. Setup
 - Network pre-check first: `for u in https://www.goodsmile.com/en/ https://www.amiami.com/eng/ https://raw.githubusercontent.com/anime-stack/anime-radar-tokyo/main/README.md; do curl -s -o /dev/null -w "%{http_code} $u\n" --max-time 15 "$u"; done`.
   If raw.githubusercontent.com or all image hosts fail (000/403), stop: write the report (which hosts failed) and push it. Don't research.
-- `pip install pillow` only if `python -c "import PIL"` fails.
-- Try `pip install "rembg[cpu]"` for AI background removal (optional; render.py falls back to plain-background removal if it fails).
+- `python -m pip install pillow` only if `python -c "import PIL"` fails (always use `python -m pip`; plain pip may point at another Python).
+- Try `python -m pip install "rembg[cpu]"` for AI background removal (optional; render.py falls back to plain-background removal if it fails).
 - Today = date in Asia/Tokyo. Make `work/` (git-ignored) and `media/<today>/`.
 
 ## 1. Plan (target: N posts, default 3)

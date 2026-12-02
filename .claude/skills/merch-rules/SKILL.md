@@ -56,4 +56,5 @@ Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, in
   More than 6 products to show → carousel of several 4/6 images instead of one crowded image.
 - No per-item dates. Put the shared timing in the kicker ("March 2027 preorders"). Use the optional per-item
   `badge` only when it matters for that item (e.g. "Restock", "Limited", "Mar 2027" when items differ).
+- When every item has the same price (e.g. Ichiban Kuji ¥850 per draw), put the price once in the kicker/title and use the item's price field for what differs (prize letter, size), not the same price six times.
 - Prefer product images on a plain white/light background (maker studio shots) so the cut-out is clean.
