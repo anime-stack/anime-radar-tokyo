@@ -44,8 +44,9 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 
 ## 6. Buffer drafts (Buffer connector)
 - Organization "My organization", channel anime.radar.tokyo, channelId `6b100ac38541f09ecb1b866c`.
-- `create_post`: saveToDraft true, schedulingType notification (owner adds audio in the Instagram app), metadata.instagram {type: post, shouldShareToFeed: true},
-  assets = [{image: {url, metadata: {altText}}}] (several images = carousel), text = caption.
+- `create_post`: saveToDraft true, schedulingType notification (owner adds audio in the Instagram app), metadata.instagram {type: reel, shouldShareToFeed: true},
+  assets = [{video: {url: <mp4 raw URL>, metadata: {thumbnailOffset: 0}}}], text = caption.
+  Image fallback only if the reel failed: type post + [{image: {url: <png URL>, metadata: {altText}}}].
 - On 429: wait retryAfter, retry once. On other errors: note it, continue with the next post.
 
 ## 7. Record + report
