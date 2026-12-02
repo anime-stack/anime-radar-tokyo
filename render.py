@@ -256,7 +256,9 @@ def glass_panel(im, box, radius=22, frost=0.10, border_alpha=70):
     im.paste(b, (x0, y0), b)
 
 
-def render(post, out):
+def render(post, out, collect=None):
+    """collect: optional list; when given, products are NOT drawn but appended as
+    (layer, shadow_alpha, (px, py), panel_box) for animation (reel.py)."""
     validate(post)
     theme = THEMES[post["pillar"]]
     acc = theme["accent"]
@@ -339,10 +341,13 @@ def render(post, out):
         layer, cut = product_layer(it["image"], iw, ih)
         px = ix + (iw - layer.width) // 2
         py = iy + (ih - layer.height) // 2 if side else iy + ih - layer.height
-        if cut:
-            sh = layer.getchannel("A").point(lambda v: v // 2).filter(ImageFilter.GaussianBlur(8))
-            im.paste(Image.new("RGB", layer.size, (0, 0, 0)), (px + 6, py + 8), sh)
-        im.paste(layer, (px, py), layer)
+        sh = layer.getchannel("A").point(lambda v: v // 2).filter(ImageFilter.GaussianBlur(8)) if cut else None
+        if collect is not None:
+            collect.append((layer, sh, (px, py), (x, y, x + cw, y + ch)))
+        else:
+            if sh is not None:
+                im.paste(Image.new("RGB", layer.size, (0, 0, 0)), (px + 6, py + 8), sh)
+            im.paste(layer, (px, py), layer)
         d = ImageDraw.Draw(im)
 
         if fmt == "kuji" and it.get("prize"):

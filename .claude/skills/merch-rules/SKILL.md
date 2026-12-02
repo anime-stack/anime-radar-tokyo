@@ -15,7 +15,7 @@ description: Editorial, brand, pricing and image rules for the Anime Radar Tokyo
 | pillar | content | target |
 |---|---|---|
 | drops | new releases, preorders, restocks | 40% |
-| value | budget picks, price/quality comparisons | 30% |
+| value | cheap finds: prize figures (Banpresto, SEGA, FuRyu, Taito…) and other bargains at used/second-hand shops (Suruga-ya, Mandarake, Lashinbang, Book-Off…), price/quality comparisons | 30% |
 | discover | per-character item lists, rare/unknown merch, non-figure items | 30% |
 
 Series focus: ONE PIECE first, then Dragon Ball, Naruto, Hunter x Hunter, Jujutsu Kaisen, Demon Slayer, Pokémon, Bleach, other hits.
@@ -56,13 +56,20 @@ Every post sets `format` + `facts` in its JSON (render.py draws a stamp and a ke
 | preorder | PREORDERS OPEN | preorders open now | Deadline, Release, Price |
 | kuji | ICHIBAN KUJI | Ichiban Kuji news | Starts, Price (per draw), Where, Prizes |
 | restock | BACK IN STOCK | restocks / re-releases | Release, Price, Where |
-| budget | e.g. "ALL UNDER ¥5,000" | value picks | Price range, Size/line, Release |
+| budget | e.g. "ALL UNDER ¥3,000" | used/second-hand bargains, mostly prize figures — NOT new releases | Price range (used), Shop, Type (prize figure) |
 | list | COLLECTION | character / series overviews | Items, Price range, Lines |
 - `stamp` = plain words saying what happened. `kicker` = short context ("Just announced", "MegaHouse Look Up").
 - kuji items: `prize` (A, B… or "Last One"), `label` (character), `sub` (line · size). No per-item price.
 - budget posts: items are auto-sorted cheapest first; add `fx: {"jpy_per_usd": <today's rate, rounded>, "date": "<YYYY-MM-DD>"}`
   from a quick rate lookup so each price shows "≈ $xx". Never guess the rate; omit fx if you can't look it up.
+- New releases always go to drops (lineup/preorder), even when they are cheap — say "all under ¥5,000" in the kicker instead.
+- Used prices: label as "Used price at <shop>, checked <date>" (footer) and use "from ¥…" when listings vary.
 - Only state facts you verified (don't write "PREORDERS OPEN" unless preorders are confirmed open).
+
+## Output = Reel
+- Every post is published as an Instagram Reel: `python reel.py <post.json> media/<date>/post-<n>.mp4 --still media/<date>/post-<n>.png`
+  (8 s seamless loop, 1080x1920: products float + light sweep, always fully readable). Keep the PNG too.
+- Buffer: video asset = the mp4 raw URL, metadata.instagram {type: reel, shouldShareToFeed: true}.
 
 ## Design
 - render.py templates only (Tokyo night neon: navy background, pink=drops, cyan=value, yellow=discover).

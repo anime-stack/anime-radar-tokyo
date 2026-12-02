@@ -29,7 +29,7 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 - Copy the downloaded product images to `media/<today>/src/` and write `media/<today>/post-<n>.json`
   (schema in render.py, image paths pointing into `media/<today>/src/`), so any post can be re-rendered later
   without re-downloading. Also save the caption as `media/<today>/post-<n>.txt`.
-- Run `python render.py media/<today>/post-<n>.json media/<today>/post-<n>.png`.
+- Run `python reel.py media/<today>/post-<n>.json media/<today>/post-<n>.mp4 --still media/<today>/post-<n>.png` (needs ffmpeg; if ffmpeg is missing, install it or fall back to an image post and say so in the report).
 - Exit 2 (QA_FAIL) → fix the data or drop/swap products, re-run. Never draft a failed render.
 - Open the PNG (Read tool) and check: text not cut, prices visible, cut-outs clean (no leftover background boxes or missing parts), title matches content. If a cut-out looks bad, pick a different image of that product (white-background shot) or drop it.
 
@@ -39,7 +39,7 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 ## 5. Publish images (public URLs)
 - `git add media/<today> ledger && git commit -m "posts <today>"` then push to `main`
   (`git push origin HEAD:main`). Images must be on main so the URL stays valid until Buffer publishes.
-- URL = `https://raw.githubusercontent.com/anime-stack/anime-radar-tokyo/main/media/<today>/post-<n>.png`
+- URL = `https://raw.githubusercontent.com/anime-stack/anime-radar-tokyo/main/media/<today>/post-<n>.mp4` (PNG URL only for the image fallback)
 - Confirm each URL returns HTTP 200 (`curl -sI URL | head -1`) before drafting.
 
 ## 6. Buffer drafts (Buffer connector)
