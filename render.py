@@ -109,7 +109,9 @@ def remove_background(img):
     try:
         from rembg import remove  # optional dependency
         out = remove(rgb)
-        a = out.getchannel("A")
+        # drop faint residual alpha so no ghost box/shadow of the studio background remains
+        a = out.getchannel("A").point(lambda v: 0 if v < 24 else v)
+        out.putalpha(a)
         if 0.05 < sum(a.point(lambda v: 255 if v > 128 else 0).histogram()[255:]) / (a.width * a.height) < 0.95:
             return out
     except Exception:

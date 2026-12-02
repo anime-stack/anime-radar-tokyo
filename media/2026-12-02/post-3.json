@@ -1,0 +1,74 @@
+{
+ "pillar": "discover",
+ "kicker": "Ichiban Kuji · March 2027",
+ "title": "Phantom Troupe Ichiban Kuji",
+ "items": [
+  {
+   "image": "media/2026-12-02/src/kuji-hxh12-a.webp",
+   "name": "Chrollo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "badge": "A Prize",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-02/src/kuji-hxh12-b.webp",
+   "name": "Nobunaga MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "badge": "B Prize",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-02/src/kuji-hxh12-c.webp",
+   "name": "Uvogin MASTERLISE EXTRA",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "badge": "C Prize",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-02/src/kuji-hxh12-d.webp",
+   "name": "Machi MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "badge": "D Prize",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-02/src/kuji-hxh12-e.webp",
+   "name": "Pakunoda MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "badge": "E Prize",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-02/src/kuji-hxh12-g.webp",
+   "name": "Hisoka MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "badge": "G Prize",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  }
+ ],
+ "footer": "JP price per draw, tax incl. · checked 2026-12-02"
+}

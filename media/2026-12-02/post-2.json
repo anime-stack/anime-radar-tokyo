@@ -1,0 +1,80 @@
+{
+ "pillar": "value",
+ "kicker": "Budget picks",
+ "title": "Look Up figures under ¥5,000",
+ "items": [
+  {
+   "image": "media/2026-12-02/src/megahouse-5876.jpg",
+   "name": "Shanks Childhood Ver. (ONE PIECE)",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://www.megahobby.jp/products/item/5876/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "full_name": "Look Up ONE PIECE Shanks Childhood Ver."
+  },
+  {
+   "image": "media/2026-12-02/src/megahouse-5875.jpg",
+   "name": "Buggy Childhood Ver. (ONE PIECE)",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://www.megahobby.jp/products/item/5875/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "full_name": "Look Up ONE PIECE Buggy Childhood Ver."
+  },
+  {
+   "image": "media/2026-12-02/src/megahouse-6226.jpg",
+   "name": "Nefeltari Vivi (ONE PIECE)",
+   "maker": "MegaHouse",
+   "price": "¥4,840",
+   "date": "2027-07",
+   "badge": "Jul 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6226/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "full_name": "Look Up ONE PIECE Nefeltari Vivi"
+  },
+  {
+   "image": "media/2026-12-02/src/megahouse-6228.jpg",
+   "name": "Kakashi Hatake ver.2 (NARUTO)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-07",
+   "badge": "Jul 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6228/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "full_name": "Look Up NARUTO Shippuden Kakashi Hatake ver.2"
+  },
+  {
+   "image": "media/2026-12-02/src/megahouse-6227.jpg",
+   "name": "Iruka Umino (NARUTO)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-07",
+   "badge": "Jul 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6227/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "full_name": "Look Up NARUTO Shippuden Iruka Umino"
+  },
+  {
+   "image": "media/2026-12-02/src/megahouse-5878.jpg",
+   "name": "Yu Nishinoya (Haikyu!!)",
+   "maker": "MegaHouse",
+   "price": "¥4,180",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://www.megahobby.jp/products/item/5878/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "full_name": "Look Up Haikyu!! Yu Nishinoya"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-02"
+}
