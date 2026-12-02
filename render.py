@@ -193,6 +193,14 @@ def render(post, out):
     theme = THEMES[post["pillar"]]
     acc = theme["accent"]
     im = Image.new("RGB", (W, H), NIGHT)
+    # soft colour blobs behind the glass panels
+    blobs = Image.new("RGB", (W, H), NIGHT)
+    bd = ImageDraw.Draw(blobs)
+    for (cx, cy, r, col) in [(180, 520, 330, acc), (930, 860, 360, (110, 60, 220)),
+                             (300, 1180, 300, (0, 120, 200)), (900, 380, 260, (150, 40, 160))]:
+        bd.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
+    blobs = blobs.filter(ImageFilter.GaussianBlur(160))
+    im = Image.blend(im, blobs, 0.55)
     d = ImageDraw.Draw(im)
     M = 48
 
@@ -225,7 +233,22 @@ def render(post, out):
         r, c = divmod(idx, cols)
         x = M + c * (cw + gap)
         y = top + r * (ch + gap)
-        d.rounded_rectangle([x, y, x + cw, y + ch], radius=20, fill=PANEL)
+        # glass panel: blurred backdrop + white frost + thin light border
+        box = (x, y, x + cw, y + ch)
+        frost = im.crop(box).filter(ImageFilter.GaussianBlur(24))
+        frost = Image.blend(frost, Image.new("RGB", frost.size, (255, 255, 255)), 0.10)
+        rmask = Image.new("L", (cw, ch), 0)
+        ImageDraw.Draw(rmask).rounded_rectangle([0, 0, cw - 1, ch - 1], radius=22, fill=255)
+        im.paste(frost, box[:2], rmask)
+        hl = Image.new("L", (cw, ch), 0)   # top highlight
+        ImageDraw.Draw(hl).rounded_rectangle([0, 0, cw - 1, ch // 2], radius=22, fill=22)
+        hl = Image.composite(hl, Image.new("L", (cw, ch), 0), rmask).filter(ImageFilter.GaussianBlur(6))
+        im.paste(Image.new("RGB", (cw, ch), (255, 255, 255)), box[:2], hl)
+        border = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        ImageDraw.Draw(border).rounded_rectangle([0, 0, cw - 1, ch - 1], radius=22,
+                                                 outline=(255, 255, 255, 70), width=2)
+        im.paste(border, box[:2], border)
+        d = ImageDraw.Draw(im)
         pad = 14
         if side:
             iw, ih = int(cw * 0.56), ch - 2 * pad
@@ -236,13 +259,6 @@ def render(post, out):
             iw, ih = cw - 2 * pad, ch - text_h - pad
             ix, iy = x + pad, y + pad
             tx, tw_max = x + pad + 4, cw - 2 * pad - 8
-        # soft spotlight behind product
-        glow = Image.new("L", (iw, ih), 0)
-        ImageDraw.Draw(glow).ellipse([iw * 0.12, ih * 0.15, iw * 0.88, ih * 0.98], fill=110)
-        glow = glow.filter(ImageFilter.GaussianBlur(min(iw, ih) // 6))
-        tint = Image.new("RGB", (iw, ih), acc)
-        region = im.crop((ix, iy, ix + iw, iy + ih))
-        im.paste(Image.composite(tint, region, glow.point(lambda v: v // 3)), (ix, iy))
         layer, cut = product_layer(it["image"], iw, ih)
         px = ix + (iw - layer.width) // 2
         py = iy + (ih - layer.height) // 2 if side else iy + ih - layer.height
