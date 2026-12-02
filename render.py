@@ -117,17 +117,28 @@ def remove_background(img):
     except Exception:
         pass
     w, h = rgb.size
-    work = rgb.copy()
-    SENT = (255, 0, 254)
-    step = max(1, min(w, h) // 60)
-    seeds = [(x, 0) for x in range(0, w, step)] + [(x, h - 1) for x in range(0, w, step)] + \
-            [(0, y) for y in range(0, h, step)] + [(w - 1, y) for y in range(0, h, step)]
-    for s in seeds:
-        if work.getpixel(s) != SENT:
-            ImageDraw.floodfill(work, s, SENT, thresh=28)
-    bg = Image.new("RGB", (w, h), SENT)
-    diff = ImageChops.difference(work, bg).convert("L")
-    alpha = diff.point(lambda v: 255 if v > 8 else 0)
+    try:  # light, low-saturation studio background connected to the border (handles gradients)
+        import numpy as np
+        from scipy import ndimage
+        arr = np.asarray(rgb).astype("int16")
+        mx, mn = arr.max(axis=2), arr.min(axis=2)
+        cand = ((mx - mn) < 22) & (mx > 165)
+        lab, _ = ndimage.label(cand)
+        border = np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))
+        bgmask = np.isin(lab, border[border > 0])
+        bgmask = ndimage.binary_opening(bgmask, iterations=1)
+        alpha = Image.fromarray(np.where(bgmask, 0, 255).astype("uint8"))
+    except Exception:
+        work = rgb.copy()
+        SENT = (255, 0, 254)
+        step = max(1, min(w, h) // 60)
+        seeds = [(x, 0) for x in range(0, w, step)] + [(x, h - 1) for x in range(0, w, step)] + \
+                [(0, y) for y in range(0, h, step)] + [(w - 1, y) for y in range(0, h, step)]
+        for s in seeds:
+            if work.getpixel(s) != SENT:
+                ImageDraw.floodfill(work, s, SENT, thresh=28)
+        diff = ImageChops.difference(work, Image.new("RGB", (w, h), SENT)).convert("L")
+        alpha = diff.point(lambda v: 255 if v > 8 else 0)
     kept = alpha.histogram()[255] / (w * h)
     if not 0.05 < kept < 0.95:
         return None
@@ -137,11 +148,32 @@ def remove_background(img):
     return out
 
 
+def drop_specks(rgba, keep_ratio=0.04):
+    """Remove small islands (copyright lines, logos, dust) left after background removal."""
+    try:
+        import numpy as np
+        from scipy import ndimage
+    except Exception:
+        return rgba
+    a = np.array(rgba.getchannel("A"))
+    lab, n = ndimage.label(a > 40)
+    if n <= 1:
+        return rgba
+    sizes = ndimage.sum(np.ones_like(a), lab, range(1, n + 1))
+    keep = np.isin(lab, [i + 1 for i, s in enumerate(sizes) if s >= sizes.max() * keep_ratio])
+    keep = ndimage.binary_dilation(keep, iterations=3)
+    a = np.where(keep, a, 0).astype("uint8")
+    out = rgba.copy()
+    out.putalpha(Image.fromarray(a))
+    return out
+
+
 def product_layer(path, w, h):
     """Cut-out product scaled to fit w x h (RGBA). Falls back to a rounded photo."""
     src = Image.open(path)
     cut = remove_background(src)
     if cut is not None:
+        cut = drop_specks(cut)
         bbox = cut.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
         if bbox:
             cut = cut.crop(bbox)
@@ -165,7 +197,8 @@ def validate(post):
     if n == 9 and post.get("purpose") != "overview":
         raise QAError("9 items is only for overview posts (set purpose: overview); use 4 or 6 to showcase products")
     for i, it in enumerate(post["items"]):
-        for k in ("image", "name", "price", "source_url", "image_license"):
+        need = ("image", "name", "source_url", "image_license") + (("prize",) if post.get("format") == "kuji" else ("price",))
+        for k in need:
             if not it.get(k):
                 raise QAError(f"item {i}: missing {k}")
         if it["image_license"] not in ALLOWED_LICENSES:
@@ -190,66 +223,108 @@ def neon_text(base, xy, text, fnt, color, anchor="lm", glow=14):
     return out
 
 
+FORMATS = {   # format -> default stamp text
+    "lineup": "NEW LINEUP",
+    "preorder": "PREORDERS OPEN",
+    "kuji": "ICHIBAN KUJI",
+    "restock": "BACK IN STOCK",
+    "budget": "BUDGET PICKS",
+    "list": "COLLECTION",
+}
+
+
+def yen_value(price):
+    digits = "".join(ch for ch in str(price).split("/")[0] if ch.isdigit())
+    return int(digits) if digits and "¥" in str(price) else None
+
+
+def glass_panel(im, box, radius=22, frost=0.10, border_alpha=70):
+    x0, y0, x1, y1 = box
+    w, h = x1 - x0, y1 - y0
+    f = im.crop(box).filter(ImageFilter.GaussianBlur(24))
+    f = Image.blend(f, Image.new("RGB", f.size, (255, 255, 255)), frost)
+    m = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], radius=radius, fill=255)
+    im.paste(f, (x0, y0), m)
+    hl = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(hl).rounded_rectangle([0, 0, w - 1, h // 2], radius=radius, fill=22)
+    hl = Image.composite(hl, Image.new("L", (w, h), 0), m).filter(ImageFilter.GaussianBlur(6))
+    im.paste(Image.new("RGB", (w, h), (255, 255, 255)), (x0, y0), hl)
+    b = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(b).rounded_rectangle([0, 0, w - 1, h - 1], radius=radius,
+                                        outline=(255, 255, 255, border_alpha), width=2)
+    im.paste(b, (x0, y0), b)
+
+
 def render(post, out):
     validate(post)
     theme = THEMES[post["pillar"]]
     acc = theme["accent"]
+    fmt = post.get("format", "lineup")
+    items = list(post["items"])
+    fx = post.get("fx")  # {"jpy_per_usd": 157, "date": "2026-12-02"}
+    if fmt == "budget":
+        items.sort(key=lambda it: yen_value(it.get("price")) or 10**9)
+
     im = Image.new("RGB", (W, H), NIGHT)
-    # soft colour blobs behind the glass panels
     blobs = Image.new("RGB", (W, H), NIGHT)
     bd = ImageDraw.Draw(blobs)
-    for (cx, cy, r, col) in [(180, 520, 330, acc), (930, 860, 360, (110, 60, 220)),
-                             (300, 1180, 300, (0, 120, 200)), (900, 380, 260, (150, 40, 160))]:
+    for (cx, cy, r, col) in [(180, 560, 330, acc), (930, 900, 360, (110, 60, 220)),
+                             (300, 1200, 300, (0, 120, 200)), (900, 420, 260, (150, 40, 160))]:
         bd.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
-    blobs = blobs.filter(ImageFilter.GaussianBlur(160))
-    im = Image.blend(im, blobs, 0.55)
+    im = Image.blend(im, blobs.filter(ImageFilter.GaussianBlur(160)), 0.55)
     d = ImageDraw.Draw(im)
     M = 48
 
-    # header: neon label + title
-    tag = font("bold", 26)
-    label = theme["label"]
-    lw = tw(d, label, tag)
-    d.rounded_rectangle([M, 44, M + lw + 36, 88], radius=22, outline=acc, width=3)
-    d.text((M + 18, 66), label, font=tag, fill=acc, anchor="lm")
+    # 1) stamp: what kind of news this is
+    stamp = (post.get("stamp") or FORMATS.get(fmt, theme["label"])).upper()
+    sf = font("display", 30)
+    sw = tw(d, stamp, sf)
+    d.rounded_rectangle([M, 36, M + sw + 40, 88], radius=26, fill=acc)
+    d.text((M + 20, 62), stamp, font=sf, fill=NIGHT, anchor="lm")
     if post.get("kicker"):
-        d.text((M + lw + 56, 66), post["kicker"].upper(), font=font("semi", 26), fill=SOFT, anchor="lm")
+        d.text((M + sw + 60, 62), post["kicker"].upper(), font=font("semi", 26), fill=SOFT, anchor="lm")
+    # 2) title
     title = post["title"].upper()
-    tf = fit_one_line(d, title, "display", W - 2 * M, 84, 52)
-    im = neon_text(im, (M, 180), title, tf, acc)
+    tf = fit_one_line(d, title, "display", W - 2 * M, 78, 48)
+    im = neon_text(im, (M, 150), title, tf, acc)
     d = ImageDraw.Draw(im)
-    d.line([M, 250, W - M, 250], fill=acc, width=3)
+    # 3) key facts strip
+    facts = post.get("facts", [])[:4]
+    top = 222
+    if facts:
+        bar = (M, 204, W - M, 290)
+        glass_panel(im, bar, radius=20, frost=0.08, border_alpha=60)
+        d = ImageDraw.Draw(im)
+        seg = (bar[2] - bar[0]) / len(facts)
+        lf, vf = font("bold", 16), font("display", 28)
+        for i, fct in enumerate(facts):
+            cx = bar[0] + seg * i + 22
+            if i:
+                d.line([bar[0] + seg * i, bar[1] + 18, bar[0] + seg * i, bar[3] - 18], fill=(255, 255, 255, 60), width=1)
+            d.text((cx, bar[1] + 28), fct["label"].upper(), font=lf, fill=acc, anchor="lm")
+            v = fct["value"]
+            vff = vf
+            while tw(d, v, vff) > seg - 36 and vff.size > 18:
+                vff = font("display", vff.size - 2)
+            d.text((cx, bar[1] + 60), v, font=vff, fill=(255, 255, 255), anchor="lm")
+        top = 306
 
-    cols, rows = LAYOUTS[len(post["items"])]
+    # 4) grid
+    cols, rows = LAYOUTS[len(items)]
     gap = 16
-    top, bottom = 276, H - 96
+    bottom = H - 96
     cw = (W - 2 * M - gap * (cols - 1)) // cols
     ch = (bottom - top - gap * (rows - 1)) // rows
-    PANEL = (30, 24, 66)
-    side = cols == 2 and rows == 3          # 6 items: text beside the product
+    side = cols == 2 and rows == 3
     price_f = font("display", 46 if cols == 2 else 34)
     name_f = font("semi", 22 if cols == 2 else 19)
     badge_f = font("bold", 16)
-
-    for idx, it in enumerate(post["items"]):
+    for idx, it in enumerate(items):
         r, c = divmod(idx, cols)
         x = M + c * (cw + gap)
         y = top + r * (ch + gap)
-        # glass panel: blurred backdrop + white frost + thin light border
-        box = (x, y, x + cw, y + ch)
-        frost = im.crop(box).filter(ImageFilter.GaussianBlur(24))
-        frost = Image.blend(frost, Image.new("RGB", frost.size, (255, 255, 255)), 0.10)
-        rmask = Image.new("L", (cw, ch), 0)
-        ImageDraw.Draw(rmask).rounded_rectangle([0, 0, cw - 1, ch - 1], radius=22, fill=255)
-        im.paste(frost, box[:2], rmask)
-        hl = Image.new("L", (cw, ch), 0)   # top highlight
-        ImageDraw.Draw(hl).rounded_rectangle([0, 0, cw - 1, ch // 2], radius=22, fill=22)
-        hl = Image.composite(hl, Image.new("L", (cw, ch), 0), rmask).filter(ImageFilter.GaussianBlur(6))
-        im.paste(Image.new("RGB", (cw, ch), (255, 255, 255)), box[:2], hl)
-        border = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
-        ImageDraw.Draw(border).rounded_rectangle([0, 0, cw - 1, ch - 1], radius=22,
-                                                 outline=(255, 255, 255, 70), width=2)
-        im.paste(border, box[:2], border)
+        glass_panel(im, (x, y, x + cw, y + ch))
         d = ImageDraw.Draw(im)
         pad = 14
         if side:
@@ -265,12 +340,31 @@ def render(post, out):
         px = ix + (iw - layer.width) // 2
         py = iy + (ih - layer.height) // 2 if side else iy + ih - layer.height
         if cut:
-            shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-            shadow.putalpha(layer.getchannel("A").point(lambda v: v // 2))
-            im.paste(Image.new("RGB", layer.size, (0, 0, 0)), (px + 6, py + 8),
-                     shadow.getchannel("A").filter(ImageFilter.GaussianBlur(8)))
+            sh = layer.getchannel("A").point(lambda v: v // 2).filter(ImageFilter.GaussianBlur(8))
+            im.paste(Image.new("RGB", layer.size, (0, 0, 0)), (px + 6, py + 8), sh)
         im.paste(layer, (px, py), layer)
         d = ImageDraw.Draw(im)
+
+        if fmt == "kuji" and it.get("prize"):
+            # big prize letter, then name + spec
+            pr = str(it["prize"]).upper()
+            big = len(pr) <= 2
+            lf = font("display", 40 if big else 18)
+            lw = 64 if big else tw(d, pr, lf) + 28
+            d.rounded_rectangle([x + pad, y + pad, x + pad + lw, y + pad + 64 if big else y + pad + 34],
+                                radius=32 if big else 17, fill=acc)
+            d.text((x + pad + lw / 2, y + pad + (32 if big else 17)), pr, font=lf, fill=NIGHT, anchor="mm")
+            nf = font("display", 34 if cols == 2 else 24)
+            name = it.get("label") or it["name"]
+            while tw(d, name, nf) > tw_max and nf.size > 18:
+                nf = font("display", nf.size - 2)
+            ty = (y + ch // 2 - 30) if side else (y + ch - 104)
+            d.text((tx, ty), name, font=nf, fill=(255, 255, 255), anchor="lt")
+            sub = it.get("sub", "")
+            for li, line in enumerate(wrap_two_lines(d, sub, name_f, tw_max) if sub else []):
+                d.text((tx, ty + nf.size + 10 + li * (name_f.size + 4)), line, font=name_f, fill=SOFT, anchor="lt")
+            continue
+
         if it.get("badge"):
             b = it["badge"].upper()
             bw = tw(d, b, badge_f)
@@ -279,29 +373,41 @@ def render(post, out):
         pf = price_f
         while tw(d, it["price"], pf) > tw_max and pf.size > 22:
             pf = font("display", pf.size - 2)
+        usd = ""
+        if fx and yen_value(it["price"]):
+            usd = f"≈ ${yen_value(it['price']) / fx['jpy_per_usd']:.0f}"
+        uf = font("bold", 20 if cols == 2 else 16)
         if side:
             ty = y + ch // 2 - 40
             d.text((tx, ty), it["price"], font=pf, fill=acc, anchor="ls")
-            lines = wrap_two_lines(d, it["name"], name_f, tw_max)
-            for li, line in enumerate(lines):
-                d.text((tx, ty + 14 + li * (name_f.size + 6)), line, font=name_f, fill=(235, 232, 250), anchor="lt")
+            off = 14
+            if usd:
+                d.text((tx, ty + 8), usd, font=uf, fill=(255, 255, 255), anchor="lt")
+                off = 40
+            for li, line in enumerate(wrap_two_lines(d, it["name"], name_f, tw_max)):
+                d.text((tx, ty + off + li * (name_f.size + 6)), line, font=name_f, fill=(235, 232, 250), anchor="lt")
         else:
             ty = y + ch - (118 if cols == 2 else 92) + 4
             d.text((tx, ty + price_f.size), it["price"], font=pf, fill=acc, anchor="ls")
+            if usd:
+                d.text((tx + tw(d, it["price"], pf) + 12, ty + price_f.size - 4), usd, font=uf, fill=(255, 255, 255), anchor="ls")
             lines = wrap_two_lines(d, it["name"], name_f, tw_max)
             if cols == 3:
-                lines = lines[:1] if len(lines) == 1 else [lines[0].rstrip() + "…"] if tw(d, lines[0] + "…", name_f) <= tw_max else lines[:1]
+                lines = lines[:1]
             for li, line in enumerate(lines):
                 d.text((tx, ty + price_f.size + 10 + li * (name_f.size + 4)), line, font=name_f, fill=(235, 232, 250), anchor="lt")
 
-    credits = sorted({it["credit"] for it in post["items"] if it.get("credit")})
+    credits = sorted({it["credit"] for it in items if it.get("credit")})
     if credits:
         line = "Images: " + ", ".join(credits)
         cf = font("reg", 16)
         while tw(d, line, cf) > W - 2 * M and len(line) > 10:
             line = line[:-2]
         d.text((M, H - 80), line, font=cf, fill=SOFT, anchor="lm")
-    d.text((M, H - 48), post.get("footer", ""), font=font("reg", 20), fill=SOFT, anchor="lm")
+    foot = post.get("footer", "")
+    if fx:
+        foot += f" · USD ≈ at ¥{fx['jpy_per_usd']}/$"
+    d.text((M, H - 48), foot, font=font("reg", 20), fill=SOFT, anchor="lm")
     d.text((W - M, H - 48), HANDLE, font=font("bold", 22), fill=acc, anchor="rm")
 
     out = Path(out)

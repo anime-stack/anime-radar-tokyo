@@ -16,7 +16,7 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 
 ## 1. Plan (target: N posts, default 3)
 - `python ledger.py recent 14` and `python ledger.py mix 10` → pick pillars to move toward 40/30/30.
-- Pick N themes, each = pillar + series (+ angle). No series + pillar repeated back to back.
+- Pick N themes, each = pillar + format + series (+ angle) — see Post formats in merch-rules. No series + pillar repeated back to back.
 - Read `sources.yaml` for where to look.
 
 ## 2. Research each theme

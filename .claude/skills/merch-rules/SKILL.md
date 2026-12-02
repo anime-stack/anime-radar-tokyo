@@ -48,6 +48,22 @@ Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, in
   Base: #animemerch #animefigures #figurecollector #animecollection #japanmerch #animegoods #figurecollection #otaku
 - Max 2,200 characters. No links in captions.
 
+## Post formats (make the news type obvious at a glance)
+Every post sets `format` + `facts` in its JSON (render.py draws a stamp and a key-facts bar):
+| format | stamp (default / custom) | use for | facts (2–4) |
+|---|---|---|---|
+| lineup | NEW LINEUP / "2027 LINEUP" | newly announced items | Release, Price range, New items |
+| preorder | PREORDERS OPEN | preorders open now | Deadline, Release, Price |
+| kuji | ICHIBAN KUJI | Ichiban Kuji news | Starts, Price (per draw), Where, Prizes |
+| restock | BACK IN STOCK | restocks / re-releases | Release, Price, Where |
+| budget | e.g. "ALL UNDER ¥5,000" | value picks | Price range, Size/line, Release |
+| list | COLLECTION | character / series overviews | Items, Price range, Lines |
+- `stamp` = plain words saying what happened. `kicker` = short context ("Just announced", "MegaHouse Look Up").
+- kuji items: `prize` (A, B… or "Last One"), `label` (character), `sub` (line · size). No per-item price.
+- budget posts: items are auto-sorted cheapest first; add `fx: {"jpy_per_usd": <today's rate, rounded>, "date": "<YYYY-MM-DD>"}`
+  from a quick rate lookup so each price shows "≈ $xx". Never guess the rate; omit fx if you can't look it up.
+- Only state facts you verified (don't write "PREORDERS OPEN" unless preorders are confirmed open).
+
 ## Design
 - render.py templates only (Tokyo night neon: navy background, pink=drops, cyan=value, yellow=discover).
 - Visual priority: product image > price > product name. Products are shown as background-removed cut-outs.
