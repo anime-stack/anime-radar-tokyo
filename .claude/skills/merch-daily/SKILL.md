@@ -23,7 +23,10 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 - If a theme can't reach 4 verified products → swap to a backup theme from another pillar. Never guess data.
 
 ## 3. Render
-- Write `work/post-<n>.json` (schema in render.py), run `python render.py work/post-<n>.json media/<today>/post-<n>.png`.
+- Copy the downloaded product images to `media/<today>/src/` and write `media/<today>/post-<n>.json`
+  (schema in render.py, image paths pointing into `media/<today>/src/`), so any post can be re-rendered later
+  without re-downloading. Also save the caption as `media/<today>/post-<n>.txt`.
+- Run `python render.py media/<today>/post-<n>.json media/<today>/post-<n>.png`.
 - Exit 2 (QA_FAIL) → fix the data or drop/swap products, re-run. Never draft a failed render.
 - Open the PNG (Read tool) and check: text not cut, prices visible, images not broken, title matches content.
 
