@@ -50,4 +50,10 @@ Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, in
 
 ## Design
 - render.py templates only (Tokyo night neon: navy background, pink=drops, cyan=value, yellow=discover).
-- 4, 6 or 9 items per image. Carousel: cover image first, then detail images (max 10).
+- Visual priority: product image > price > product name. Products are shown as background-removed cut-outs.
+- Layouts: 2 columns — 4 items (2x2) or 6 items (2x3) for any post whose point is showing the products.
+  9 items (3x3) only for overview/list posts (`"purpose": "overview"`), never for product showcases.
+  More than 6 products to show → carousel of several 4/6 images instead of one crowded image.
+- No per-item dates. Put the shared timing in the kicker ("March 2027 preorders"). Use the optional per-item
+  `badge` only when it matters for that item (e.g. "Restock", "Limited", "Mar 2027" when items differ).
+- Prefer product images on a plain white/light background (maker studio shots) so the cut-out is clean.

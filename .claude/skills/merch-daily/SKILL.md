@@ -9,6 +9,7 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 
 ## 0. Setup
 - `pip install pillow` only if `python -c "import PIL"` fails.
+- Try `pip install "rembg[cpu]"` for AI background removal (optional; render.py falls back to plain-background removal if it fails).
 - Today = date in Asia/Tokyo. Make `work/` (git-ignored) and `media/<today>/`.
 
 ## 1. Plan (target: N posts, default 3)
@@ -17,7 +18,7 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 - Read `sources.yaml` for where to look.
 
 ## 2. Research each theme
-- Find 4, 6 or 9 real products. For each: name, maker, price + type, release month, source_url, image URL, image_license, credit.
+- Find 4 or 6 real products (9 only for an overview post — see merch-rules Design). For each: name, maker, price + type, release month, source_url, image URL, image_license, credit.
 - `python ledger.py check-product <product_id>` → skip DUPLICATE (product_id = maker-slug + official product code/JAN, or maker-slug + url slug).
 - Download images to `work/` with curl (`curl -L --max-time 30 -o work/x.jpg URL`). Skip a product if the download fails or is < 200px.
 - If a theme can't reach 4 verified products → swap to a backup theme from another pillar. Never guess data.
@@ -28,7 +29,7 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
   without re-downloading. Also save the caption as `media/<today>/post-<n>.txt`.
 - Run `python render.py media/<today>/post-<n>.json media/<today>/post-<n>.png`.
 - Exit 2 (QA_FAIL) → fix the data or drop/swap products, re-run. Never draft a failed render.
-- Open the PNG (Read tool) and check: text not cut, prices visible, images not broken, title matches content.
+- Open the PNG (Read tool) and check: text not cut, prices visible, cut-outs clean (no leftover background boxes or missing parts), title matches content. If a cut-out looks bad, pick a different image of that product (white-background shot) or drop it.
 
 ## 4. Caption
 - Follow caption style in merch-rules. Check spelling, prices and names against your research notes.

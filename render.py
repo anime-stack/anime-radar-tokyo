@@ -23,7 +23,7 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 W, H = 1080, 1350
 FONT_DIR = Path(__file__).parent / "fonts"
@@ -97,12 +97,61 @@ def wrap_two_lines(draw, text, fnt, max_w):
     return lines
 
 
-def contain(img, w, h):
-    img = ImageOps.exif_transpose(img).convert("RGB")
-    img.thumbnail((w, h), Image.LANCZOS)
-    canvas = Image.new("RGB", (w, h), CARD)
-    canvas.paste(img, ((w - img.width) // 2, (h - img.height) // 2))
-    return canvas
+def remove_background(img):
+    """Return RGBA cut-out, or None if the background can't be removed cleanly.
+
+    1) rembg (AI cut-out) when installed  2) flood-fill of a plain studio background.
+    """
+    img = ImageOps.exif_transpose(img)
+    if img.mode in ("RGBA", "LA") and img.getextrema()[-1][0] < 250:
+        return img.convert("RGBA")  # already transparent
+    rgb = img.convert("RGB")
+    try:
+        from rembg import remove  # optional dependency
+        out = remove(rgb)
+        a = out.getchannel("A")
+        if 0.05 < sum(a.point(lambda v: 255 if v > 128 else 0).histogram()[255:]) / (a.width * a.height) < 0.95:
+            return out
+    except Exception:
+        pass
+    w, h = rgb.size
+    work = rgb.copy()
+    SENT = (255, 0, 254)
+    step = max(1, min(w, h) // 60)
+    seeds = [(x, 0) for x in range(0, w, step)] + [(x, h - 1) for x in range(0, w, step)] + \
+            [(0, y) for y in range(0, h, step)] + [(w - 1, y) for y in range(0, h, step)]
+    for s in seeds:
+        if work.getpixel(s) != SENT:
+            ImageDraw.floodfill(work, s, SENT, thresh=28)
+    bg = Image.new("RGB", (w, h), SENT)
+    diff = ImageChops.difference(work, bg).convert("L")
+    alpha = diff.point(lambda v: 255 if v > 8 else 0)
+    kept = alpha.histogram()[255] / (w * h)
+    if not 0.05 < kept < 0.95:
+        return None
+    alpha = alpha.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.2))
+    out = rgb.convert("RGBA")
+    out.putalpha(alpha)
+    return out
+
+
+def product_layer(path, w, h):
+    """Cut-out product scaled to fit w x h (RGBA). Falls back to a rounded photo."""
+    src = Image.open(path)
+    cut = remove_background(src)
+    if cut is not None:
+        bbox = cut.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
+        if bbox:
+            cut = cut.crop(bbox)
+        cut.thumbnail((w, h), Image.LANCZOS)
+        return cut, True
+    photo = ImageOps.exif_transpose(src).convert("RGB")
+    photo.thumbnail((w, h), Image.LANCZOS)
+    mask = Image.new("L", photo.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, photo.width, photo.height], radius=16, fill=255)
+    photo = photo.convert("RGBA")
+    photo.putalpha(mask)
+    return photo, False
 
 
 def validate(post):
@@ -111,6 +160,8 @@ def validate(post):
     n = len(post["items"])
     if n not in LAYOUTS:
         raise QAError(f"item count {n} not in {sorted(LAYOUTS)}")
+    if n == 9 and post.get("purpose") != "overview":
+        raise QAError("9 items is only for overview posts (set purpose: overview); use 4 or 6 to showcase products")
     for i, it in enumerate(post["items"]):
         for k in ("image", "name", "price", "source_url", "image_license"):
             if not it.get(k):
@@ -157,39 +208,73 @@ def render(post, out):
     tf = fit_one_line(d, title, "display", W - 2 * M, 84, 52)
     im = neon_text(im, (M, 180), title, tf, acc)
     d = ImageDraw.Draw(im)
-    d.line([M, 252, W - M, 252], fill=acc, width=3)
+    d.line([M, 250, W - M, 250], fill=acc, width=3)
 
     cols, rows = LAYOUTS[len(post["items"])]
-    gap = 20
-    top, bottom = 280, H - 100
+    gap = 16
+    top, bottom = 276, H - 96
     cw = (W - 2 * M - gap * (cols - 1)) // cols
     ch = (bottom - top - gap * (rows - 1)) // rows
-    text_h = 118 if cols == 3 else 132
-    name_f = font("semi", 22 if cols == 3 else 26)
-    meta_f = font("reg", 18 if cols == 3 else 21)
-    price_f = font("bold", 26 if cols == 3 else 32)
+    PANEL = (30, 24, 66)
+    side = cols == 2 and rows == 3          # 6 items: text beside the product
+    price_f = font("display", 46 if cols == 2 else 34)
+    name_f = font("semi", 22 if cols == 2 else 19)
+    badge_f = font("bold", 16)
 
     for idx, it in enumerate(post["items"]):
         r, c = divmod(idx, cols)
         x = M + c * (cw + gap)
         y = top + r * (ch + gap)
-        d.rounded_rectangle([x, y, x + cw, y + ch], radius=18, fill=CARD)
-        ih = ch - text_h
-        photo = contain(Image.open(it["image"]), cw - 24, ih - 20)
-        im.paste(photo, (x + 12, y + 12))
-        d.ellipse([x + 14, y + 14, x + 54, y + 54], fill=NIGHT)
-        d.text((x + 34, y + 34), str(idx + 1), font=font("bold", 20), fill=acc, anchor="mm")
-        pad = 16
-        ty = y + ih
-        for li, line in enumerate(wrap_two_lines(d, it["name"], name_f, cw - 2 * pad)):
-            d.text((x + pad, ty + li * (name_f.size + 4)), line, font=name_f, fill=INK)
-        py = y + ch - pad
-        d.text((x + pad, py), it["price"], font=price_f, fill=INK, anchor="ls")
-        meta = " · ".join(v for v in (it.get("maker"), it.get("date")) if v)
-        if meta and tw(d, meta, meta_f) > cw - 2 * pad - tw(d, it["price"], price_f) - 12:
-            meta = it.get("date") or ""
-        if meta:
-            d.text((x + cw - pad, py - 3), meta, font=meta_f, fill=MUTED, anchor="rs")
+        d.rounded_rectangle([x, y, x + cw, y + ch], radius=20, fill=PANEL)
+        pad = 14
+        if side:
+            iw, ih = int(cw * 0.56), ch - 2 * pad
+            ix, iy = x + pad, y + pad
+            tx, tw_max = ix + iw + 12, x + cw - pad - (ix + iw + 12)
+        else:
+            text_h = 118 if cols == 2 else 92
+            iw, ih = cw - 2 * pad, ch - text_h - pad
+            ix, iy = x + pad, y + pad
+            tx, tw_max = x + pad + 4, cw - 2 * pad - 8
+        # soft spotlight behind product
+        glow = Image.new("L", (iw, ih), 0)
+        ImageDraw.Draw(glow).ellipse([iw * 0.12, ih * 0.15, iw * 0.88, ih * 0.98], fill=110)
+        glow = glow.filter(ImageFilter.GaussianBlur(min(iw, ih) // 6))
+        tint = Image.new("RGB", (iw, ih), acc)
+        region = im.crop((ix, iy, ix + iw, iy + ih))
+        im.paste(Image.composite(tint, region, glow.point(lambda v: v // 3)), (ix, iy))
+        layer, cut = product_layer(it["image"], iw, ih)
+        px = ix + (iw - layer.width) // 2
+        py = iy + (ih - layer.height) // 2 if side else iy + ih - layer.height
+        if cut:
+            shadow = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+            shadow.putalpha(layer.getchannel("A").point(lambda v: v // 2))
+            im.paste(Image.new("RGB", layer.size, (0, 0, 0)), (px + 6, py + 8),
+                     shadow.getchannel("A").filter(ImageFilter.GaussianBlur(8)))
+        im.paste(layer, (px, py), layer)
+        d = ImageDraw.Draw(im)
+        if it.get("badge"):
+            b = it["badge"].upper()
+            bw = tw(d, b, badge_f)
+            d.rounded_rectangle([x + pad, y + pad, x + pad + bw + 20, y + pad + 28], radius=14, fill=acc)
+            d.text((x + pad + 10, y + pad + 14), b, font=badge_f, fill=NIGHT, anchor="lm")
+        pf = price_f
+        while tw(d, it["price"], pf) > tw_max and pf.size > 22:
+            pf = font("display", pf.size - 2)
+        if side:
+            ty = y + ch // 2 - 40
+            d.text((tx, ty), it["price"], font=pf, fill=acc, anchor="ls")
+            lines = wrap_two_lines(d, it["name"], name_f, tw_max)
+            for li, line in enumerate(lines):
+                d.text((tx, ty + 14 + li * (name_f.size + 6)), line, font=name_f, fill=(235, 232, 250), anchor="lt")
+        else:
+            ty = y + ch - (118 if cols == 2 else 92) + 4
+            d.text((tx, ty + price_f.size), it["price"], font=pf, fill=acc, anchor="ls")
+            lines = wrap_two_lines(d, it["name"], name_f, tw_max)
+            if cols == 3:
+                lines = lines[:1] if len(lines) == 1 else [lines[0].rstrip() + "…"] if tw(d, lines[0] + "…", name_f) <= tw_max else lines[:1]
+            for li, line in enumerate(lines):
+                d.text((tx, ty + price_f.size + 10 + li * (name_f.size + 4)), line, font=name_f, fill=(235, 232, 250), anchor="lt")
 
     credits = sorted({it["credit"] for it in post["items"] if it.get("credit")})
     if credits:
