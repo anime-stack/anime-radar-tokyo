@@ -48,10 +48,10 @@ Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, in
 - Line 1: hook that matches the image title (e.g. "6 new One Piece figures dropping in March 👀").
 - Short bullet list: number · name · price · release.
 - Call to action: save / share / "which one are you getting?".
-- Credit line: "Images: <credits>. Prices: <type>, checked <date>."
+- No "Images: … Prices: … checked …" line in captions (reads robotic). Image credit stays small on the image itself; mention price type naturally only when it matters (e.g. "listed at Mandarake", "mail-order only").
 - "Fan-run · not affiliated with any brand." is in the bio; do not repeat it every post.
-- 8–12 hashtags: base set + series/character tags.
-  Base: #animemerch #animefigures #figurecollector #animecollection #japanmerch #animegoods #figurecollection #otaku
+- Exactly 5 hashtags max (Instagram's limit): #animefigures (or #animemerch for non-figure goods) + 4 specific tags
+  (series, character, line/maker, kuji…). No generic filler tags.
 - Max 2,200 characters. No links in captions.
 
 ## Post formats (make the news type obvious at a glance)
