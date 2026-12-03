@@ -171,9 +171,17 @@ def drop_specks(rgba, keep_ratio=0.04):
 def product_layer(path, w, h):
     """Cut-out product scaled to fit w x h (RGBA). Falls back to a rounded photo."""
     src = Image.open(path)
-    cut = remove_background(src)
-    if cut is not None:
-        cut = drop_specks(cut)
+    cache = Path(path).with_name(Path(path).stem + ".cut.png")   # reuse cut-outs across days (rembg is slow)
+    if cache.exists():
+        cut = Image.open(cache).convert("RGBA")
+    else:
+        cut = remove_background(src)
+        if cut is not None:
+            cut = drop_specks(cut)
+            try:
+                cut.save(cache)
+            except OSError:
+                pass
         bbox = cut.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
         if bbox:
             cut = cut.crop(bbox)
