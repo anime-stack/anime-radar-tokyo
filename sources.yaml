@@ -42,6 +42,13 @@ retailers:   # overseas prices, preorder status, restocks
     urls: [https://store.crunchyroll.com/]
     image_license: retailer
     credit: Crunchyroll Store
+used_shops:   # value pillar: used / prize-figure prices
+  - name: Mandarake
+    urls: [https://order.mandarake.co.jp/]
+    note: listings show with cookie tr_mndrk_user=1 and a lang= parameter
+    image_license: official   # use the maker's image of the prize, credit the maker
+  - name: Suruga-ya
+    urls: [https://www.suruga-ya.jp/]
 reference_only:   # research only, never use images
   - name: MyFigureCollection
     urls: [https://myfigurecollection.net/]

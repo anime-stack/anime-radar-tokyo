@@ -29,7 +29,7 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 - Copy the downloaded product images to `media/<today>/src/` and write `media/<today>/post-<n>.json`
   (schema in render.py, image paths pointing into `media/<today>/src/`), so any post can be re-rendered later
   without re-downloading. Also save the caption as `media/<today>/post-<n>.txt`.
-- Run `python reel.py media/<today>/post-<n>.json media/<today>/post-<n>.mp4 --still media/<today>/post-<n>.png` (needs ffmpeg; if ffmpeg is missing, install it or fall back to an image post and say so in the report).
+- Run `python reel.py media/<today>/post-<n>.json media/<today>/post-<n>.mp4 --still media/<today>/post-<n>.png` (run reel.py one post at a time — never in parallel: rembg uses ~3.4 GB RAM per process and parallel runs get killed; needs ffmpeg; if ffmpeg is missing, install it or fall back to an image post and say so in the report).
 - Exit 2 (QA_FAIL) → fix the data or drop/swap products, re-run. Never draft a failed render.
 - Open the PNG (Read tool) and check: text not cut, prices visible, cut-outs clean (no leftover background boxes or missing parts), title matches content. If a cut-out looks bad, pick a different image of that product (white-background shot) or drop it.
 

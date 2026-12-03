@@ -47,6 +47,8 @@ def build(post, out_mp4, still=None, seconds=3):
     base_path = tmp / "base.png"
     R.render(post, base_path, collect=layers, canvas="reel")   # native 9:16 layout, products left out
     base = Image.open(base_path).convert("RGB")
+    overlays = [l[1] for l in layers if l[0] == "__overlay__"]
+    layers = [l for l in layers if l[0] != "__overlay__"]
     if still:  # 4:5 still (with products) for feed / image fallback
         R.render(post, still)
     n = FPS * seconds
@@ -67,6 +69,8 @@ def build(post, out_mp4, still=None, seconds=3):
             if sh is not None:
                 post_img.paste(Image.new("RGB", layer.size, (0, 0, 0)), (x + 6, y + 8 - dy // 2), sh)
             post_img.paste(layer, (x, y + dy), layer)
+        for ovl in overlays:
+            post_img.paste(ovl, (0, 0), ovl)
         post_img.save(frames / f"{f:04d}.png")
 
     out_mp4 = Path(out_mp4)

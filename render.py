@@ -346,6 +346,7 @@ def render(post, out, collect=None, canvas="feed"):
     price_f = font("display", 46 if cols == 2 else 34)
     name_f = font("semi", 22 if cols == 2 else 19)
     badge_f = font("bold", 16)
+    ov = Image.new("RGBA", (W_, H_), (0, 0, 0, 0)) if collect is not None else None
     for idx, it in enumerate(items):
         r, c = divmod(idx, cols)
         x = M + c * (cw + gap)
@@ -380,9 +381,10 @@ def render(post, out, collect=None, canvas="feed"):
             big = len(pr) <= 2
             lf = font("display", 40 if big else 18)
             lw = 64 if big else tw(d, pr, lf) + 28
-            d.rounded_rectangle([x + pad, y + pad, x + pad + lw, y + pad + 64 if big else y + pad + 34],
-                                radius=32 if big else 17, fill=acc)
-            d.text((x + pad + lw / 2, y + pad + (32 if big else 17)), pr, font=lf, fill=NIGHT, anchor="mm")
+            od = ImageDraw.Draw(ov) if ov is not None else d
+            od.rounded_rectangle([x + pad, y + pad, x + pad + lw, y + pad + 64 if big else y + pad + 34],
+                                 radius=32 if big else 17, fill=acc)
+            od.text((x + pad + lw / 2, y + pad + (32 if big else 17)), pr, font=lf, fill=NIGHT, anchor="mm")
             nf = font("display", 34 if cols == 2 else 24)
             name = it.get("label") or it["name"]
             while tw(d, name, nf) > tw_max and nf.size > 18:
@@ -397,8 +399,9 @@ def render(post, out, collect=None, canvas="feed"):
         if it.get("badge"):
             b = it["badge"].upper()
             bw = tw(d, b, badge_f)
-            d.rounded_rectangle([x + pad, y + pad, x + pad + bw + 20, y + pad + 28], radius=14, fill=acc)
-            d.text((x + pad + 10, y + pad + 14), b, font=badge_f, fill=NIGHT, anchor="lm")
+            od = ImageDraw.Draw(ov) if ov is not None else d
+            od.rounded_rectangle([x + pad, y + pad, x + pad + bw + 20, y + pad + 28], radius=14, fill=acc)
+            od.text((x + pad + 10, y + pad + 14), b, font=badge_f, fill=NIGHT, anchor="lm")
         pf = price_f
         while tw(d, it["price"], pf) > tw_max and pf.size > 22:
             pf = font("display", pf.size - 2)
@@ -426,6 +429,8 @@ def render(post, out, collect=None, canvas="feed"):
             for li, line in enumerate(lines):
                 d.text((tx, ty + price_f.size + 10 + li * (name_f.size + 4)), line, font=name_f, fill=(235, 232, 250), anchor="lt")
 
+    if collect is not None:
+        collect.append(("__overlay__", ov, None, None))   # badges drawn above the floating products
     credits = sorted({it["credit"] for it in items if it.get("credit")})
     if credits:
         line = "Images: " + ", ".join(credits)
