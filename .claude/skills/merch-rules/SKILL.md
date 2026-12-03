@@ -75,7 +75,7 @@ Every post sets `format` + `facts` in its JSON (render.py draws a stamp and a ke
 ## Output = Reel
 - Every post is published as an Instagram Reel: `python reel.py <post.json> media/<date>/post-<n>.mp4 --still media/<date>/post-<n>.png`
   (3 s seamless loop, native 1080x1920 layout clear of the Reels UI: products float + light sweep, always fully readable). Keep the PNG too.
-- Buffer: video asset = the mp4 raw URL, metadata.instagram {type: reel, shouldShareToFeed: true}, schedulingType per slot: overnight posts automatic, morning posts notification (owner adds trending audio in the Instagram app) — see merch-daily step 6.
+- Buffer: video asset = the mp4 raw URL, metadata.instagram {type: reel, shouldShareToFeed: true}, schedulingType per slot: posts 1–3 (20:00/21:30/23:00) notification (owner adds trending audio in the Instagram app), posts 4–10 automatic — see merch-daily step 6.
 
 ## Design
 - render.py templates only (Tokyo night neon: navy background, pink=drops, cyan=value, yellow=discover).

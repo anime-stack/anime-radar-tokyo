@@ -49,10 +49,10 @@ Read `.claude/skills/merch-rules/SKILL.md` first. Work in the repo root. Never p
 
 ## 6. Buffer drafts (Buffer connector)
 - Drafts only — the owner checks every post and schedules it himself. Never schedule or publish.
-- Order and slots (JST, next day). Posts 1–5 = overnight, auto-publish → schedulingType **automatic**.
-  Posts 6–10 = morning, owner adds audio → schedulingType **notification**.
-  Suggested slots: 1) 02:00 2) 03:10 3) 04:20 4) 05:30 5) 06:40 6) 08:00 7) 09:10 8) 10:20 9) 11:30 10) 12:40.
-  Put the strongest posts in the US-evening slots (6–10). Create the drafts in slot order.
+- Order and slots (JST, starting the evening of the run day):
+  1) 20:00 2) 21:30 3) 23:00 → owner posts these himself and adds trending audio → schedulingType **notification**.
+  4) 01:00 5) 02:30 6) 04:00 7) 05:30 8) 08:00 9) 09:30 10) 11:00 → auto-publish → schedulingType **automatic**.
+  Put the strongest posts in slots 8–10 (US prime time). Number the posts in slot order and create the drafts in that order.
 - Organization "My organization", channel anime.radar.tokyo, channelId `6b100ac38541f09ecb1b866c`.
 - `create_post`: saveToDraft true, schedulingType per slot (above), metadata.instagram {type: reel, shouldShareToFeed: true},
   assets = [{video: {url: <mp4 raw URL>, metadata: {thumbnailOffset: 0}}}], text = caption.
