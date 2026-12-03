@@ -34,13 +34,13 @@ Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, in
 ## Facts and prices — no guessing
 - Every product needs: exact official name, maker, price, release month, source_url. Missing any → drop the product.
 - Cross-check price and release date against a second source when possible; if they disagree, use the manufacturer and note it.
-- Label price type on the image footer: "JP retail, tax incl." or "US store price". Never mix JP and overseas prices in one grid unless labelled per item.
+- Label price type on the image footer, short and natural: "Japan retail price", "Used price at Mandarake" — no "checked <date>". Never mix JP and overseas prices in one grid unless labelled per item.
 - Prices exclude shipping/tax unless stated. Record price_checked date.
 - Never invent products, never use AI-generated product images.
 
 ## Images
 - Allowed image_license values: own-photo, press-permitted, licensed-api, official (maker image), retailer (store image).
-- official / retailer require `credit` (e.g. "Good Smile Company", "AmiAmi"). Credit appears on the image and in the caption.
+- official / retailer require `credit` in the data (e.g. "Good Smile Company", "AmiAmi") for our records. It is not shown on the image or in the caption.
 - Not allowed: fan photos, MyFigureCollection user photos, watermarked images, AI images.
 - If a rights holder asks for removal → delete the post immediately and log it in ledger/posts.csv notes.
 
@@ -48,7 +48,7 @@ Categories: figures, plush, acrylic stands, keychains, apparel, Ichiban Kuji, in
 - Line 1: hook that matches the image title (e.g. "6 new One Piece figures dropping in March 👀").
 - Short bullet list: number · name · price · release.
 - Call to action: save / share / "which one are you getting?".
-- No "Images: … Prices: … checked …" line in captions (reads robotic). Image credit stays small on the image itself; mention price type naturally only when it matters (e.g. "listed at Mandarake", "mail-order only").
+- No "Images: … Prices: … checked …" line in captions (reads robotic). No credits on the image either (owner decision) — keep `credit` in the data/ledger only; mention price type naturally only when it matters (e.g. "listed at Mandarake", "mail-order only").
 - "Fan-run · not affiliated with any brand." is in the bio; do not repeat it every post.
 - Exactly 5 hashtags max (Instagram's limit): #animefigures (or #animemerch for non-figure goods) + 4 specific tags
   (series, character, line/maker, kuji…). No generic filler tags.

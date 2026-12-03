@@ -439,13 +439,7 @@ def render(post, out, collect=None, canvas="feed"):
 
     if collect is not None:
         collect.append(("__overlay__", ov, None, None))   # badges drawn above the floating products
-    credits = sorted({it["credit"] for it in items if it.get("credit")})
-    if credits:
-        line = "Images: " + ", ".join(credits)
-        cf = font("reg", 16)
-        while tw(d, line, cf) > W_ - M - MR and len(line) > 10:
-            line = line[:-2]
-        d.text((M, bottom + 28), line, font=cf, fill=SOFT, anchor="lm")
+    # image credits are kept in the data/ledger only (owner decision 2026-12-03: nothing drawn on the image)
     foot = post.get("footer", "")
     if fx:
         foot += f" · USD ≈ at ¥{fx['jpy_per_usd']}/$"
