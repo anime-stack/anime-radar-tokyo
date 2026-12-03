@@ -1,0 +1,64 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "¥4,400 to ¥27,500",
+ "title": "Same Goku, 4 price points",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥27,500"
+  },
+  {
+   "label": "Lines",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "stamp": "HIGH VS LOW",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/tamashii-15355.jpg",
+   "name": "S.H.Figuarts Super Saiyan Goku",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2026-10",
+   "source_url": "https://tamashiiweb.com/item/15355/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-5534.jpg",
+   "name": "Desktop Real McCoy Goku 01",
+   "maker": "MegaHouse",
+   "price": "¥8,580",
+   "date": "2026-06",
+   "source_url": "https://www.megahobby.jp/products/item/5534/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-15597.jpg",
+   "name": "Figuarts ZERO Super Saiyan Goku",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥11,000",
+   "date": "2026-03",
+   "source_url": "https://tamashiiweb.com/item/15597/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-15287.jpg",
+   "name": "Tamashii Art Goku & Dragon",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥27,500",
+   "date": "2025-10",
+   "source_url": "https://tamashiiweb.com/item/15287/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  }
+ ]
+}

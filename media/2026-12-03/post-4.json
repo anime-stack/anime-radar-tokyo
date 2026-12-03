@@ -1,0 +1,88 @@
+{
+ "pillar": "value",
+ "format": "budget",
+ "kicker": "Unopened, at Mandarake",
+ "title": "Used One Piece prizes",
+ "facts": [
+  {
+   "label": "Used price",
+   "value": "¥1,540–¥2,750"
+  },
+  {
+   "label": "Shop",
+   "value": "Mandarake"
+  },
+  {
+   "label": "Type",
+   "value": "Prize figure"
+  }
+ ],
+ "footer": "Used price at Mandarake, tax incl. · checked 2026-12-03",
+ "stamp": "ALL UNDER ¥3,000",
+ "fx": {
+  "jpy_per_usd": 161,
+  "date": "2026-12-03"
+ },
+ "items": [
+  {
+   "image": "media/2026-12-03/src/bsp-2816421.jpg",
+   "name": "Luffy -Elbaph- (King of Artist)",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,650",
+   "date": "2026-10",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1352672086&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-03/src/bsp-2816423.jpg",
+   "name": "Zoro III (Battle Record)",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,650",
+   "date": "2026-10",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1353030405&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-03/src/bsp-2752434.jpg",
+   "name": "Sanji II (Battle Record)",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,650",
+   "date": "2025-09",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1310146122&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-03/src/bsp-2720095.jpg",
+   "name": "Nami (Battle Record)",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,650",
+   "date": "2025-01",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1284779950&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-03/src/bsp-2591074.jpg",
+   "name": "Law -Wano- (King of Artist)",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥2,750",
+   "date": "2022-12",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1216539193&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  },
+  {
+   "image": "media/2026-12-03/src/bsp-2619713.jpg",
+   "name": "Shanks FILM RED (King of Artist)",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,540",
+   "date": "2022-10",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1355953091&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS"
+  }
+ ]
+}

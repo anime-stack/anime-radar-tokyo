@@ -1,0 +1,105 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "kicker": "NARUTO Shippuden · ¥800/draw",
+ "title": "Sasuke vs Itachi Kuji",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 27, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "7-Eleven & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–K + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/1kuji-naruto12-A.webp",
+   "name": "Sasuke Uchiha (Chidori ver.) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02-27",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Sasuke (Chidori)",
+   "sub": "MASTERLISE · approx. 24cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-naruto12-B.webp",
+   "name": "Itachi Uchiha MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02-27",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Itachi",
+   "sub": "MASTERLISE · approx. 24cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-naruto12-C.webp",
+   "name": "Kisame Hoshigaki MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02-27",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Kisame",
+   "sub": "MASTERLISE · approx. 27cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-naruto12-D.webp",
+   "name": "Sasuke Uchiha (Curse Mark Stage 2) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02-27",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Sasuke (Curse Mark)",
+   "sub": "MASTERLISE · approx. 24cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-naruto12-E.webp",
+   "name": "Samehada MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02-27",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "label": "Samehada",
+   "sub": "MASTERLISE · approx. 20cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-naruto12-LastOne.webp",
+   "name": "Susanoo (Itachi ver.) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02-27",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Susanoo (Itachi)",
+   "sub": "MASTERLISE · approx. 21cm"
+  }
+ ]
+}

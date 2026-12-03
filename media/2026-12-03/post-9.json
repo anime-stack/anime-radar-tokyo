@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "All reissues · Nov '26–Mar '27",
+ "title": "Satoru Gojo collection",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,950–¥9,350"
+  },
+  {
+   "label": "Lines",
+   "value": "3"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "stamp": "COLLECTION",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/megahouse-4655.jpg",
+   "name": "Lookup Satoru Gojo",
+   "maker": "MegaHouse",
+   "price": "¥5,500",
+   "date": "2026-11",
+   "badge": "Nov 2026",
+   "source_url": "https://www.megahobby.jp/products/item/4655/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-15887.webp",
+   "name": "S.H.Figuarts Satoru Gojo",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://tamashiiweb.com/item/15887/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-6011-gojo.jpg",
+   "name": "Big Jujutsu Nyanko Gojo",
+   "maker": "MegaHouse",
+   "price": "¥4,950",
+   "date": "2027-01",
+   "badge": "Jan 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-15979.webp",
+   "name": "S.H.Figuarts Gojo (Jujutsu High)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,350",
+   "date": "2027-03",
+   "badge": "Mar 2027",
+   "source_url": "https://tamashiiweb.com/item/15979/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  }
+ ]
+}

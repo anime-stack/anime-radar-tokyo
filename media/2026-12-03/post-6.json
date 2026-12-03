@@ -1,0 +1,89 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "MegaHouse Portrait.Of.Pirates",
+ "title": "Upcoming One Piece P.O.P",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec '26–Sep '27"
+  },
+  {
+   "label": "Price",
+   "value": "¥19,800–¥55,000"
+  },
+  {
+   "label": "Figures",
+   "value": "6"
+  }
+ ],
+ "footer": "JP price, tax incl., shipping extra · checked 2026-12-03",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/megahouse-6009.jpg",
+   "name": "Trafalgar Law (S.O.C Ver.R)",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://www.megahobby.jp/products/item/6009/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-6008.jpg",
+   "name": "Bartolomeo (limited reissue)",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2027-02",
+   "badge": "Feb 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6008/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-6052.jpg",
+   "name": "Luffy Gear 4 (10th LIMITED)",
+   "maker": "MegaHouse",
+   "price": "¥27,500",
+   "date": "2027-03",
+   "badge": "Mar 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6052/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-6050.jpg",
+   "name": "Gunko (Elevated Boost)",
+   "maker": "MegaHouse",
+   "price": "¥22,000",
+   "date": "2027-03",
+   "badge": "Mar 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6050/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-5852.jpg",
+   "name": "Nami (Elevated Boost)",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2027-05",
+   "badge": "May 2027",
+   "source_url": "https://www.megahobby.jp/products/item/5852/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-6156.jpg",
+   "name": "Loki (ELB-MAXIMUM)",
+   "maker": "MegaHouse",
+   "price": "¥55,000",
+   "date": "2027-09",
+   "badge": "Sep 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6156/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  }
+ ]
+}

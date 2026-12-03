@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "¥2,970 to ¥22,000",
+ "title": "Same Luffy, 4 price points",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥2,970–¥22,000"
+  },
+  {
+   "label": "Lines",
+   "value": "4 lines"
+  }
+ ],
+ "footer": "JP retail, tax incl. (P.O.P: shipping extra) · checked 2026-12-03",
+ "stamp": "HIGH VS LOW",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/megahouse-6079.jpg",
+   "name": "WALLSTAR Luffy Gear 5",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-02",
+   "badge": "Feb 2027",
+   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-15492.jpg",
+   "name": "S.H.Figuarts Luffy (Marineford)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2026-04",
+   "badge": "Apr 2026",
+   "source_url": "https://tamashiiweb.com/item/15492/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-15908.webp",
+   "name": "Figuarts ZERO STARTune Luffy",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://tamashiiweb.com/item/15908/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/megahouse-5737.jpg",
+   "name": "P.O.P Luffy Gear 5 (Evolutionary History)",
+   "maker": "MegaHouse",
+   "price": "¥22,000",
+   "date": "2026-10",
+   "badge": "Oct 2026",
+   "source_url": "https://www.megahobby.jp/products/item/5737/",
+   "image_license": "official",
+   "credit": "MegaHouse"
+  }
+ ]
+}

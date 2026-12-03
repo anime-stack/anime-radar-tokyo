@@ -1,0 +1,79 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Revible Moment figures · ¥790/draw",
+ "title": "One Piece IMPACT LOG kuji",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Jan 9, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "FamilyMart etc."
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/1kuji-onep106-A.webp",
+   "name": "Luffy vs. Saint Charlos Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-01-09",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Luffy vs Charlos",
+   "sub": "Revible Moment · approx. 18cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-onep106-B.webp",
+   "name": "Portgas D. Ace -Flame Emperor- Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-01-09",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Ace",
+   "sub": "Revible Moment · approx. 31cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-onep106-C.webp",
+   "name": "Zoro & Usopp -Meito: Hana Arashi- Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-01-09",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Zoro & Usopp",
+   "sub": "Revible Moment · approx. 23cm"
+  },
+  {
+   "image": "media/2026-12-03/src/1kuji-onep106-D.webp",
+   "name": "Perona vs. Usopp Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-01-09",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Perona vs Usopp",
+   "sub": "Revible Moment · approx. 26.5cm"
+  }
+ ]
+}

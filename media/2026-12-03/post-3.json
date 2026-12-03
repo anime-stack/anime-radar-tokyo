@@ -1,0 +1,89 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Good Smile · Dec 2026–Feb 2027",
+ "title": "Chainsaw Man Nendoroids",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec '26–Feb '27"
+  },
+  {
+   "label": "Price",
+   "value": "¥3,900–¥11,000"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/gsc-1141477.jpg",
+   "name": "Nendoroid Angel Devil",
+   "maker": "Good Smile Company",
+   "price": "¥7,300",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://www.goodsmile.com/en/product/1141477",
+   "image_license": "official",
+   "credit": "Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/gsc-1141783.jpg",
+   "name": "Nendoroid Doll Reze",
+   "maker": "Good Smile Company",
+   "price": "¥9,800",
+   "date": "2026-12",
+   "badge": "Dec 2026",
+   "source_url": "https://www.goodsmile.com/en/product/1141783",
+   "image_license": "official",
+   "credit": "Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/gsc-11572.jpg",
+   "name": "Nendoroid Doll Denji",
+   "maker": "Good Smile Company",
+   "price": "¥11,000",
+   "date": "2026-12",
+   "badge": "Rerelease",
+   "source_url": "https://www.goodsmile.com/en/product/11572",
+   "image_license": "official",
+   "credit": "Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/gsc-1144811.jpg",
+   "name": "Nendoroid Power (Casual)",
+   "maker": "Good Smile Company",
+   "price": "¥3,900",
+   "date": "2027-01",
+   "badge": "Jan 2027",
+   "source_url": "https://www.goodsmile.com/en/product/1144811",
+   "image_license": "official",
+   "credit": "Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/gsc-1142519.jpg",
+   "name": "Nendoroid Doll Makima",
+   "maker": "Good Smile Company",
+   "price": "¥9,800",
+   "date": "2027-02",
+   "badge": "Feb 2027",
+   "source_url": "https://www.goodsmile.com/en/product/1142519",
+   "image_license": "official",
+   "credit": "Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/gsc-1142517.jpg",
+   "name": "Nendoroid Doll Aki Hayakawa",
+   "maker": "Good Smile Company",
+   "price": "¥10,000",
+   "date": "2027-02",
+   "badge": "Feb 2027",
+   "source_url": "https://www.goodsmile.com/en/product/1142517",
+   "image_license": "official",
+   "credit": "Good Smile Company"
+  }
+ ]
+}

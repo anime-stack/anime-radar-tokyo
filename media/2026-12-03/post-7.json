@@ -1,0 +1,89 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Z Warriors · Mar–Aug 2027",
+ "title": "New DBZ S.H.Figuarts",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar–Aug 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥6,600–¥8,800"
+  },
+  {
+   "label": "New items",
+   "value": "6"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/tamashii-16034.webp",
+   "name": "Trunks",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-03",
+   "badge": "Mar 2027",
+   "source_url": "https://tamashiiweb.com/item/16034/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-16081.webp",
+   "name": "Tien Shinhan",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-05",
+   "badge": "May 2027",
+   "source_url": "https://tamashiiweb.com/item/16081/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-16082.webp",
+   "name": "Chiaotzu",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥6,600",
+   "date": "2027-05",
+   "badge": "May 2027",
+   "source_url": "https://tamashiiweb.com/item/16082/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-16080.webp",
+   "name": "Yamcha",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-06",
+   "badge": "Jun 2027",
+   "source_url": "https://tamashiiweb.com/item/16080/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-16221.webp",
+   "name": "Piccolo",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "badge": "Jul 2027",
+   "source_url": "https://tamashiiweb.com/item/16221/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  },
+  {
+   "image": "media/2026-12-03/src/tamashii-16222.webp",
+   "name": "Krillin",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥7,150",
+   "date": "2027-08",
+   "badge": "Aug 2027",
+   "source_url": "https://tamashiiweb.com/item/16222/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS"
+  }
+ ]
+}

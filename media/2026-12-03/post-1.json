@@ -1,0 +1,64 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "Culling Game goods · Mar 2027",
+ "title": "Jujutsu Kaisen goods",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥1,672–¥3,355"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "stamp": "NOT JUST FIGURES",
+ "items": [
+  {
+   "image": "media/2026-12-03/src/sunrisepop-1147409.jpg",
+   "name": "Kogane Plush Keychain",
+   "maker": "SUNRISEPOP",
+   "price": "¥2,156",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147409",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/sunrisepop-1147410.jpg",
+   "name": "Kogane Night Light",
+   "maker": "SUNRISEPOP",
+   "price": "¥3,355",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147410",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/sunrisepop-1147411.jpg",
+   "name": "Kogane Bag",
+   "maker": "SUNRISEPOP",
+   "price": "¥3,113",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147411",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company"
+  },
+  {
+   "image": "media/2026-12-03/src/sunrisepop-1147407.jpg",
+   "name": "PU Ball Blind Box (6 types)",
+   "maker": "SUNRISEPOP",
+   "price": "¥1,672",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147407",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company"
+  }
+ ]
+}
