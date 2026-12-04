@@ -1,0 +1,67 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Look Up · Feb–Jul 2027",
+ "title": "New NARUTO Look Up figures",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Jul 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥4,620 each"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6022.jpg",
+   "name": "Look Up NARUTO Shippuden Jiraiya",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6022/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6023.jpg",
+   "name": "Look Up NARUTO Shippuden Naruto Uzumaki Grinning Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6023/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6120.jpg",
+   "name": "Look Up NARUTO Shippuden Gaara Smiling Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6120/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6228.jpg",
+   "name": "Look Up NARUTO Shippuden Kakashi Hatake ver.2",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6228/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  }
+ ]
+}

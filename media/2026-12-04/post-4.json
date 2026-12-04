@@ -1,0 +1,67 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Look Up + S.H.Figuarts · Jan–May 2027",
+ "title": "New HUNTER×HUNTER figures",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥9,900"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5964.jpg",
+   "name": "Look Up HUNTER×HUNTER Killua Zoldyck",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5964/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5965.jpg",
+   "name": "Look Up HUNTER×HUNTER Gon Freecss",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5965/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6185.jpg",
+   "name": "Look Up HUNTER×HUNTER Chrollo Lucilfer",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6185/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16225.webp",
+   "name": "S.H.Figuarts Neferpitou",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16225/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  }
+ ]
+}

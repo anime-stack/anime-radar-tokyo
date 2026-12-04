@@ -182,6 +182,7 @@ def product_layer(path, w, h):
                 cut.save(cache)
             except OSError:
                 pass
+    if cut is not None:
         bbox = cut.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
         if bbox:
             cut = cut.crop(bbox)

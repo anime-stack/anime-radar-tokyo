@@ -1,0 +1,67 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Look Up · Figuarts ZERO · S.H.Figuarts",
+ "title": "New Dragon Ball figures",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥12,100"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5869.jpg",
+   "name": "Look Up Dragon Ball DAIMA Super Saiyan Vegeta (Mini)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5869/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5870.jpg",
+   "name": "Look Up Dragon Ball DAIMA Super Saiyan Son Goku (Mini)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5870/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/tamashii-15909.webp",
+   "name": "Figuarts ZERO [STARTune] Son Goku -Arrival at the Battleground-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/15909/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16237.webp",
+   "name": "S.H.Figuarts Shenron",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥12,100",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16237/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}

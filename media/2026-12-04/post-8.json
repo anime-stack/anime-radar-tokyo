@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "¥4,620 to ¥11,000 · Naruto & Sasuke",
+ "title": "Naruto figures at 4 price points",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥11,000"
+  },
+  {
+   "label": "Lines",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6023.jpg",
+   "name": "Look Up NARUTO Shippuden Naruto Uzumaki Grinning Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6023/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/tamashii-15910.webp",
+   "name": "Figuarts ZERO [STARTune] Naruto Uzumaki -Will to Become Hokage-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-01",
+   "source_url": "https://tamashiiweb.com/item/15910/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16244.webp",
+   "name": "S.H.Figuarts Sasuke Uchiha -Lone Shinobi Who Burns Through the Darkness-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16244/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16036.webp",
+   "name": "Figuarts ZERO Naruto Uzumaki -NARUTO 72 series- 29",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥11,000",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16036/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  }
+ ],
+ "stamp": "PRICE LADDER"
+}

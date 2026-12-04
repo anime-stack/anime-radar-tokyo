@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "S.H.Figuarts + Look Up · Jan–Jun 2027",
+ "title": "Demon Slayer figure collection",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥11,000"
+  },
+  {
+   "label": "Lines",
+   "value": "2"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16148.webp",
+   "name": "S.H.Figuarts Mitsuri Kanroji",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥11,000",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16148/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16160.webp",
+   "name": "S.H.Figuarts Kyojuro Rengoku",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,350",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16160/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6116.jpg",
+   "name": "Look Up Demon Slayer Zenitsu Agatsuma \"Mun!\" Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6116/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5953.jpg",
+   "name": "Look Up Demon Slayer Koyuki",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5953/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ],
+ "stamp": "COLLECTION"
+}

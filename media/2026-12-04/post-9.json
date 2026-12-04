@@ -1,0 +1,99 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "DRAGON OMNIBUS · ¥800/draw",
+ "title": "Dragon Ball Ichiban Kuji prizes",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Early May 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–E + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_do2-A.webp",
+   "name": "Goku",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-B.webp",
+   "name": "Gohan",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE · ~10 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-C.webp",
+   "name": "Piccolo",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-D.webp",
+   "name": "Frieza",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-E.webp",
+   "name": "Cell",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "sub": "MASTERLISE · ~20 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-LastOne.webp",
+   "name": "Goku & Gohan",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "MASTERLISE PLUS · 2 figures"
+  }
+ ]
+}

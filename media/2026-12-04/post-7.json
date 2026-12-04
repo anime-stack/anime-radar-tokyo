@@ -1,0 +1,67 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Look Up · all Dec 2026",
+ "title": "One Piece Look Up for December",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,180–¥4,620"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5876.jpg",
+   "name": "Look Up ONE PIECE Shanks Childhood Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5876/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "New Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5875.jpg",
+   "name": "Look Up ONE PIECE Buggy Childhood Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5875/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "New Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5827.jpg",
+   "name": "Look Up ONE PIECE Perona",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Restock Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5828.jpg",
+   "name": "Look Up ONE PIECE Portgas D. Ace",
+   "maker": "MegaHouse",
+   "price": "¥4,180",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5828/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Restock Dec 2026"
+  }
+ ]
+}

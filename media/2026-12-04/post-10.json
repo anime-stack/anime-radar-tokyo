@@ -1,0 +1,99 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Elbaph Arc · ¥800/draw",
+ "title": "One Piece Ichiban Kuji: Elbaph Arc",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Late Apr 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–E + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/1kuji-onep108-A.webp",
+   "name": "Luffy Gear 5",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE EXPIECE · ~12 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-B.webp",
+   "name": "Loki",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE EXTRA · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-C.webp",
+   "name": "St. Gunko",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE EXPIECE · ~20 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-D.webp",
+   "name": "Loki (child)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "Childhood Figure · ~9.5 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-E.webp",
+   "name": "Hajrudin (child)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "sub": "Childhood Figure · ~7.5 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-LastOne.webp",
+   "name": "Shamrock & Cerberus",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "Revible Moment · 2 figures"
+  }
+ ]
+}
