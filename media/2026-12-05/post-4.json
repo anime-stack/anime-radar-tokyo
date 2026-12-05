@@ -1,0 +1,67 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "Figuarts + Look Up · Dec 2026–Aug 2027",
+ "title": "Dragon Ball figure collection",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥12,100"
+  },
+  {
+   "label": "Lines",
+   "value": "3"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-05",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16237.webp",
+   "name": "S.H.Figuarts Shenron",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥12,100",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16237/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16234.webp",
+   "name": "S.H.Figuarts Super Saiyan Trunks",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16234/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-15909.webp",
+   "name": "Figuarts ZERO [STARTune] Son Goku",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/15909/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5869.jpg",
+   "name": "Look Up DAIMA Super Saiyan Vegeta",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5869/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  }
+ ]
+}

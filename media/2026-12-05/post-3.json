@@ -1,0 +1,67 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "Nendoroid Doll · Dec 2026–Feb 2027",
+ "title": "Chainsaw Man Nendoroid Dolls",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥9,800–¥11,000"
+  },
+  {
+   "label": "Lines",
+   "value": "Nendoroid Doll"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-05",
+ "items": [
+  {
+   "image": "pool/img/gsc-1141783.jpg",
+   "name": "Nendoroid Doll Reze",
+   "maker": "Good Smile Company",
+   "price": "¥9,800",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141783",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/gsc-11572.jpg",
+   "name": "Nendoroid Doll Denji (re-release)",
+   "maker": "Good Smile Company",
+   "price": "¥11,000",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/11572",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/gsc-1142519.jpg",
+   "name": "Nendoroid Doll Makima",
+   "maker": "Good Smile Company",
+   "price": "¥9,800",
+   "date": "2027-02",
+   "source_url": "https://www.goodsmile.com/en/product/1142519",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/gsc-1142517.jpg",
+   "name": "Nendoroid Doll Aki Hayakawa",
+   "maker": "Good Smile Company",
+   "price": "¥10,000",
+   "date": "2027-02",
+   "source_url": "https://www.goodsmile.com/en/product/1142517",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Feb 2027"
+  }
+ ]
+}

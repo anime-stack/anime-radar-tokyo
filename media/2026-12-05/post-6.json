@@ -1,0 +1,75 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Love Song · ¥850/draw · on sale now",
+ "title": "One Piece Ichiban Kuji: Love Song",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Oct 29, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Online + shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-05",
+ "items": [
+  {
+   "image": "pool/img/1kuji-onep_o12-A.webp",
+   "name": "Luffy",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE EXPIECE · ~19 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep_o12-B.webp",
+   "name": "Nami",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE EXPIECE · ~18 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep_o12-C.webp",
+   "name": "Montblanc Cricket",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE EXPIECE · ~24 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep_o12-D.webp",
+   "name": "Wyper",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE EXPIECE · ~19 cm"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Memory of Heroines · ¥790/draw",
+ "title": "One Piece Kuji: Royal Princess",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 5, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Online + shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-05",
+ "items": [
+  {
+   "image": "pool/img/1kuji-onep107-A.webp",
+   "name": "Nefeltari Vivi",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE EXPIECE · ~20 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-B.webp",
+   "name": "Rebecca",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE EXPIECE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-C.webp",
+   "name": "Vinsmoke Reiju",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE EXPIECE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-D.webp",
+   "name": "Jewelry Bonney",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE EXPIECE · ~10 cm"
+  }
+ ]
+}

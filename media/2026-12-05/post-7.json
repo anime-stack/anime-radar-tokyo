@@ -1,0 +1,75 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Hidan & Kakuzu Arc re-release · ¥790/draw",
+ "title": "Naruto Ichiban Kuji: Hidan & Kakuzu",
+ "facts": [
+  {
+   "label": "Preorders",
+   "value": "Dec 3–21, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Ichiban Kuji Online"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-05",
+ "items": [
+  {
+   "image": "pool/img/1kuji-naruto11-2-A.webp",
+   "name": "Shikamaru Nara",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-B.webp",
+   "name": "Asuma Sarutobi",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE · ~27 cm"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-C.webp",
+   "name": "Hidan",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-D.webp",
+   "name": "Kakuzu",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥790/draw",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE · ~26 cm"
+  }
+ ]
+}
