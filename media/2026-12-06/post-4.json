@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "USED PRIZE FINDS",
+ "kicker": "One Piece prize figures · all under ¥3,000",
+ "title": "One Piece figures from ¥1,650",
+ "facts": [
+  {
+   "label": "Price range (used)",
+   "value": "¥1,650–¥2,750"
+  },
+  {
+   "label": "Shop",
+   "value": "Mandarake"
+  },
+  {
+   "label": "Type",
+   "value": "Prize figures"
+  }
+ ],
+ "footer": "Used price at Mandarake, tax incl. · checked 2026-12-06",
+ "items": [
+  {
+   "image": "pool/img/bsp-2816421.jpg",
+   "name": "King of Artist Monkey D. Luffy -Elbaph-",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,650",
+   "date": "2026-10",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1352672086&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Used"
+  },
+  {
+   "image": "pool/img/bsp-2816423.jpg",
+   "name": "Battle Record Collection Roronoa Zoro III",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,650",
+   "date": "2026-10",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1353030405&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Used"
+  },
+  {
+   "image": "pool/img/bsp-2752434.jpg",
+   "name": "Battle Record Collection Sanji II",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,650",
+   "date": "2025-09",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1310146122&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Used"
+  },
+  {
+   "image": "pool/img/bsp-2591074.jpg",
+   "name": "King of Artist The Trafalgar Law -Wano Country-",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥2,750",
+   "date": "2022-12",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1216539193&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Used"
+  }
+ ]
+}

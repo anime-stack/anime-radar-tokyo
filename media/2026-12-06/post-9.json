@@ -1,0 +1,99 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Demon Siblings · ¥850/draw",
+ "title": "Demon Slayer Kuji: Demon Siblings",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Dec 21, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Online & official shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–G + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-06",
+ "items": [
+  {
+   "image": "pool/img/1kuji-kimetsu31-A.webp",
+   "name": "Tengen Uzui",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE · ~26 cm"
+  },
+  {
+   "image": "pool/img/1kuji-kimetsu31-B.webp",
+   "name": "Gyutaro",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE · ~19 cm"
+  },
+  {
+   "image": "pool/img/1kuji-kimetsu31-C.webp",
+   "name": "Chokonokko figures",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "7 designs · ~4.5 cm"
+  },
+  {
+   "image": "pool/img/1kuji-kimetsu31-D.webp",
+   "name": "Big metallic sheet",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "B3 size"
+  },
+  {
+   "image": "pool/img/1kuji-kimetsu31-E.webp",
+   "name": "Acrylic charms",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "sub": "Corps ver. · 11 types"
+  },
+  {
+   "image": "pool/img/1kuji-kimetsu31-LastOne.webp",
+   "name": "Daki",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "MASTERLISE · ~24 cm"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "DRAGONBALL SNAP COLLECTION 3 · ¥800/draw",
+ "title": "Dragon Ball Kuji: Snap Collection 3",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Mar 13, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Seven-Eleven & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-06",
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_sc3-A.webp",
+   "name": "Bulma & Son Goku",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "SNAP FIGURE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_sc3-B.webp",
+   "name": "Trunks, Bulma & Baby Trunks",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "SNAP FIGURE · ~24 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_sc3-C.webp",
+   "name": "Yamcha & Puar",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "SNAP FIGURE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_sc3-LastOne.webp",
+   "name": "Son Goku & Bulma",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "SNAP FIGURE · ~18 cm"
+  }
+ ]
+}

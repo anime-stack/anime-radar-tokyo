@@ -1,0 +1,89 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "WALLSTAR + Figuarts ZERO · all under ¥3,600",
+ "title": "New One Piece figures under ¥3,600",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥2,750–¥3,520"
+  },
+  {
+   "label": "New items",
+   "value": "6"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-06",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6079.jpg",
+   "name": "WALLSTAR Monkey D. Luffy Gear 5",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6078.jpg",
+   "name": "WALLSTAR ONE PIECE Roronoa Zoro",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6078/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6127.jpg",
+   "name": "WALLSTAR ONE PIECE Nami (Elbaph Arc)",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6127/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6128.jpg",
+   "name": "WALLSTAR ONE PIECE Monkey D. Luffy (Elbaph Arc)",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6128/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16072.webp",
+   "name": "Figuarts ZERO Straw Hat Luffy",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥3,520",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16072/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16073.webp",
+   "name": "Figuarts ZERO Cotton-Candy-Loving Chopper",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥2,750",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16073/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  }
+ ]
+}

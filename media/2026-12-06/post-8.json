@@ -1,0 +1,99 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Fantastic Adventure 3 · ¥800/draw",
+ "title": "Dragon Ball Fantastic Adventure 3",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Nov 28, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Convenience stores"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–I + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-06",
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_fa3-A.webp",
+   "name": "Goku, Bulma, Oolong",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "Ox-King's car · ~20 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-B.webp",
+   "name": "Lunch tissue case",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "~23 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-C.webp",
+   "name": "Title-page blanket",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "~100 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-D.webp",
+   "name": "Rice bowl",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "2 designs · ~12 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-E.webp",
+   "name": "Chirarin Friends",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "sub": "3 designs · ~5 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-LastOne.webp",
+   "name": "Goku & Bulma",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "Figure · ~17 cm"
+  }
+ ]
+}
