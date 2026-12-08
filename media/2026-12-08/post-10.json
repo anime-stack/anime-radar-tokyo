@@ -1,0 +1,99 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Phantom Troupe ① · ¥850/draw",
+ "title": "HxH Kuji: Phantom Troupe",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Mar 12, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "FamilyMart & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–G"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-08",
+ "items": [
+  {
+   "image": "pool/img/kuji-hxh12-a.webp",
+   "name": "Chrollo",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE · ~26 cm"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-b.webp",
+   "name": "Nobunaga",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE · ~22 cm"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-c.webp",
+   "name": "Uvogin",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE EXTRA · ~34 cm"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-e.webp",
+   "name": "Pakunoda",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "sub": "MASTERLISE · ~27 cm"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-f.webp",
+   "name": "Kortopi",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "F",
+   "sub": "MASTERLISE · ~18 cm"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-g.webp",
+   "name": "Hisoka",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "G",
+   "sub": "MASTERLISE · ~27 cm"
+  }
+ ]
+}

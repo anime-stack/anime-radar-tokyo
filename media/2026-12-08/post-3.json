@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "MINI GOODS",
+ "kicker": "Jujutsu Kaisen · Jan–Jun 2027",
+ "title": "Jujutsu Kaisen minis from ¥825",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥825–¥4,950"
+  },
+  {
+   "label": "Lines",
+   "value": "Tobimas · Chokorin · Candy"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-08",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6011.jpg",
+   "name": "Nyan-tomo Big Jujutsu Nyanko: Gojo / Geto",
+   "maker": "MegaHouse",
+   "price": "¥4,950",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Restock · Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6057.jpg",
+   "name": "Tobimas Jujutsu Kaisen (each)",
+   "maker": "MegaHouse",
+   "price": "¥1,210",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6057/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6056.jpg",
+   "name": "Chokorin Collection Jujutsu Kaisen (each)",
+   "maker": "MegaHouse",
+   "price": "¥935",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6056/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6220.jpg",
+   "name": "Clear Candy Figures: Culling Game (each)",
+   "maker": "MegaHouse",
+   "price": "¥825",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6220/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}

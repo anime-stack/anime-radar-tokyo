@@ -1,0 +1,75 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Their Stories · ¥850/draw · on sale now",
+ "title": "My Hero Kuji: Their Stories",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Nov 30, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Kuji ONLINE & shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–H + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-08",
+ "items": [
+  {
+   "image": "pool/img/1kuji-myhero48-A.webp",
+   "name": "Ochaco Uraraka",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE · ~22 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero48-B.webp",
+   "name": "Tsuyu Asui",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero48-C.webp",
+   "name": "Toru Hagakure",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE · ~22 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero48-D.webp",
+   "name": "Nejire Hado",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE · ~23 cm"
+  }
+ ]
+}

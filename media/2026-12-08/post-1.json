@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "LOOK UP LINEUP",
+ "kicker": "MegaHouse Look Up · Apr–Jul 2027",
+ "title": "NARUTO Look Up: next wave",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥4,620"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-08",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6068.jpg",
+   "name": "Look Up NARUTO Shippuden Neji Hyuga",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6068/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6069.jpg",
+   "name": "Look Up NARUTO Shippuden Rock Lee",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6069/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6121.jpg",
+   "name": "Look Up NARUTO Shippuden Shikamaru (smiling)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6121/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6167.jpg",
+   "name": "Look Up NARUTO Shippuden Sasori",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6167/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Restock · Jul 2027"
+  }
+ ]
+}

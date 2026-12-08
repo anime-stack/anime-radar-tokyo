@@ -1,0 +1,90 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "LOOK UP LINEUP",
+ "kicker": "MegaHouse Look Up · Jan–May 2027",
+ "title": "BLEACH Look Up: 6 coming",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥4,730 each"
+  },
+  {
+   "label": "Items",
+   "value": "6 (2 restocks)"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-08",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5940.jpg",
+   "name": "BLEACH Ichigo",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5940/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Restock · Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5939.jpg",
+   "name": "BLEACH Byakuya",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5939/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Restock · Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6025.jpg",
+   "name": "BLEACH Hitsugaya",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6025/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6026.jpg",
+   "name": "BLEACH Shinji",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6026/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6071.jpg",
+   "name": "BLEACH Aizen",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6071/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6119.jpg",
+   "name": "BLEACH Ulquiorra",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6119/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

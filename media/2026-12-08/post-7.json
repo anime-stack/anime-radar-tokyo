@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "MINI GOODS",
+ "kicker": "My Hero Academia · MegaHouse · Feb–May 2027",
+ "title": "My Hero Academia minis from ¥880",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥1,760"
+  },
+  {
+   "label": "Release",
+   "value": "Feb–May 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-08",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6113.jpg",
+   "name": "Miniature Collection Look Up minis (each)",
+   "maker": "MegaHouse",
+   "price": "¥880",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6113/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6058.jpg",
+   "name": "Tobimas My Hero Academia (each)",
+   "maker": "MegaHouse",
+   "price": "¥1,210",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6058/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6010.jpg",
+   "name": "Tea Time cup-edge figures (each)",
+   "maker": "MegaHouse",
+   "price": "¥990",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6010/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6062.jpg",
+   "name": "Oyasumi Hero Nyanko (each)",
+   "maker": "MegaHouse",
+   "price": "¥1,760",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6062/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "MINI MASCOTS",
+ "kicker": "NARUTO · MegaHouse · Feb–Jun 2027",
+ "title": "NARUTO mini mascots from ¥935",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥1,980"
+  },
+  {
+   "label": "Release",
+   "value": "Feb–Jun 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-08",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6059.jpg",
+   "name": "Chime-Mega NARUTO Shippuden Mascots [1] (each)",
+   "maker": "MegaHouse",
+   "price": "¥1,760",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6059/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6214.jpg",
+   "name": "Chokorin Collection NARUTO (each)",
+   "maker": "MegaHouse",
+   "price": "¥935",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6214/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Restock · May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6061.jpg",
+   "name": "Oyasumi Nyaruto: Akatsuki Part 1 (each)",
+   "maker": "MegaHouse",
+   "price": "¥1,650",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6061/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6223.jpg",
+   "name": "Nyaruto! Shrimp Tempura Jutsu (each)",
+   "maker": "MegaHouse",
+   "price": "¥1,980",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6223/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}
