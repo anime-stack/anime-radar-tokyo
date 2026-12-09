@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "lineup",
+ "stamp": "HIGH VS LOW",
+ "kicker": "Same Goku, ¥1,980 to ¥11,000",
+ "title": "Goku at 4 price points",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥1,980–¥11,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Lines",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-09",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6060.jpg",
+   "name": "Yura-Colle Goku on Flying Nimbus",
+   "maker": "MegaHouse",
+   "price": "¥1,980",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6060/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/tamashii-15355.jpg",
+   "name": "S.H.Figuarts Super Saiyan Goku",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2026-10",
+   "source_url": "https://tamashiiweb.com/item/15355/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Oct 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5534.jpg",
+   "name": "Desktop Real McCoy Goku 01",
+   "maker": "MegaHouse",
+   "price": "¥8,580",
+   "date": "2026-06",
+   "source_url": "https://www.megahobby.jp/products/item/5534/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2026"
+  },
+  {
+   "image": "pool/img/tamashii-15597.jpg",
+   "name": "Figuarts ZERO Super Saiyan Goku",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥11,000",
+   "date": "2026-03",
+   "source_url": "https://tamashiiweb.com/item/15597/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2026"
+  }
+ ]
+}

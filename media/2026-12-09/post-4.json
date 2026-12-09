@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "ALL UNDER ¥5,000",
+ "kicker": "Four headline heroes · Jan–Jul 2027",
+ "title": "Headline heroes under ¥5,000",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥4,730"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Lines",
+   "value": "3"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-09",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5870.jpg",
+   "name": "Look Up DAIMA Super Saiyan Goku",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5870/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5965.jpg",
+   "name": "Look Up HUNTER×HUNTER Gon Freecss",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5965/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16227.webp",
+   "name": "S.H.Figuarts Naruto Uzumaki",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16227/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5940.jpg",
+   "name": "Look Up BLEACH Ichigo Kurosaki",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5940/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ]
+}

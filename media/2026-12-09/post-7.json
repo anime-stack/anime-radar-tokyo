@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "list",
+ "stamp": "NARUTO WAVE",
+ "kicker": "NARUTO Shippuden · May–Jul 2027",
+ "title": "NARUTO Shippuden: 4 more for 2027",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥6,600"
+  },
+  {
+   "label": "Release",
+   "value": "May–Jul 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-09",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6121.jpg",
+   "name": "Look Up Shikamaru Nara (smiling ver.)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6121/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16227.webp",
+   "name": "S.H.Figuarts Naruto Uzumaki -Shippuden-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16227/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6167.jpg",
+   "name": "Look Up Sasori (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6167/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16243.webp",
+   "name": "S.H.Figuarts Ichiraku Ramen Set (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥6,600",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16243/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  }
+ ]
+}

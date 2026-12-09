@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "DRESS-UP & MINIS",
+ "kicker": "My Hero Academia · Jan–May 2027",
+ "title": "My Hero Academia: tiny goods",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥1,815"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-09",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5950.jpg",
+   "name": "Bakudog Poncho for Look Up",
+   "maker": "MegaHouse",
+   "price": "¥1,815",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5950/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5951.jpg",
+   "name": "Deku-sheep Poncho for Look Up",
+   "maker": "MegaHouse",
+   "price": "¥1,815",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5951/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6113.jpg",
+   "name": "Miniature Collection Look Up minis",
+   "maker": "MegaHouse",
+   "price": "¥880",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6113/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6062.jpg",
+   "name": "Oyasumi Hero Academia Nyanko",
+   "maker": "MegaHouse",
+   "price": "¥1,760",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6062/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

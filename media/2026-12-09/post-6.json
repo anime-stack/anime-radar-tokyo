@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "HIGH VS LOW",
+ "kicker": "Shanks & Buggy · ¥1,540 to ¥9,900",
+ "title": "Shanks & Buggy, from ¥1,540",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥1,540–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Incl.",
+   "value": "1 used prize"
+  }
+ ],
+ "footer": "JP retail, tax incl. · 1 used item (Mandarake)",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5875.jpg",
+   "name": "Look Up Buggy Childhood Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5875/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5876.jpg",
+   "name": "Look Up Shanks Childhood Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5876/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/tamashii-15962.webp",
+   "name": "S.H.Figuarts Shanks Marineford",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-01",
+   "source_url": "https://tamashiiweb.com/item/15962/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/bsp-2619713.jpg",
+   "name": "King of Artist Shanks (FILM RED)",
+   "maker": "BANDAI SPIRITS (Banpresto)",
+   "price": "¥1,540",
+   "date": "2022-10",
+   "source_url": "https://order.mandarake.co.jp/order/detailPage/item?itemCode=1355953091&lang=en",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Used"
+  }
+ ]
+}

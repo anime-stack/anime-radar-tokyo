@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "HIGH VS LOW",
+ "kicker": "Chainsaw Man · ¥3,900 to ¥9,900",
+ "title": "Chainsaw Man from ¥3,900",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥3,900–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Lines",
+   "value": "2"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-09",
+ "items": [
+  {
+   "image": "pool/img/gsc-1144811.jpg",
+   "name": "Nendoroid Power: Casual Outfit Ver.",
+   "maker": "Good Smile Company",
+   "price": "¥3,900",
+   "date": "2027-01",
+   "source_url": "https://www.goodsmile.com/en/product/1144811",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/gsc-1141477.jpg",
+   "name": "Nendoroid Angel Devil",
+   "maker": "Good Smile Company",
+   "price": "¥7,300",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141477",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/tamashii-16242.webp",
+   "name": "S.H.Figuarts Power (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16242/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16239.webp",
+   "name": "S.H.Figuarts Aki Hayakawa (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16239/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  }
+ ]
+}

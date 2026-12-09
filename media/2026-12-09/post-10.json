@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "ONE PIECE · Dec 2026–Jun 2027",
+ "title": "ONE PIECE: Whitebeard returns",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,320–¥22,000"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-09",
+ "items": [
+  {
+   "image": "pool/img/tamashii-15908.webp",
+   "name": "STARTune Luffy -Setting Out for the New World-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15908/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-6126.jpg",
+   "name": "Whitebeard Edward Newgate Ver.1.5",
+   "maker": "MegaHouse",
+   "price": "¥22,000",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6126/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6182.jpg",
+   "name": "Look Up ONE PIECE Koby",
+   "maker": "MegaHouse",
+   "price": "¥4,840",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6182/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16028.webp",
+   "name": "LUFFY's Memories of Adventure [Vol.4]",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥1,320",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/16028/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  }
+ ]
+}

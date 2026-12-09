@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "TRAITORS & ESPADA",
+ "kicker": "MegaHouse Look Up · Apr–May 2027",
+ "title": "BLEACH Look Up: the dark side",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price",
+   "value": "¥4,730 each"
+  },
+  {
+   "label": "Release",
+   "value": "Apr–May 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-09",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6070.jpg",
+   "name": "Look Up BLEACH Gin Ichimaru",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6070/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6071.jpg",
+   "name": "Look Up BLEACH Sosuke Aizen",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6071/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6118.jpg",
+   "name": "Look Up BLEACH Grimmjow Jaegerjaquez",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6118/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6119.jpg",
+   "name": "Look Up BLEACH Ulquiorra Cifer",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6119/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}
