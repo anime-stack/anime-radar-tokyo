@@ -1,0 +1,72 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Sasuke vs Itachi · ¥800/draw · Feb 2027",
+ "title": "Naruto Kuji: Sasuke vs Itachi",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 27, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–E + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "pool/img/1kuji-naruto12-A.webp",
+   "name": "Sasuke (Chidori)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-B.webp",
+   "name": "Itachi",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-C.webp",
+   "name": "Kisame",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-LastOne.webp",
+   "name": "Susanoo (Itachi)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "MASTERLISE"
+  }
+ ]
+}

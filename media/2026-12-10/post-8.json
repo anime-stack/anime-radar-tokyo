@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "list",
+ "stamp": "Z WARRIORS 2027",
+ "kicker": "Trunks, Piccolo and swaying mascots",
+ "title": "Dragon Ball figures for 2027",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,045–¥8,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-02",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16034.webp",
+   "name": "S.H.Figuarts Trunks (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16034/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16221.webp",
+   "name": "S.H.Figuarts Piccolo (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16221/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6060.jpg",
+   "name": "Yura-Colle DBZ Collection 01 (swaying mascots)",
+   "maker": "MegaHouse",
+   "price": "¥1,980",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6060/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6016.jpg",
+   "name": "Tobimas Dragon Ball vol.3 mascots",
+   "maker": "MegaHouse",
+   "price": "¥1,045",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6016/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ]
+}

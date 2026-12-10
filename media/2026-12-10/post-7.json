@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "HIGH VS LOW",
+ "kicker": "One Piece · ¥4,180 to ¥19,800",
+ "title": "One Piece at 4 price points",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥4,180–¥19,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Release",
+   "value": "Dec 2026–Apr 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-02",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5828.jpg",
+   "name": "Look Up Portgas D. Ace",
+   "maker": "MegaHouse",
+   "price": "¥4,180",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5828/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5827.jpg",
+   "name": "Look Up Perona",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/tamashii-16084.webp",
+   "name": "S.H.Figuarts Luffy New World Option Parts",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,950",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16084/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6008.jpg",
+   "name": "P.O.P LIMITED Bartolomeo (reissue)",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6008/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  }
+ ]
+}

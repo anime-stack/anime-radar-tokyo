@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "KOGANE MERCH",
+ "kicker": "Kogane merch + Nyanko · Jan–Mar 2027",
+ "title": "Cute Jujutsu Kaisen goods",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Mar 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥2,156–¥4,950"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "pool/img/sunrisepop-1147409.jpg",
+   "name": "Kogane Plushie (keychain, ~13 cm)",
+   "maker": "SUNRISEPOP",
+   "price": "¥2,156",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147409",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/sunrisepop-1147410.jpg",
+   "name": "Kogane Night Light",
+   "maker": "SUNRISEPOP",
+   "price": "¥3,355",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147410",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/sunrisepop-1147411.jpg",
+   "name": "Kogane Bag",
+   "maker": "SUNRISEPOP",
+   "price": "¥3,113",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147411",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6011.jpg",
+   "name": "Nyan-tomo Big Jujutsu Nyanko (Gojo / Geto)",
+   "maker": "MegaHouse",
+   "price": "¥4,950",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ]
+}
