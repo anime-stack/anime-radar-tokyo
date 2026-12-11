@@ -1,0 +1,76 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Memory of Heroines · ¥790/draw · from Feb 5",
+ "title": "One Piece Kuji: Royal Princess",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 5, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Online + official shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/1kuji-onep107-A.webp",
+   "name": "Nefeltari Vivi · ~20 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE EXPIECE · ~20 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-B.webp",
+   "name": "Rebecca · ~21 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE EXPIECE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-D.webp",
+   "name": "Jewelry Bonney · ~10 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE EXPIECE · ~10 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-LastOne.webp",
+   "name": "Shirahoshi · ~22 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "Last One",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "MASTERLISE EXTRA · ~22 cm"
+  }
+ ]
+}

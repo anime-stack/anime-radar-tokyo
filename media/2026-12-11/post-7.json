@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "Z WARRIORS 2027",
+ "kicker": "S.H.Figuarts · Mar–Aug 2027",
+ "title": "Dragon Ball Z S.H.Figuarts: 4 more",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥7,150–¥8,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16034.webp",
+   "name": "S.H.Figuarts Trunks (Z Warriors)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥8,800",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16034/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16221.webp",
+   "name": "S.H.Figuarts Piccolo (Z Warriors)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16221/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16222.webp",
+   "name": "S.H.Figuarts Krillin (Z Warriors)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥7,150",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16222/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16234.webp",
+   "name": "S.H.Figuarts Super Saiyan Trunks -The Boy from the Future-",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥8,250",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16234/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  }
+ ]
+}

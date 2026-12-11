@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "lineup",
+ "stamp": "ALL UNDER ¥5,000",
+ "kicker": "Jujutsu Kaisen · from ¥825 · Jan–Jun 2027",
+ "title": "Jujutsu Kaisen: cute & cheap",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥825–¥4,950"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6011-gojo.jpg",
+   "name": "Big Jujutsu Nyanko Satoru Gojo",
+   "maker": "MegaHouse",
+   "price": "¥4,950",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/sunrisepop-1147407.jpg",
+   "name": "PU Ball Blind Box (squeeze keychain)",
+   "maker": "SUNRISEPOP",
+   "price": "¥1,672",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147407",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6056.jpg",
+   "name": "Chokorin Collection mascots",
+   "maker": "MegaHouse",
+   "price": "¥935",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6056/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6220.jpg",
+   "name": "Colorful Clear Candy Figures (8 types)",
+   "maker": "MegaHouse",
+   "price": "¥825",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6220/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}

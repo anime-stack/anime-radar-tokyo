@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "lineup",
+ "stamp": "HIGH VS LOW",
+ "kicker": "One Piece · ¥1,100 to ¥22,000",
+ "title": "One Piece from ¥1,100 to ¥22,000",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥1,100–¥22,000"
+  },
+  {
+   "label": "Release",
+   "value": "Dec 2026–May 2027"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5949.jpg",
+   "name": "Nyanpiece Nyaan! DINER!",
+   "maker": "MegaHouse",
+   "price": "¥1,100",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5949/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/tamashii-16212.webp",
+   "name": "LUFFY's ONE PIECE × NBA 1/8 -ALL NBA TEAMS-",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥13,200",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16212/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6009.jpg",
+   "name": "P.O.P \"S.O.C\" Trafalgar Law Ver.R",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/6009/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-6050.jpg",
+   "name": "P.O.P Elevated Boost Gunko",
+   "maker": "MegaHouse",
+   "price": "¥22,000",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6050/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  }
+ ]
+}

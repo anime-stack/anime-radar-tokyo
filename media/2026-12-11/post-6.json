@@ -1,0 +1,76 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Hidan & Kakuzu Arc · ¥790/draw · until Dec 21",
+ "title": "Naruto Kuji: Akatsuki Returns",
+ "facts": [
+  {
+   "label": "Preorders",
+   "value": "Until Dec 21"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Online only"
+  },
+  {
+   "label": "Ships",
+   "value": "Jul 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/1kuji-naruto11-2-A.webp",
+   "name": "Shikamaru Nara · ~25 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-C.webp",
+   "name": "Hidan · ~25 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-D.webp",
+   "name": "Kakuzu · ~26 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE · ~26 cm"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-LastOne.webp",
+   "name": "Naruto: Rasenshuriken · ~25 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "Last One",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "MASTERLISE · ~25 cm"
+  }
+ ]
+}

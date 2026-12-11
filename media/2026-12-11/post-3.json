@@ -1,0 +1,76 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Sports Festival · ¥790/draw · from Feb 13",
+ "title": "My Hero Kuji: Sports Festival",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 13, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Lawson + stores"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–E + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-06",
+ "items": [
+  {
+   "image": "pool/img/1kuji-myhero49-A.webp",
+   "name": "Katsuki Bakugo · ~21 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-B.webp",
+   "name": "Fumikage Tokoyami · ~22 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE · ~22 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-C.webp",
+   "name": "Izuku Midoriya · ~16 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "MASTERLISE · ~16 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-D.webp",
+   "name": "Endeavor · ~29 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "MASTERLISE EXTRA · ~29 cm"
+  }
+ ]
+}

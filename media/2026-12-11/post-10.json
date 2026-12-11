@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "GRAIL STATUES",
+ "kicker": "MegaHouse P.O.P · Feb–Sep 2027",
+ "title": "One Piece P.O.P: ¥19,800 to ¥55,000",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Sep 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥19,800–¥55,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-03",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6008.jpg",
+   "name": "P.O.P LIMITED EDITION Bartolomeo (reissue)",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6008/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6052.jpg",
+   "name": "P.O.P SA-MAXIMUM Luffy Gear 4 10th LIMITED",
+   "maker": "MegaHouse",
+   "price": "¥27,500",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6052/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5852.jpg",
+   "name": "P.O.P \"Elevated Boost\" Nami",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/5852/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6156.jpg",
+   "name": "P.O.P \"ELB-MAXIMUM\" Loki",
+   "maker": "MegaHouse",
+   "price": "¥55,000",
+   "date": "2027-09",
+   "source_url": "https://www.megahobby.jp/products/item/6156/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Sep 2027"
+  }
+ ]
+}

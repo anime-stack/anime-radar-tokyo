@@ -1,0 +1,76 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Phantom Troupe ① · ¥850/draw · from Mar 12",
+ "title": "HxH Kuji: Phantom Troupe",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Mar 12, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "FamilyMart + stores"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–G"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-02",
+ "items": [
+  {
+   "image": "pool/img/kuji-hxh12-a.webp",
+   "name": "Chrollo",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-b.webp",
+   "name": "Nobunaga",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-e.webp",
+   "name": "Pakunoda",
+   "maker": "BANDAI SPIRITS",
+   "price": "E Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-g.webp",
+   "name": "Hisoka",
+   "maker": "BANDAI SPIRITS",
+   "price": "G Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "G",
+   "sub": "MASTERLISE"
+  }
+ ]
+}

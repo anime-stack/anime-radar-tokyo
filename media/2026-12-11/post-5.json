@@ -1,0 +1,76 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "SNAP FIGURES",
+ "kicker": "Snap Collection 3 · ¥800/draw · from Mar 13",
+ "title": "Dragon Ball Snap Figures",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Mar 13, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "7-Eleven + shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-06",
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_sc3-A.webp",
+   "name": "Bulma & Son Goku · Bulma ~21 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "SNAP FIGURE · Bulma ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_sc3-B.webp",
+   "name": "Trunks, Bulma & Baby Trunks · ~24 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "SNAP FIGURE · ~24 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_sc3-C.webp",
+   "name": "Yamcha & Puar · ~21 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "SNAP FIGURE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_sc3-D.webp",
+   "name": "Launch · ~21 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "SNAP FIGURE · ~21 cm"
+  }
+ ]
+}
