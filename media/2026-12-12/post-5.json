@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Chainsaw Man · Nendoroids & S.H.Figuarts · Dec 2026–Jul 2027",
+ "title": "Chainsaw Man: Denji, Power & more",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥3,900–¥11,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/gsc-11572.jpg",
+   "name": "Nendoroid Doll Denji (rerelease)",
+   "maker": "Good Smile Company",
+   "price": "¥11,000",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/11572",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/gsc-1144811.jpg",
+   "name": "Nendoroid Power: Casual Outfit Ver.",
+   "maker": "Good Smile Company",
+   "price": "¥3,900",
+   "date": "2027-01",
+   "source_url": "https://www.goodsmile.com/en/product/1144811",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16240.webp",
+   "name": "S.H.Figuarts Makima (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16240/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16239.webp",
+   "name": "S.H.Figuarts Aki Hayakawa (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16239/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Dragon Ball · ¥800/draw · early May 2027",
+ "title": "Dragon Ball Kuji: Decisive Battle",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Early May 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "In stores"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–E + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_do2-A.webp",
+   "name": "Son Goku · ~25 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "A",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-B.webp",
+   "name": "Son Gohan · ~10 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "B",
+   "sub": "MASTERLISE · ~10 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-C.webp",
+   "name": "Piccolo · ~25 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "C",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-D.webp",
+   "name": "Frieza · ~21 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "D",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-E.webp",
+   "name": "Cell · ~20 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "E Prize",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "E",
+   "sub": "MASTERLISE · ~20 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-LastOne.webp",
+   "name": "Son Goku & Son Gohan · 2-piece set",
+   "maker": "BANDAI SPIRITS",
+   "price": "Last One",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "Last One",
+   "sub": "MASTERLISE PLUS · ~25 / ~18 cm"
+  }
+ ]
+}

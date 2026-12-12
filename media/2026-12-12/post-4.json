@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "ALL UNDER ¥3,000",
+ "kicker": "One Piece · from ¥1,100 · Dec 2026–Apr 2027",
+ "title": "One Piece goods from ¥1,100",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥1,100–¥2,750"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Release",
+   "value": "Dec 2026–Apr 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5949.jpg",
+   "name": "Nyanpiece Nyaan! DINER!",
+   "maker": "MegaHouse",
+   "price": "¥1,100",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5949/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-6108.jpg",
+   "name": "RUBIK'S ID ONE PIECE",
+   "maker": "MegaHouse",
+   "price": "¥1,320",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6108/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16028.webp",
+   "name": "LUFFY's Memories of Adventure Vol.4",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥1,320",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/16028/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16073.webp",
+   "name": "Figuarts ZERO Cotton-Candy-Loving Chopper",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥2,750",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16073/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  }
+ ]
+}

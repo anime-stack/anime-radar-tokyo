@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "MINIS & MASCOTS",
+ "kicker": "Dragon Ball · from ¥1,045 · Dec 2026–Apr 2027",
+ "title": "Dragon Ball minis from ¥1,045",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥1,045–¥4,620"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Release",
+   "value": "Dec 2026–Apr 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6016.jpg",
+   "name": "Tobimas Dragon Ball vol.3 mascots",
+   "maker": "MegaHouse",
+   "price": "¥1,045",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6016/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6060.jpg",
+   "name": "Yura-Colle Dragon Ball Z Collection 01",
+   "maker": "MegaHouse",
+   "price": "¥1,980",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6060/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5870.jpg",
+   "name": "Look Up DAIMA Super Saiyan Goku (Mini)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5870/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5869.jpg",
+   "name": "Look Up DAIMA Super Saiyan Vegeta (Mini)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5869/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  }
+ ]
+}

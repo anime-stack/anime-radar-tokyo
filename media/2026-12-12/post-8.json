@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "ONE PIECE WALLSTAR · ¥2,970 each · Feb–May 2027",
+ "title": "WALLSTAR: 4 for ¥2,970 each",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥2,970 each"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6079.jpg",
+   "name": "WALLSTAR Luffy Gear 5",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6078.jpg",
+   "name": "WALLSTAR Roronoa Zoro",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6078/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6127.jpg",
+   "name": "WALLSTAR Nami (Elbaph Arc)",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6127/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6128.jpg",
+   "name": "WALLSTAR Luffy (Elbaph Arc)",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6128/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

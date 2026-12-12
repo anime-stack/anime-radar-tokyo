@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "SAME LUFFY, 4 PRICES",
+ "kicker": "One Piece · ¥3,520 to ¥27,500",
+ "title": "Luffy at 4 price points",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥3,520–¥27,500"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Release",
+   "value": "Dec 2026–Apr 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16072.webp",
+   "name": "Figuarts ZERO Straw Hat Luffy",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥3,520",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16072/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/tamashii-15908.webp",
+   "name": "STARTune Luffy -Setting Out for the New World-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15908/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/tamashii-16083.webp",
+   "name": "S.H.Figuarts Luffy -New World-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16083/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6052.jpg",
+   "name": "P.O.P SA-MAXIMUM Luffy Gear 4 10th LIMITED",
+   "maker": "MegaHouse",
+   "price": "¥27,500",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6052/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  }
+ ]
+}
