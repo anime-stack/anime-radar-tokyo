@@ -26,7 +26,7 @@
  "items": [
   {
    "image": "pool/img/kuji-pk30th_2-a.webp",
-   "name": "Acrylic Perpetual Calendar · 20 cm",
+   "name": "Acrylic Calendar",
    "maker": "BANDAI SPIRITS",
    "price": "A Prize",
    "date": "2026-12",
@@ -35,11 +35,11 @@
    "credit": "BANDAI SPIRITS",
    "badge": "Dec 2026",
    "prize": "A",
-   "sub": "30th Anniversary · 20 cm"
+   "sub": "Perpetual · 20 cm"
   },
   {
    "image": "pool/img/kuji-pk30th_2-c.webp",
-   "name": "Unova Starter Trio Plush · 13–17 cm",
+   "name": "Unova Starters Plush",
    "maker": "BANDAI SPIRITS",
    "price": "C Prize",
    "date": "2026-12",
@@ -48,11 +48,11 @@
    "credit": "BANDAI SPIRITS",
    "badge": "Dec 2026",
    "prize": "C",
-   "sub": "Snivy · Tepig · Oshawott"
+   "sub": "Gen 5 · 13–17 cm"
   },
   {
    "image": "pool/img/kuji-pk30th_2-d.webp",
-   "name": "Kalos Starter Trio Plush · 12–14 cm",
+   "name": "Kalos Starters Plush",
    "maker": "BANDAI SPIRITS",
    "price": "D Prize",
    "date": "2026-12",
@@ -61,11 +61,11 @@
    "credit": "BANDAI SPIRITS",
    "badge": "Dec 2026",
    "prize": "D",
-   "sub": "Chespin · Fennekin · Froakie"
+   "sub": "Gen 6 · 12–14 cm"
   },
   {
    "image": "pool/img/kuji-pk30th_2-f.webp",
-   "name": "Galar Starter Trio Plush · 11–15 cm",
+   "name": "Galar Starters Plush",
    "maker": "BANDAI SPIRITS",
    "price": "F Prize",
    "date": "2026-12",
@@ -74,11 +74,11 @@
    "credit": "BANDAI SPIRITS",
    "badge": "Dec 2026",
    "prize": "F",
-   "sub": "Grookey · Scorbunny · Sobble"
+   "sub": "Gen 8 · 11–15 cm"
   },
   {
    "image": "pool/img/kuji-pk30th_2-g.webp",
-   "name": "Paldea Starter Trio Plush · 14 cm",
+   "name": "Paldea Starters Plush",
    "maker": "BANDAI SPIRITS",
    "price": "G Prize",
    "date": "2026-12",
@@ -87,11 +87,11 @@
    "credit": "BANDAI SPIRITS",
    "badge": "Dec 2026",
    "prize": "G",
-   "sub": "Sprigatito · Fuecoco · Quaxly"
+   "sub": "Gen 9 · 14 cm"
   },
   {
    "image": "pool/img/kuji-pk30th_2-lastone.webp",
-   "name": "Pikachu (Female) Plush · 50 cm",
+   "name": "Pikachu Plush",
    "maker": "BANDAI SPIRITS",
    "price": "Last One",
    "date": "2026-12",
@@ -100,7 +100,7 @@
    "credit": "BANDAI SPIRITS",
    "badge": "Dec 2026",
    "prize": "Last One",
-   "sub": "30th Anniversary · 50 cm incl. ears"
+   "sub": "Female · 50 cm"
   }
  ]
 }
