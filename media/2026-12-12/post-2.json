@@ -1,13 +1,13 @@
 {
  "pillar": "value",
  "format": "list",
- "stamp": "SAME LUFFY, 4 PRICES",
- "kicker": "One Piece · ¥3,520 to ¥27,500",
- "title": "Luffy at 4 price points",
+ "stamp": "ALL UNDER ¥3,000",
+ "kicker": "One Piece · from ¥1,100 · Dec 2026–Feb 2027",
+ "title": "One Piece goods from ¥1,100",
  "facts": [
   {
    "label": "Price range",
-   "value": "¥3,520–¥27,500"
+   "value": "¥1,100–¥2,970"
   },
   {
    "label": "Items",
@@ -15,54 +15,54 @@
   },
   {
    "label": "Release",
-   "value": "Dec 2026–Apr 2027"
+   "value": "Dec 2026–Feb 2027"
   }
  ],
  "footer": "JP retail, tax incl. · checked 2026-12-04",
  "items": [
   {
-   "image": "pool/img/tamashii-16072.webp",
-   "name": "Figuarts ZERO Straw Hat Luffy",
-   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
-   "price": "¥3,520",
-   "date": "2027-04",
-   "source_url": "https://tamashiiweb.com/item/16072/",
-   "image_license": "official",
-   "credit": "TAMASHII NATIONS",
-   "badge": "Apr 2027"
-  },
-  {
-   "image": "pool/img/tamashii-15908.webp",
-   "name": "STARTune Luffy -Setting Out for the New World-",
-   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
-   "price": "¥8,250",
+   "image": "pool/img/megahouse-5949.jpg",
+   "name": "Nyanpiece Nyaan! DINER!",
+   "maker": "MegaHouse",
+   "price": "¥1,100",
    "date": "2026-12",
-   "source_url": "https://tamashiiweb.com/item/15908/",
+   "source_url": "https://www.megahobby.jp/products/item/5949/",
    "image_license": "official",
-   "credit": "TAMASHII NATIONS",
+   "credit": "MegaHouse",
    "badge": "Dec 2026"
   },
   {
-   "image": "pool/img/tamashii-16083.webp",
-   "name": "S.H.Figuarts Luffy -New World-",
-   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
-   "price": "¥4,400",
-   "date": "2027-04",
-   "source_url": "https://tamashiiweb.com/item/16083/",
-   "image_license": "official",
-   "credit": "TAMASHII NATIONS",
-   "badge": "Apr 2027"
-  },
-  {
-   "image": "pool/img/megahouse-6052.jpg",
-   "name": "P.O.P SA-MAXIMUM Luffy Gear 4 10th LIMITED",
+   "image": "pool/img/megahouse-6108.jpg",
+   "name": "RUBIK'S ID ONE PIECE",
    "maker": "MegaHouse",
-   "price": "¥27,500",
-   "date": "2027-03",
-   "source_url": "https://www.megahobby.jp/products/item/6052/",
+   "price": "¥1,320",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6108/",
    "image_license": "official",
    "credit": "MegaHouse",
-   "badge": "Mar 2027"
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16028.webp",
+   "name": "LUFFY's Memories of Adventure Vol.4",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥1,320",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/16028/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6079.jpg",
+   "name": "WALLSTAR Monkey D. Luffy Gear 5",
+   "maker": "MegaHouse",
+   "price": "¥2,970",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
   }
  ]
 }

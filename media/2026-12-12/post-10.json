@@ -1,68 +1,106 @@
 {
  "pillar": "drops",
- "format": "lineup",
- "stamp": "DECEMBER 2026",
- "kicker": "One Piece Look Up · out this month and beyond",
- "title": "One Piece Look Up: Shanks & Ace",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Pokémon 30th ANNIVERSARY vol.1 · ¥750/draw · from Dec 14",
+ "title": "Pokémon 30th Kuji: Vol. 1",
  "facts": [
   {
-   "label": "Release",
-   "value": "Dec 2026"
+   "label": "Starts",
+   "value": "Dec 14, 2026"
   },
   {
-   "label": "Price range",
-   "value": "¥4,180–¥4,620"
+   "label": "Price",
+   "value": "¥750/draw"
   },
   {
-   "label": "Items",
-   "value": "4"
+   "label": "Where",
+   "value": "Bookstores, hobby shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–J + Last One"
   }
  ],
- "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "footer": "JP retail, tax incl. · checked 2026-12-12",
  "items": [
   {
-   "image": "pool/img/megahouse-5876.jpg",
-   "name": "Look Up Shanks Childhood Ver.",
-   "maker": "MegaHouse",
-   "price": "¥4,400",
+   "image": "pool/img/kuji-pk30th_1-a.webp",
+   "name": "Acrylic Clock · ~18 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
    "date": "2026-12",
-   "source_url": "https://www.megahobby.jp/products/item/5876/",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Dec 2026"
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "A",
+   "sub": "30th Anniversary · ~18 cm"
   },
   {
-   "image": "pool/img/megahouse-5875.jpg",
-   "name": "Look Up Buggy Childhood Ver.",
-   "maker": "MegaHouse",
-   "price": "¥4,400",
+   "image": "pool/img/kuji-pk30th_1-c.webp",
+   "name": "Kanto Starter Trio Plush · 15 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
    "date": "2026-12",
-   "source_url": "https://www.megahobby.jp/products/item/5875/",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Dec 2026"
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "C",
+   "sub": "Bulbasaur · Charmander · Squirtle"
   },
   {
-   "image": "pool/img/megahouse-5828.jpg",
-   "name": "Look Up Portgas D. Ace",
-   "maker": "MegaHouse",
-   "price": "¥4,180",
+   "image": "pool/img/kuji-pk30th_1-d.webp",
+   "name": "Johto Starter Trio Plush · 16 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
    "date": "2026-12",
-   "source_url": "https://www.megahobby.jp/products/item/5828/",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Dec 2026"
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "D",
+   "sub": "Chikorita · Cyndaquil · Totodile"
   },
   {
-   "image": "pool/img/megahouse-5827.jpg",
-   "name": "Look Up Perona",
-   "maker": "MegaHouse",
-   "price": "¥4,620",
+   "image": "pool/img/kuji-pk30th_1-e.webp",
+   "name": "Hoenn Starter Trio Plush · 13–16 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "E Prize",
    "date": "2026-12",
-   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Dec 2026"
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "E",
+   "sub": "Treecko · Torchic · Mudkip"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_1-f.webp",
+   "name": "Sinnoh Starter Trio Plush · 15 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "F Prize",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "F",
+   "sub": "Turtwig · Chimchar · Piplup"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_1-lastone.webp",
+   "name": "Pikachu (Male) Plush · 50 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "Last One",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "Last One",
+   "sub": "30th Anniversary · 50 cm"
   }
  ]
 }

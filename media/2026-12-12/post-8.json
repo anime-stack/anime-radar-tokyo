@@ -2,16 +2,16 @@
  "pillar": "drops",
  "format": "lineup",
  "stamp": "NEW LINEUP",
- "kicker": "ONE PIECE WALLSTAR · ¥2,970 each · Feb–May 2027",
- "title": "WALLSTAR: 4 for ¥2,970 each",
+ "kicker": "Chainsaw Man · Nendoroids & S.H.Figuarts · Dec 2026–Jul 2027",
+ "title": "Chainsaw Man: Denji, Power & more",
  "facts": [
   {
    "label": "Release",
-   "value": "Feb–May 2027"
+   "value": "Dec 2026–Jul 2027"
   },
   {
    "label": "Price range",
-   "value": "¥2,970 each"
+   "value": "¥3,900–¥11,000"
   },
   {
    "label": "Items",
@@ -21,48 +21,48 @@
  "footer": "JP retail, tax incl. · checked 2026-12-04",
  "items": [
   {
-   "image": "pool/img/megahouse-6079.jpg",
-   "name": "WALLSTAR Luffy Gear 5",
-   "maker": "MegaHouse",
-   "price": "¥2,970",
-   "date": "2027-02",
-   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image": "pool/img/gsc-11572.jpg",
+   "name": "Nendoroid Doll Denji (rerelease)",
+   "maker": "Good Smile Company",
+   "price": "¥11,000",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/11572",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Feb 2027"
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
   },
   {
-   "image": "pool/img/megahouse-6078.jpg",
-   "name": "WALLSTAR Roronoa Zoro",
-   "maker": "MegaHouse",
-   "price": "¥2,970",
-   "date": "2027-02",
-   "source_url": "https://www.megahobby.jp/products/item/6078/",
+   "image": "pool/img/gsc-1144811.jpg",
+   "name": "Nendoroid Power: Casual Outfit Ver.",
+   "maker": "Good Smile Company",
+   "price": "¥3,900",
+   "date": "2027-01",
+   "source_url": "https://www.goodsmile.com/en/product/1144811",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Feb 2027"
+   "credit": "Good Smile Company",
+   "badge": "Jan 2027"
   },
   {
-   "image": "pool/img/megahouse-6127.jpg",
-   "name": "WALLSTAR Nami (Elbaph Arc)",
-   "maker": "MegaHouse",
-   "price": "¥2,970",
-   "date": "2027-05",
-   "source_url": "https://www.megahobby.jp/products/item/6127/",
+   "image": "pool/img/tamashii-16240.webp",
+   "name": "S.H.Figuarts Makima (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16240/",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "May 2027"
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
   },
   {
-   "image": "pool/img/megahouse-6128.jpg",
-   "name": "WALLSTAR Luffy (Elbaph Arc)",
-   "maker": "MegaHouse",
-   "price": "¥2,970",
-   "date": "2027-05",
-   "source_url": "https://www.megahobby.jp/products/item/6128/",
+   "image": "pool/img/tamashii-16239.webp",
+   "name": "S.H.Figuarts Aki Hayakawa (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16239/",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "May 2027"
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
   }
  ]
 }

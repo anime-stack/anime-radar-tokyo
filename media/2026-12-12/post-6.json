@@ -1,80 +1,68 @@
 {
- "pillar": "drops",
- "format": "kuji",
- "stamp": "ICHIBAN KUJI",
- "kicker": "One Piece IMPACT LOG · ¥790/draw · from Jan 9",
- "title": "One Piece Kuji: Revible Moment",
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "CATS & MASCOTS",
+ "kicker": "NARUTO Shippuden · from ¥900 · Mar–Jun 2027",
+ "title": "NARUTO cats & minis from ¥900",
  "facts": [
   {
-   "label": "Starts",
-   "value": "Jan 9, 2027"
+   "label": "Price range",
+   "value": "¥900–¥4,400"
   },
   {
-   "label": "Price",
-   "value": "¥790/draw"
+   "label": "Items",
+   "value": "4"
   },
   {
-   "label": "Where",
-   "value": "In stores (FamilyMart etc.)"
-  },
-  {
-   "label": "Prizes",
-   "value": "A–D + Last One"
+   "label": "Release",
+   "value": "Mar–Jun 2027"
   }
  ],
- "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "footer": "JP retail, tax incl. · checked 2026-12-12",
  "items": [
   {
-   "image": "pool/img/1kuji-onep106-A.webp",
-   "name": "Luffy vs. Saint Charlos · ~18 cm",
-   "maker": "BANDAI SPIRITS",
-   "price": "A Prize",
-   "date": "2027-01",
-   "source_url": "https://1kuji.com/products/onep106",
+   "image": "pool/img/megahobby-4656.jpg",
+   "name": "Nyaruto! Decisive Battle Akatsuki Edition (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥900",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/4656/",
    "image_license": "official",
-   "credit": "BANDAI SPIRITS",
-   "badge": "Jan 2027",
-   "prize": "A",
-   "sub": "Revible Moment · ~18 cm"
+   "credit": "MegaHouse",
+   "badge": "May 2027"
   },
   {
-   "image": "pool/img/1kuji-onep106-B.webp",
-   "name": "Portgas D. Ace -Flame Emperor- · ~31 cm",
-   "maker": "BANDAI SPIRITS",
-   "price": "B Prize",
-   "date": "2027-01",
-   "source_url": "https://1kuji.com/products/onep106",
+   "image": "pool/img/megahobby-6110.jpg",
+   "name": "Tobimas NARUTO Shippuden mascots",
+   "maker": "MegaHouse",
+   "price": "¥1,210",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6110/",
    "image_license": "official",
-   "credit": "BANDAI SPIRITS",
-   "badge": "Jan 2027",
-   "prize": "B",
-   "sub": "Revible Moment · ~31 cm"
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
   },
   {
-   "image": "pool/img/1kuji-onep106-C.webp",
-   "name": "Zoro & Usopp -Meito: Hana Arashi- · ~23 cm",
-   "maker": "BANDAI SPIRITS",
-   "price": "C Prize",
-   "date": "2027-01",
-   "source_url": "https://1kuji.com/products/onep106",
+   "image": "pool/img/megahobby-6112.jpg",
+   "name": "Oyasumi Nyaruto! Gather the Akatsuki Part 2",
+   "maker": "MegaHouse",
+   "price": "¥1,650",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6112/",
    "image_license": "official",
-   "credit": "BANDAI SPIRITS",
-   "badge": "Jan 2027",
-   "prize": "C",
-   "sub": "Revible Moment · ~23 cm"
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
   },
   {
-   "image": "pool/img/1kuji-onep106-D.webp",
-   "name": "Perona vs. Usopp · ~26.5 cm",
-   "maker": "BANDAI SPIRITS",
-   "price": "D Prize",
-   "date": "2027-01",
-   "source_url": "https://1kuji.com/products/onep106",
+   "image": "pool/img/megahobby-6162.jpg",
+   "name": "Nyan-tomo Big Nyaruto! REBOOT (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6162/",
    "image_license": "official",
-   "credit": "BANDAI SPIRITS",
-   "badge": "Jan 2027",
-   "prize": "D",
-   "sub": "Revible Moment · ~26.5 cm"
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
   }
  ]
 }

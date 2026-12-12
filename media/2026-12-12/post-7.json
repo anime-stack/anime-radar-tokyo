@@ -1,68 +1,68 @@
 {
  "pillar": "discover",
  "format": "list",
- "stamp": "MINIS & MASCOTS",
- "kicker": "Dragon Ball · from ¥1,045 · Dec 2026–Apr 2027",
- "title": "Dragon Ball minis from ¥1,045",
+ "stamp": "EVERY PIKACHU",
+ "kicker": "Pokémon 30th kuji · ¥750/draw",
+ "title": "Every Pikachu in the 30th kuji",
  "facts": [
   {
-   "label": "Price range",
-   "value": "¥1,045–¥4,620"
+   "label": "Price",
+   "value": "¥750/draw"
   },
   {
    "label": "Items",
    "value": "4"
   },
   {
-   "label": "Release",
-   "value": "Dec 2026–Apr 2027"
+   "label": "Starts",
+   "value": "Dec 14 & Dec 25"
   }
  ],
- "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "footer": "Kuji price per draw, tax incl. · checked 2026-12-12",
  "items": [
   {
-   "image": "pool/img/megahouse-6016.jpg",
-   "name": "Tobimas Dragon Ball vol.3 mascots",
-   "maker": "MegaHouse",
-   "price": "¥1,045",
-   "date": "2027-01",
-   "source_url": "https://www.megahobby.jp/products/item/6016/",
-   "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Jan 2027"
-  },
-  {
-   "image": "pool/img/megahouse-6060.jpg",
-   "name": "Yura-Colle Dragon Ball Z Collection 01",
-   "maker": "MegaHouse",
-   "price": "¥1,980",
-   "date": "2027-04",
-   "source_url": "https://www.megahobby.jp/products/item/6060/",
-   "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Apr 2027"
-  },
-  {
-   "image": "pool/img/megahouse-5870.jpg",
-   "name": "Look Up DAIMA Super Saiyan Goku (Mini)",
-   "maker": "MegaHouse",
-   "price": "¥4,620",
+   "image": "pool/img/kuji-pk30th_1-lastone.webp",
+   "name": "Pikachu (Male) Plush · 50 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥750/draw",
    "date": "2026-12",
-   "source_url": "https://www.megahobby.jp/products/item/5870/",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Dec 2026"
+   "credit": "BANDAI SPIRITS",
+   "badge": "Last One · Dec 14"
   },
   {
-   "image": "pool/img/megahouse-5869.jpg",
-   "name": "Look Up DAIMA Super Saiyan Vegeta (Mini)",
-   "maker": "MegaHouse",
-   "price": "¥4,620",
+   "image": "pool/img/kuji-pk30th_1-b.webp",
+   "name": "Pikachu 30th Anniversary Plate · 19 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥750/draw",
    "date": "2026-12",
-   "source_url": "https://www.megahobby.jp/products/item/5869/",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "Dec 2026"
+   "credit": "BANDAI SPIRITS",
+   "badge": "B Prize · Dec 14"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_2-lastone.webp",
+   "name": "Pikachu (Female) Plush · 50 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥750/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Last One · Dec 25"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_2-b.webp",
+   "name": "Pikachu (Female) Plate · 19 cm",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥750/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "B Prize · Dec 25"
   }
  ]
 }

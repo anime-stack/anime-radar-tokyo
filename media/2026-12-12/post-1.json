@@ -1,13 +1,13 @@
 {
  "pillar": "drops",
  "format": "lineup",
- "stamp": "2027 LINEUP",
- "kicker": "HUNTER×HUNTER · Look Up ¥4,620 · Jan–May 2027",
- "title": "HxH: Gon, Killua & Chrollo",
+ "stamp": "NEW LINEUP",
+ "kicker": "HUNTER×HUNTER · Look Up & S.H.Figuarts · Jan–Jul 2027",
+ "title": "HxH: Gon, Killua & Neferpitou",
  "facts": [
   {
    "label": "Release",
-   "value": "Jan–May 2027"
+   "value": "Jan–Jul 2027"
   },
   {
    "label": "Price range",
@@ -43,15 +43,15 @@
    "badge": "Jan 2027"
   },
   {
-   "image": "pool/img/megahouse-6185.jpg",
-   "name": "Look Up Chrollo Lucilfer",
-   "maker": "MegaHouse",
-   "price": "¥4,620",
-   "date": "2027-05",
-   "source_url": "https://www.megahobby.jp/products/item/6185/",
+   "image": "pool/img/tamashii-16226.webp",
+   "name": "S.H.Figuarts Gon -Chimera Ant Arc-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥7,700",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16226/",
    "image_license": "official",
-   "credit": "MegaHouse",
-   "badge": "May 2027"
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
   },
   {
    "image": "pool/img/tamashii-16225.webp",

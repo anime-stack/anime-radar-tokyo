@@ -1,13 +1,13 @@
 {
  "pillar": "value",
  "format": "list",
- "stamp": "ALL UNDER ¥3,000",
- "kicker": "One Piece · from ¥1,100 · Dec 2026–Apr 2027",
- "title": "One Piece goods from ¥1,100",
+ "stamp": "FROM ¥880",
+ "kicker": "Chainsaw Man Reze Arc · Apr–Jun 2027",
+ "title": "Chainsaw Man Reze Arc from ¥880",
  "facts": [
   {
    "label": "Price range",
-   "value": "¥1,100–¥2,750"
+   "value": "¥880–¥4,620"
   },
   {
    "label": "Items",
@@ -15,53 +15,53 @@
   },
   {
    "label": "Release",
-   "value": "Dec 2026–Apr 2027"
+   "value": "Apr–Jun 2027"
   }
  ],
- "footer": "JP retail, tax incl. · checked 2026-12-04",
+ "footer": "JP retail, tax incl. · checked 2026-12-12",
  "items": [
   {
-   "image": "pool/img/megahouse-5949.jpg",
-   "name": "Nyanpiece Nyaan! DINER!",
+   "image": "pool/img/megahobby-6172.jpg",
+   "name": "Irusta Reze Arc mascots (blind box)",
    "maker": "MegaHouse",
-   "price": "¥1,100",
-   "date": "2026-12",
-   "source_url": "https://www.megahobby.jp/products/item/5949/",
+   "price": "¥880",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6172/",
    "image_license": "official",
    "credit": "MegaHouse",
-   "badge": "Dec 2026"
+   "badge": "May 2027"
   },
   {
-   "image": "pool/img/megahouse-6108.jpg",
-   "name": "RUBIK'S ID ONE PIECE",
+   "image": "pool/img/megahobby-6216.jpg",
+   "name": "Chokorin Collection Reze Arc mascots",
    "maker": "MegaHouse",
-   "price": "¥1,320",
-   "date": "2027-02",
-   "source_url": "https://www.megahobby.jp/products/item/6108/",
+   "price": "¥935",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6216/",
    "image_license": "official",
    "credit": "MegaHouse",
-   "badge": "Feb 2027"
+   "badge": "May 2027"
   },
   {
-   "image": "pool/img/tamashii-16028.webp",
-   "name": "LUFFY's Memories of Adventure Vol.4",
-   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
-   "price": "¥1,320",
-   "date": "2027-02",
-   "source_url": "https://tamashiiweb.com/item/16028/",
+   "image": "pool/img/megahobby-6171.jpg",
+   "name": "Ochatomo BREAK TIME CAFE (blind box)",
+   "maker": "MegaHouse",
+   "price": "¥990",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6171/",
    "image_license": "official",
-   "credit": "TAMASHII NATIONS",
-   "badge": "Feb 2027"
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
   },
   {
-   "image": "pool/img/tamashii-16073.webp",
-   "name": "Figuarts ZERO Cotton-Candy-Loving Chopper",
-   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
-   "price": "¥2,750",
+   "image": "pool/img/megahobby-6004.jpg",
+   "name": "Rukappu Reze (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
    "date": "2027-04",
-   "source_url": "https://tamashiiweb.com/item/16073/",
+   "source_url": "https://www.megahobby.jp/products/item/6004/",
    "image_license": "official",
-   "credit": "TAMASHII NATIONS",
+   "credit": "MegaHouse",
    "badge": "Apr 2027"
   }
  ]
