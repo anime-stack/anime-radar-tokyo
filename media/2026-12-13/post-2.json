@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "ALL UNDER ¥1,300",
+ "kicker": "Tiny anime goods · Jan–May 2027",
+ "title": "Anime minis under ¥1,300",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥935–¥1,210"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6016.jpg",
+   "name": "Tobimas Dragon Ball vol.3 mascots",
+   "maker": "MegaHouse",
+   "price": "¥1,045",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6016/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6214.jpg",
+   "name": "Chokorin Collection NARUTO mascots (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥935",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6214/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahobby-5037.jpg",
+   "name": "Chokorin Collection Jujutsu Kaisen vol.2 (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥935",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/5037/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6057.jpg",
+   "name": "Tobimas Jujutsu Kaisen window mascots",
+   "maker": "MegaHouse",
+   "price": "¥1,210",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6057/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  }
+ ]
+}

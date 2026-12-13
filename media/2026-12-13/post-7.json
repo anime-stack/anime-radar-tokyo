@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "ONE PIECE · Look Up & Rukappu · Dec 2026–Jun 2027",
+ "title": "One Piece: Perona, Ace & Shanks",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,180–¥4,620"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5827.jpg",
+   "name": "Look Up Perona",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5828.jpg",
+   "name": "Look Up Portgas D. Ace",
+   "maker": "MegaHouse",
+   "price": "¥4,180",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5828/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5876.jpg",
+   "name": "Look Up Shanks Childhood Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5876/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahobby-3790.jpg",
+   "name": "Rukappu Monkey D. Luffy (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,180",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/3790/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}

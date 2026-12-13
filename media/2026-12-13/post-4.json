@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Chainsaw Man · S.H.Figuarts & Rukappu · Apr–Aug 2027",
+ "title": "Chainsaw Man: Denji & Power",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥8,800"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahobby-6005.jpg",
+   "name": "Rukappu Denji (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6005/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6004.jpg",
+   "name": "Rukappu Reze (Reze Arc, re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6004/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16238.webp",
+   "name": "S.H.Figuarts Denji (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16238/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16242.webp",
+   "name": "S.H.Figuarts Power (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16242/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "NARUTO Shippuden · Sasuke vs Itachi · ¥800/draw",
+ "title": "NARUTO Kuji: Sasuke & Itachi",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 27, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–E + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/1kuji-naruto12-A.webp",
+   "name": "Sasuke Uchiha (Chidori ver.)",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "A",
+   "sub": "MASTERLISE figure"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-B.webp",
+   "name": "Itachi Uchiha",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "B",
+   "sub": "MASTERLISE figure"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-C.webp",
+   "name": "Kisame Hoshigaki",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "C",
+   "sub": "MASTERLISE figure"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-D.webp",
+   "name": "Sasuke (Curse Mark Stage 2)",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "D",
+   "sub": "MASTERLISE figure"
+  }
+ ]
+}

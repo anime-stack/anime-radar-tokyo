@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "list",
+ "stamp": "BLEACH LOOK UP",
+ "kicker": "Thousand-Year Blood War · Jan–Apr 2027",
+ "title": "BLEACH: 3 Look Ups + minis",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥4,730"
+  },
+  {
+   "label": "Release",
+   "value": "Jan–Apr 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5939.jpg",
+   "name": "Look Up Byakuya Kuchiki (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5939/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6025.jpg",
+   "name": "Look Up Toshiro Hitsugaya",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6025/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6026.jpg",
+   "name": "Look Up Shinji Hirako",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6026/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6105.jpg",
+   "name": "Kyara Catcha BLEACH mascots (blind box)",
+   "maker": "MegaHouse",
+   "price": "¥880",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6105/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  }
+ ]
+}

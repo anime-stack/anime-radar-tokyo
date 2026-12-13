@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "ONE PIECE · Elbaph Arc GIANT BOOST · ¥800/draw",
+ "title": "One Piece Kuji: Elbaph Arc",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Late Apr 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Stores (TBA)"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–E + Last One"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/1kuji-onep108-A.webp",
+   "name": "Luffy Gear 5 Elbaph",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "A",
+   "sub": "MASTERLISE · ~12 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-B.webp",
+   "name": "Loki",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "B",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-C.webp",
+   "name": "St. Gunko (Imu Possessed)",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "C",
+   "sub": "MASTERLISE · ~20 cm"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-D.webp",
+   "name": "Loki Childhood",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "D",
+   "sub": "Figure · ~9.5 cm"
+  }
+ ]
+}
