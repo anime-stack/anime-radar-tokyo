@@ -1,0 +1,90 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "STARTER PLUSH",
+ "kicker": "Pokémon 30th Kuji · ¥750/draw · pick your starter",
+ "title": "Pokémon starter plush kuji",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "6 starter trios"
+  },
+  {
+   "label": "Per draw",
+   "value": "¥750"
+  },
+  {
+   "label": "Starts",
+   "value": "Dec 14 / Dec 25"
+  }
+ ],
+ "footer": "Per-draw price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/kuji-pk30th_1-c.webp",
+   "name": "Kanto Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Vol.1"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_1-d.webp",
+   "name": "Johto Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Vol.1"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_1-e.webp",
+   "name": "Hoenn Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "price": "E Prize",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Vol.1"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_1-f.webp",
+   "name": "Sinnoh Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "price": "F Prize",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Vol.1"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_2-c.webp",
+   "name": "Unova Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Vol.2"
+  },
+  {
+   "image": "pool/img/kuji-pk30th_2-g.webp",
+   "name": "Paldea Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "price": "G Prize",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Vol.2"
+  }
+ ]
+}

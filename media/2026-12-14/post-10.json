@@ -1,0 +1,90 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "NARUTO · Figuarts & Nyaruto cats · Jan–Aug 2027",
+ "title": "NARUTO 2027 lineup",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,650–¥11,000"
+  },
+  {
+   "label": "New items",
+   "value": "6"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-15910.webp",
+   "name": "Figuarts ZERO STARTune Naruto",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,250",
+   "date": "2027-01",
+   "source_url": "https://tamashiiweb.com/item/15910/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16036.webp",
+   "name": "Figuarts ZERO Naruto (72 series)",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥11,000",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16036/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16244.webp",
+   "name": "S.H.Figuarts Sasuke Uchiha",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,800",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16244/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16243.webp",
+   "name": "S.H.Figuarts Ichiraku Ramen Set (re-release)",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥6,600",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16243/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6162.jpg",
+   "name": "Big Nyaruto! REBOOT cats (4 types)",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6162/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6112.jpg",
+   "name": "Oyasumi Nyaruto! Akatsuki Part 2",
+   "maker": "MegaHouse",
+   "price": "¥1,650",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6112/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}

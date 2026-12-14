@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "4 PRICE TIERS",
+ "kicker": "Demon Slayer · May–Jun 2027 · from ¥4,400",
+ "title": "Demon Slayer from ¥4,400 to ¥11,000",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥11,000"
+  },
+  {
+   "label": "Release",
+   "value": "May–Jun 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6116.jpg",
+   "name": "Look Up Zenitsu \"Mun!\" Ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6116/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6117.jpg",
+   "name": "Rukappu Kaigaku",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6117/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16224.webp",
+   "name": "Figuarts ZERO STARTune Tanjiro",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,250",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16224/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16148.webp",
+   "name": "S.H.Figuarts Mitsuri Kanroji",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥11,000",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16148/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}

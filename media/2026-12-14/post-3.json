@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "SPORTS FESTIVAL",
+ "kicker": "Ichiban Kuji · Unare Taiikusai · ¥790/draw",
+ "title": "My Hero Kuji: Bakugo, Deku & Shoto",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4 prizes"
+  },
+  {
+   "label": "Per draw",
+   "value": "¥790"
+  },
+  {
+   "label": "Starts",
+   "value": "Feb 13, 2027"
+  }
+ ],
+ "footer": "Per-draw price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/1kuji-myhero49-A.webp",
+   "name": "Katsuki Bakugo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-B.webp",
+   "name": "Fumikage Tokoyami MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "~22 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-C.webp",
+   "name": "Izuku Midoriya MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "~16 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-E.webp",
+   "name": "Shoto: Origin MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "E Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "~11 cm"
+  }
+ ]
+}

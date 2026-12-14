@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "4 PRICE TIERS",
+ "kicker": "Chainsaw Man · Feb–Jul 2027 · from ¥4,620",
+ "title": "Chainsaw Man, 4 price tiers",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥10,000"
+  },
+  {
+   "label": "Release",
+   "value": "Feb–Jul 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahobby-6005.jpg",
+   "name": "Rukappu Denji (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6005/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16238.webp",
+   "name": "S.H.Figuarts Denji (re-release)",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16238/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/gsc-1142519.jpg",
+   "name": "Nendoroid Doll Makima",
+   "maker": "Good Smile Company",
+   "price": "¥9,800",
+   "date": "2027-02",
+   "source_url": "https://www.goodsmile.com/en/product/1142519",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/gsc-1142517.jpg",
+   "name": "Nendoroid Doll Aki Hayakawa",
+   "maker": "Good Smile Company",
+   "price": "¥10,000",
+   "date": "2027-02",
+   "source_url": "https://www.goodsmile.com/en/product/1142517",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Feb 2027"
+  }
+ ]
+}
