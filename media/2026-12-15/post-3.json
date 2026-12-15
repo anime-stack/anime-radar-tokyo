@@ -1,0 +1,80 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Dragon Ball · Fantastic Adventure 3 · ¥800/draw",
+ "title": "Dragon Ball Kuji: everyday goods",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Nov 28"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Convenience stores"
+  },
+  {
+   "label": "Prizes",
+   "value": "B–E"
+  }
+ ],
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_fa3-B.webp",
+   "name": "Lunch Tissue Case",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "B",
+   "sub": "~23 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-C.webp",
+   "name": "Title-Page Style Blanket",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "C",
+   "sub": "~100 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-D.webp",
+   "name": "Rice Bowl",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "D",
+   "sub": "~12 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_fa3-E.webp",
+   "name": "Chirarin Friends",
+   "maker": "BANDAI SPIRITS",
+   "price": "E Prize",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "E",
+   "sub": "~5 cm"
+  }
+ ],
+ "footer": "JP retail, tax incl."
+}

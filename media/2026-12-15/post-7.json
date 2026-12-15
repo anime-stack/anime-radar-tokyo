@@ -1,0 +1,72 @@
+{
+ "pillar": "drops",
+ "format": "list",
+ "stamp": "KUJI PRIZES",
+ "kicker": "Dragon Ball · Gohan, Piccolo, Frieza & Cell · ¥800/draw",
+ "title": "Dragon Ball Kuji: heroes & villains",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4 prizes"
+  },
+  {
+   "label": "Per draw",
+   "value": "¥800"
+  },
+  {
+   "label": "Starts",
+   "value": "May 2027"
+  }
+ ],
+ "footer": "Per-draw price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_do2-B.webp",
+   "name": "Son Gohan",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "sub": "~10 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-C.webp",
+   "name": "Piccolo",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "sub": "~25 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-D.webp",
+   "name": "Frieza",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "sub": "~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-db_do2-E.webp",
+   "name": "Cell",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "sub": "~20 cm"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "4 PRICE TIERS",
+ "kicker": "ONE PIECE · P.O.P & STARTune · from ¥8,250",
+ "title": "One Piece from ¥8,250 to ¥27,500",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥8,250–¥27,500"
+  },
+  {
+   "label": "Release",
+   "value": "Dec 2026–May 2027"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-15908.webp",
+   "name": "STARTune Luffy -Setting Out for the New World-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15908/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-6009.jpg",
+   "name": "P.O.P \"S.O.C\" Trafalgar Law Ver.R",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/6009/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/megahouse-5852.jpg",
+   "name": "P.O.P \"Elevated Boost\" Nami",
+   "maker": "MegaHouse",
+   "price": "¥19,800",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/5852/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6052.jpg",
+   "name": "P.O.P SA-MAXIMUM Luffy Gear 4 10th LIMITED",
+   "maker": "MegaHouse",
+   "price": "¥27,500",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6052/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  }
+ ]
+}

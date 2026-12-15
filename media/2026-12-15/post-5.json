@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "My Hero Academia · Sports Festival · ¥790/draw",
+ "title": "My Hero Kuji: Deku & Endeavor",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 13, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Lawson & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A, C, D + Last One"
+  }
+ ],
+ "items": [
+  {
+   "image": "pool/img/1kuji-myhero49-A.webp",
+   "name": "Katsuki Bakugo",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "A",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-C.webp",
+   "name": "Izuku Midoriya",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "C",
+   "sub": "MASTERLISE · ~16 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-D.webp",
+   "name": "Endeavor",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "D",
+   "sub": "MASTERLISE EXTRA · ~29 cm"
+  },
+  {
+   "image": "pool/img/1kuji-myhero49-LastOne.webp",
+   "name": "Shoto Todoroki",
+   "maker": "BANDAI SPIRITS",
+   "price": "Last One",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "Last One",
+   "sub": "MASTERLISE · ~18 cm"
+  }
+ ],
+ "footer": "JP retail, tax incl."
+}

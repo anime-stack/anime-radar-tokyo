@@ -1,0 +1,72 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "KUJI PRIZES",
+ "kicker": "NARUTO Shippuden · Sasuke vs Itachi · ¥800/draw",
+ "title": "Naruto Kuji: Kisame & Samehada",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4 prizes"
+  },
+  {
+   "label": "Per draw",
+   "value": "¥800"
+  },
+  {
+   "label": "Starts",
+   "value": "Feb 27, 2027"
+  }
+ ],
+ "footer": "Per-draw price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/1kuji-naruto12-C.webp",
+   "name": "Kisame Hoshigaki",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-D.webp",
+   "name": "Sasuke (Curse Mark Stage 2)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-E.webp",
+   "name": "Samehada",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto12-LastOne.webp",
+   "name": "Susanoo (Itachi ver.)",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "sub": "Last One"
+  }
+ ]
+}

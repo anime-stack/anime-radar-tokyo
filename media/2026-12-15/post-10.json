@@ -1,0 +1,72 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "COLLECTION",
+ "kicker": "HUNTER×HUNTER · Phantom Troupe kuji · ¥850/draw",
+ "title": "HxH Phantom Troupe prizes",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Per draw",
+   "value": "¥850"
+  },
+  {
+   "label": "Starts",
+   "value": "Mar 2027"
+  }
+ ],
+ "footer": "Per-draw price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/kuji-hxh12-a.webp",
+   "name": "Chrollo Lucilfer",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-b.webp",
+   "name": "Nobunaga",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-c.webp",
+   "name": "Uvogin",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-g.webp",
+   "name": "Hisoka",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "sub": "MASTERLISE"
+  }
+ ]
+}
