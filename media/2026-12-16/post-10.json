@@ -1,0 +1,79 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "PREORDERS CLOSE DEC 21",
+ "kicker": "NARUTO Shippuden · Hidan & Kakuzu Arc · ¥790/draw",
+ "title": "Naruto Kuji: Asuma, Kakuzu & more",
+ "facts": [
+  {
+   "label": "Preorders",
+   "value": "Until Dec 21"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Kuji Online only"
+  },
+  {
+   "label": "Ships",
+   "value": "Jul 2027"
+  }
+ ],
+ "items": [
+  {
+   "image": "pool/img/1kuji-naruto11-2-A.webp",
+   "name": "Shikamaru Nara MASTERLISE",
+   "label": "Shikamaru Nara",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "~25 cm · MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-B.webp",
+   "name": "Asuma Sarutobi MASTERLISE",
+   "label": "Asuma Sarutobi",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "~27 cm · MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-D.webp",
+   "name": "Kakuzu MASTERLISE",
+   "label": "Kakuzu",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "~26 cm · MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-naruto11-2-LastOne.webp",
+   "name": "Naruto Uzumaki Wind Release: Rasenshuriken MASTERLISE (Last One)",
+   "label": "Naruto: Rasenshuriken",
+   "maker": "BANDAI SPIRITS",
+   "price": "Last One",
+   "date": "2027-07",
+   "source_url": "https://1kuji.com/products/naruto11-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "~25 cm · MASTERLISE"
+  }
+ ]
+}

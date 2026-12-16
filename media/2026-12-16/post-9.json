@@ -1,0 +1,79 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "ONE PIECE · Memory of Heroines -Royal Princess- · ¥790/draw",
+ "title": "One Piece Kuji: Royal Princess",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 5, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Kuji Online, shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–C + Last One"
+  }
+ ],
+ "items": [
+  {
+   "image": "pool/img/1kuji-onep107-A.webp",
+   "name": "Nefeltari Vivi MASTERLISE EXPIECE",
+   "label": "Nefeltari Vivi",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "~20 cm · MASTERLISE EXPIECE"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-B.webp",
+   "name": "Rebecca MASTERLISE EXPIECE",
+   "label": "Rebecca",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "~21 cm · MASTERLISE EXPIECE"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-C.webp",
+   "name": "Vinsmoke Reiju MASTERLISE EXPIECE",
+   "label": "Vinsmoke Reiju",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "~21 cm · MASTERLISE EXPIECE"
+  },
+  {
+   "image": "pool/img/1kuji-onep107-LastOne.webp",
+   "name": "Shirahoshi MASTERLISE EXTRA (Last One)",
+   "label": "Shirahoshi",
+   "maker": "BANDAI SPIRITS",
+   "price": "Last One",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "sub": "~22 cm · MASTERLISE EXTRA"
+  }
+ ]
+}

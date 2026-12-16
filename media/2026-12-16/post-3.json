@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "4 PRICE TIERS",
+ "kicker": "Jujutsu Kaisen · from ¥825",
+ "title": "Jujutsu Kaisen from ¥825 to ¥9,350",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥825–¥9,350"
+  },
+  {
+   "label": "Lines",
+   "value": "Candy · Nyanko · Look Up · Figuarts"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6220.jpg",
+   "name": "Clear Candy Figures: Culling Game (blind, 8 types)",
+   "maker": "MegaHouse",
+   "price": "¥825",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6220/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6011.jpg",
+   "name": "Nyan-tomo Big Jujutsu Nyanko (Gojo / Geto)",
+   "maker": "MegaHouse",
+   "price": "¥4,950",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-4655.jpg",
+   "name": "Lookup Satoru Gojo (reissue)",
+   "maker": "MegaHouse",
+   "price": "¥5,500",
+   "date": "2026-11",
+   "source_url": "https://www.megahobby.jp/products/item/4655/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Nov 2026"
+  },
+  {
+   "image": "pool/img/tamashii-15979.webp",
+   "name": "S.H.Figuarts Satoru Gojo -Jujutsu High- (reissue)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,350",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/15979/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  }
+ ]
+}

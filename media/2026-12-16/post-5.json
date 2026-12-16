@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "4 PRICE TIERS",
+ "kicker": "Dragon Ball Z · Super Saiyan Goku · from ¥4,400",
+ "title": "Goku from ¥4,400 to ¥11,000",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥11,000"
+  },
+  {
+   "label": "Lines",
+   "value": "Figuarts · ZERO · Real McCoy"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-15355.jpg",
+   "name": "S.H.Figuarts Super Saiyan Goku -Dawn of the Decisive Battle-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2026-10",
+   "source_url": "https://tamashiiweb.com/item/15355/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Oct 2026"
+  },
+  {
+   "image": "pool/img/tamashii-15909.webp",
+   "name": "Figuarts ZERO [STARTune] Goku -Arrival at the Battleground-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/15909/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5534.jpg",
+   "name": "Desktop Real McCoy Son Goku 01 (limited reissue)",
+   "maker": "MegaHouse",
+   "price": "¥8,580",
+   "date": "2026-06",
+   "source_url": "https://www.megahobby.jp/products/item/5534/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2026"
+  },
+  {
+   "image": "pool/img/tamashii-15597.jpg",
+   "name": "Figuarts ZERO Super Saiyan Goku -Trail of Battles-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥11,000",
+   "date": "2026-03",
+   "source_url": "https://tamashiiweb.com/item/15597/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2026"
+  }
+ ]
+}

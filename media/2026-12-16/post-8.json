@@ -1,0 +1,79 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Dragon Ball · Dragon Omnibus -Battle of Gods- · ¥800/draw",
+ "title": "Dragon Ball Kuji: Battle of Gods",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 6, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Lawson & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–D"
+  }
+ ],
+ "items": [
+  {
+   "image": "pool/img/1kuji-db_do-A.webp",
+   "name": "Super Saiyan God Son Goku MASTERLISE (A Prize)",
+   "label": "Super Saiyan God Goku",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "sub": "~25 cm · MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-db_do-B.webp",
+   "name": "Beerus, God of Destruction MASTERLISE (B Prize)",
+   "label": "Beerus",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "sub": "~22 cm · MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-db_do-C.webp",
+   "name": "Whis MASTERLISE (C Prize)",
+   "label": "Whis",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "sub": "~25 cm · MASTERLISE"
+  },
+  {
+   "image": "pool/img/1kuji-db_do-D.webp",
+   "name": "Ultimate Gohan MASTERLISE (D Prize)",
+   "label": "Ultimate Gohan",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "sub": "~25 cm · MASTERLISE"
+  }
+ ]
+}
