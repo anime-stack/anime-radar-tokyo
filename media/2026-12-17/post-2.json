@@ -1,0 +1,112 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "HUNTER×HUNTER · Phantom Troupe ① · ¥850/draw",
+ "title": "HxH Kuji: Phantom Troupe",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Mar 12"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "FamilyMart & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–F"
+  }
+ ],
+ "footer": "JP retail, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/kuji-hxh12-a.webp",
+   "name": "Chrollo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "A Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "prize": "A",
+   "label": "Chrollo",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-b.webp",
+   "name": "Nobunaga MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "B Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "prize": "B",
+   "label": "Nobunaga",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-c.webp",
+   "name": "Uvogin MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "C Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "prize": "C",
+   "label": "Uvogin",
+   "sub": "MASTERLISE EXTRA"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-d.webp",
+   "name": "Machi MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "D Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "prize": "D",
+   "label": "Machi",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-e.webp",
+   "name": "Pakunoda MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "E Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "prize": "E",
+   "label": "Pakunoda",
+   "sub": "MASTERLISE"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-f.webp",
+   "name": "Kortopi MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "F Prize",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027",
+   "prize": "F",
+   "label": "Kortopi",
+   "sub": "MASTERLISE · ~18 cm"
+  }
+ ]
+}

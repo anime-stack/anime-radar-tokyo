@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "GOJO & MORE",
+ "kicker": "Jujutsu Kaisen · figures + mascots · ¥935–¥9,350",
+ "title": "Jujutsu Kaisen: Gojo & mascots",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Apr 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥9,350"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-15887.webp",
+   "name": "S.H.Figuarts Satoru Gojo (reissue)",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,250",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15887/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "image": "pool/img/tamashii-15979.webp",
+   "name": "S.H.Figuarts Gojo -Jujutsu High- (reissue)",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥9,350",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/15979/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6057.jpg",
+   "name": "Tobimas Jujutsu Kaisen window mascots",
+   "maker": "MegaHouse",
+   "price": "¥1,210",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6057/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahobby-5037.jpg",
+   "name": "Chokorin Collection JJK vol.2 (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥935",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/5037/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  }
+ ]
+}

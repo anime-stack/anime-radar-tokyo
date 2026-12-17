@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "DEMON SLAYER PICKS",
+ "kicker": "Demon Slayer · Look Up to Figuarts ZERO · 2027",
+ "title": "Demon Slayer: Shinobu & more",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥8,580"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5941.jpg",
+   "name": "Palm-size Shinobu Kocho (re-release)",
+   "maker": "MegaHouse",
+   "price": "¥8,580",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/5941/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6116.jpg",
+   "name": "Look Up Zenitsu \"Mun!\" ver.",
+   "maker": "MegaHouse",
+   "price": "¥4,400",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6116/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16224.webp",
+   "name": "Figuarts ZERO [STARTune] Tanjiro",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,250",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16224/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6117.jpg",
+   "name": "Rukappu Kaigaku",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6117/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

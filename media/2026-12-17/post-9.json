@@ -1,0 +1,90 @@
+{
+ "pillar": "drops",
+ "format": "list",
+ "stamp": "2027 LINEUP",
+ "kicker": "Dragon Ball · S.H.Figuarts Z Warriors & Shenron",
+ "title": "Dragon Ball: Z Warriors lineup",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "6"
+  },
+  {
+   "label": "Price range",
+   "value": "¥6,600–¥12,100"
+  },
+  {
+   "label": "Release",
+   "value": "May–Aug 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16082.webp",
+   "name": "S.H.Figuarts Chiaotzu",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥6,600",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16082/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16081.webp",
+   "name": "S.H.Figuarts Tien Shinhan",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,250",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16081/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16080.webp",
+   "name": "S.H.Figuarts Yamcha",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,800",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16080/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16222.webp",
+   "name": "S.H.Figuarts Krillin",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥7,150",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16222/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16234.webp",
+   "name": "S.H.Figuarts SS Trunks",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥8,250",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16234/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16237.webp",
+   "name": "S.H.Figuarts Shenron",
+   "maker": "TAMASHII NATIONS",
+   "price": "¥12,100",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16237/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}

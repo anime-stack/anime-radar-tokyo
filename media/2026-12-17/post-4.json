@@ -1,0 +1,90 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "ALL UNDER ¥2,000",
+ "kicker": "My Hero Academia · mascots & minis · Jan–May 2027",
+ "title": "My Hero: from ¥880 to ¥1,815",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "6"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥1,815"
+  },
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6113.jpg",
+   "name": "Look Up Minis",
+   "maker": "MegaHouse",
+   "price": "¥880",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6113/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6010.jpg",
+   "name": "Tea Time Figures",
+   "maker": "MegaHouse",
+   "price": "¥990",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6010/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6058.jpg",
+   "name": "Window Mascots",
+   "maker": "MegaHouse",
+   "price": "¥1,210",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6058/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6062.jpg",
+   "name": "Nyanko in a Bottle",
+   "maker": "MegaHouse",
+   "price": "¥1,760",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6062/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5950.jpg",
+   "name": "Poncho: Bakudog",
+   "maker": "MegaHouse",
+   "price": "¥1,815",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5950/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5951.jpg",
+   "name": "Poncho: Deku-sheep",
+   "maker": "MegaHouse",
+   "price": "¥1,815",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5951/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ]
+}
