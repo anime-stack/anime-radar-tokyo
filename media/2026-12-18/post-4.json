@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "NARUTO Shippuden · 2027 figures",
+ "title": "NARUTO: 4 figures for 2027",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb 2027–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥16,500"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16248.webp",
+   "name": "Figuarts ZERO Naruto -72 series- Special Color",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥16,500",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/16248/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16125.webp",
+   "name": "S.H.Figuarts Hashirama Senju -Edo Tensei-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16125/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16227.webp",
+   "name": "S.H.Figuarts Naruto Uzumaki -Shippuden-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥4,400",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16227/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6121.jpg",
+   "name": "Look Up Shikamaru Nara (smiling ver.)",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6121/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

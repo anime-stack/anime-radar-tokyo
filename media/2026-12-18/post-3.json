@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "list",
+ "stamp": "S.H.FIGUARTS",
+ "kicker": "Chainsaw Man · Jul–Aug 2027",
+ "title": "Chainsaw Man: 4 S.H.Figuarts",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jul 2027–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥7,700–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16241.webp",
+   "name": "S.H.Figuarts Chainsaw Man (Reze Arc)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥7,700",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16241/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16239.webp",
+   "name": "S.H.Figuarts Aki Hayakawa (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16239/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16240.webp",
+   "name": "S.H.Figuarts Makima (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16240/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16242.webp",
+   "name": "S.H.Figuarts Power (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16242/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  }
+ ]
+}

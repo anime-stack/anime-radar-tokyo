@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Demon Slayer · S.H.Figuarts",
+ "title": "Demon Slayer: 4 S.H.Figuarts",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr 2027–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥8,250–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16159.webp",
+   "name": "S.H.Figuarts Nezuko Kamado",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16159/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16147.webp",
+   "name": "S.H.Figuarts Muichiro Tokito",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16147/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16161.webp",
+   "name": "S.H.Figuarts Akaza",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16161/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16162.webp",
+   "name": "S.H.Figuarts Inosuke Hashibira",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥9,900",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16162/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}

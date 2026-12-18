@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "MARINEFORD & MORE",
+ "kicker": "ONE PIECE · Dec 2026–Jun 2027",
+ "title": "ONE PIECE: Marineford returns",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,320–¥28,600"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-16136.webp",
+   "name": "S.H.Figuarts Sakazuki (Akainu) -Marineford-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥16,500",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16136/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16204.webp",
+   "name": "S.H.Figuarts Whitebeard -Marineford-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥28,600",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16204/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16213.webp",
+   "name": "LUFFY's ONE PIECE Shinkansen -Setouchi Blue-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥1,980",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16213/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16277.webp",
+   "name": "LUFFY's WEEKLY SHONEN JUMP -LOGOTYPE-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥1,320",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/16277/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  }
+ ]
+}

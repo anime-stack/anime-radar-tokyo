@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "My Hero Academia · minis & Look Up ponchos",
+ "title": "My Hero: tiny goods, big cute",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan 2027–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥1,815"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6113.jpg",
+   "name": "Look Up Miniature Collection",
+   "maker": "MegaHouse",
+   "price": "¥880",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6113/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6010.jpg",
+   "name": "Hitoyasumi Tea Time cup-edge figures",
+   "maker": "MegaHouse",
+   "price": "¥990",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6010/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6062.jpg",
+   "name": "Oyasumi Nyanko (cats-in-a-bottle)",
+   "maker": "MegaHouse",
+   "price": "¥1,760",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6062/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-5950.jpg",
+   "name": "Look Up Poncho: Bakudog",
+   "maker": "MegaHouse",
+   "price": "¥1,815",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5950/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ]
+}
