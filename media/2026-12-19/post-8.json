@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "BLEACH · Look Up & mascot",
+ "title": "BLEACH: Aizen, Gin & Ulquiorra",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr 2027–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥4,730"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6071.jpg",
+   "name": "Look Up BLEACH Sosuke Aizen",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6071/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6070.jpg",
+   "name": "Look Up BLEACH Gin Ichimaru",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6070/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6119.jpg",
+   "name": "Look Up BLEACH Ulquiorra Cifer",
+   "maker": "MegaHouse",
+   "price": "¥4,730",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6119/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6105.jpg",
+   "name": "Kyara Catcha TV Anime BLEACH",
+   "maker": "MegaHouse",
+   "price": "¥880",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6105/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  }
+ ]
+}

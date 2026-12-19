@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Dragon Ball · S.H.Figuarts & Figuarts ZERO",
+ "title": "Dragon Ball: Goku, Trunks & Krillin",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb 2027–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥7,150–¥8,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/tamashii-15909.webp",
+   "name": "Figuarts ZERO [STARTune] Son Goku",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/15909/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16034.webp",
+   "name": "S.H.Figuarts Trunks (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,800",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16034/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16234.webp",
+   "name": "S.H.Figuarts Super Saiyan Trunks",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥8,250",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16234/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "image": "pool/img/tamashii-16222.webp",
+   "name": "S.H.Figuarts Krillin (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "price": "¥7,150",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16222/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  }
+ ]
+}

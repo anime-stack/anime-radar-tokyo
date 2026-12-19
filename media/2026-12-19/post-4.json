@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "HUNTER×HUNTER · Look Up, Rukappu & Figuarts",
+ "title": "HxH: Chrollo & Hisoka, 4 ways",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar 2027–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥850–¥4,620"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-6185.jpg",
+   "name": "Look Up Chrollo Lucilfer",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6185/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-a.webp",
+   "name": "Kuji A: Chrollo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/megahobby-6186.jpg",
+   "name": "Rukappu Hisoka",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6186/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/kuji-hxh12-g.webp",
+   "name": "Kuji G: Hisoka MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027"
+  }
+ ]
+}

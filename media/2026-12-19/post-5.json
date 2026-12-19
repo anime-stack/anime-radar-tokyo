@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Demon Slayer · lucky cat, magnets & more",
+ "title": "Demon Slayer: not just figures",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥850–¥8,580"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/megahouse-5953.jpg",
+   "name": "Look Up Koyuki",
+   "maker": "MegaHouse",
+   "price": "¥4,620",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5953/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6237.jpg",
+   "name": "Palm-size Genya Shinazugawa",
+   "maker": "MegaHouse",
+   "price": "¥8,580",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6237/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6222.jpg",
+   "name": "Nyan-tomo Big Lucky Cat (Tanjiro / Giyu)",
+   "maker": "MegaHouse",
+   "price": "¥4,950",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6222/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  },
+  {
+   "image": "pool/img/1kuji-kimetsu31-C.webp",
+   "name": "Kuji C: Chokonokko Figures",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥850/draw",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026"
+  }
+ ]
+}

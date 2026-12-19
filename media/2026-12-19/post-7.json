@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "ICHIBAN KUJI + P.O.P",
+ "kicker": "ONE PIECE · Elbaph Arc",
+ "title": "ONE PIECE: Elbaph Arc picks",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar 2027–Sep 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥800–¥55,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "image": "pool/img/1kuji-onep108-A.webp",
+   "name": "Kuji A: Luffy Gear 5 MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/1kuji-onep108-D.webp",
+   "name": "Kuji D: Loki Childhood Figure",
+   "maker": "BANDAI SPIRITS",
+   "price": "¥800/draw",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6050.jpg",
+   "name": "P.O.P Elevated Boost Gunko",
+   "maker": "MegaHouse",
+   "price": "¥22,000",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6050/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  },
+  {
+   "image": "pool/img/megahouse-6156.jpg",
+   "name": "P.O.P ELB-MAXIMUM Loki",
+   "maker": "MegaHouse",
+   "price": "¥55,000",
+   "date": "2027-09",
+   "source_url": "https://www.megahobby.jp/products/item/6156/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Sep 2027"
+  }
+ ]
+}
