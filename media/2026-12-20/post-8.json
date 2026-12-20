@@ -1,0 +1,90 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "FROM ¥1,320",
+ "kicker": "ONE PIECE · small goods to P.O.P",
+ "title": "One Piece from ¥1,320 to ¥28,600",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,320–¥28,600"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥1,320",
+   "image": "pool/img/megahouse-6108.jpg",
+   "name": "RUBIK'S ID ONE PIECE",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6108/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥2,970",
+   "image": "pool/img/megahouse-6079.jpg",
+   "name": "WALLSTAR Monkey D. Luffy Gear 5",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-5875.jpg",
+   "name": "Look Up ONE PIECE Buggy Childhood Ver.",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5875/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5827.jpg",
+   "name": "Look Up ONE PIECE Perona",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥16,500",
+   "image": "pool/img/tamashii-16136.webp",
+   "name": "S.H.Figuarts Sakazuki (Akainu) -Summit War of Marineford-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16136/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥28,600",
+   "image": "pool/img/tamashii-16204.webp",
+   "name": "S.H.Figuarts Edward Newgate (Whitebeard) -Summit War of Marineford-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16204/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}

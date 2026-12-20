@@ -1,0 +1,90 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "FROM ¥4,400",
+ "kicker": "Dragon Ball · Look Up to S.H.Figuarts",
+ "title": "Dragon Ball from ¥4,400 to ¥8,800",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥8,800"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5869.jpg",
+   "name": "Look Up Dragon Ball DAIMA Super Saiyan Vegeta (Mini)",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5869/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5870.jpg",
+   "name": "Look Up Dragon Ball DAIMA Super Saiyan Son Goku (Mini)",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5870/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/tamashii-16174.webp",
+   "name": "S.H.Figuarts Ultimate Gohan -SUPER HERO- Battle Scarred Edition",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/16174/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥6,600",
+   "image": "pool/img/tamashii-16235.webp",
+   "name": "S.H.Figuarts Bulma -The Great Adventure Begins-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16235/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥7,150",
+   "image": "pool/img/tamashii-16146.webp",
+   "name": "S.H.Figuarts Beerus <Awakened God of Destruction>",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16146/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16236.webp",
+   "name": "S.H.Figuarts Bulma's Motorcycle -Hoi-Poi Capsule No.9-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16236/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}

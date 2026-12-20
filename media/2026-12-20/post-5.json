@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Jujutsu Kaisen · Gojo & Kogane goods",
+ "title": "Jujutsu Kaisen: Gojo cat & more",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Apr 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥4,950"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥3,113",
+   "image": "pool/img/sunrisepop-1147411.jpg",
+   "name": "Kogane Bag",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147411",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥1,672",
+   "image": "pool/img/sunrisepop-1147407.jpg",
+   "name": "PU Ball Blind Box (6 types)",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147407",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥4,950",
+   "image": "pool/img/megahouse-6011.jpg",
+   "name": "Nyan-tomo Big Jujutsu Nyanko (Gojo / Geto)",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥935",
+   "image": "pool/img/megahouse-6056.jpg",
+   "name": "Chokorin Collection Jujutsu Kaisen mascots",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6056/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  }
+ ]
+}

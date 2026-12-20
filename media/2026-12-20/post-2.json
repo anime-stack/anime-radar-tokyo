@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Chainsaw Man · S.H.Figuarts & Nendoroid",
+ "title": "Chainsaw Man: Aki, Makima & more",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥7,300–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16239.webp",
+   "name": "S.H.Figuarts Aki Hayakawa (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16239/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16240.webp",
+   "name": "S.H.Figuarts Makima (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16240/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥7,700",
+   "image": "pool/img/tamashii-16241.webp",
+   "name": "S.H.Figuarts Chainsaw Man -Chainsaw Man The Movie: Reze Arc-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16241/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥7,300",
+   "image": "pool/img/gsc-1141477.jpg",
+   "name": "Nendoroid Angel Devil",
+   "maker": "Good Smile Company",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141477",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Dragon Ball · S.H.Figuarts",
+ "title": "Dragon Ball: Piccolo, Tien & Yamcha",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "May–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥8,250–¥12,100"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16221.webp",
+   "name": "S.H.Figuarts Piccolo (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16221/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-16081.webp",
+   "name": "S.H.Figuarts Tien Shinhan (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16081/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16080.webp",
+   "name": "S.H.Figuarts Yamcha (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16080/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥12,100",
+   "image": "pool/img/tamashii-16237.webp",
+   "name": "S.H.Figuarts Shenron",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16237/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}

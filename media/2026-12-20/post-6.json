@@ -1,0 +1,108 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "ONE PIECE · Revible Moment & Elbaph",
+ "title": "One Piece Kuji: Jan & Apr prizes",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Jan–Apr 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790–¥800/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "prize": "A",
+   "label": "Luffy",
+   "sub": "Revible Moment",
+   "price": "A Prize",
+   "image": "pool/img/1kuji-onep106-A.webp",
+   "name": "Luffy vs. Saint Charlos Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027"
+  },
+  {
+   "prize": "B",
+   "label": "Ace",
+   "sub": "Revible Moment",
+   "price": "B Prize",
+   "image": "pool/img/1kuji-onep106-B.webp",
+   "name": "Portgas D. Ace -Flame Emperor- Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027"
+  },
+  {
+   "prize": "C",
+   "label": "Zoro & Usopp",
+   "sub": "Revible Moment",
+   "price": "C Prize",
+   "image": "pool/img/1kuji-onep106-C.webp",
+   "name": "Zoro & Usopp -Meito: Hana Arashi- Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027"
+  },
+  {
+   "prize": "D",
+   "label": "Perona & Usopp",
+   "sub": "Revible Moment",
+   "price": "D Prize",
+   "image": "pool/img/1kuji-onep106-D.webp",
+   "name": "Perona vs. Usopp Revible Moment",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/onep106",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027"
+  },
+  {
+   "prize": "E",
+   "label": "Hajrudin",
+   "sub": "Childhood Figure",
+   "price": "E Prize",
+   "image": "pool/img/1kuji-onep108-E.webp",
+   "name": "Hajrudin Childhood Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027"
+  },
+  {
+   "prize": "Last One",
+   "label": "Shamrock & Cerberus",
+   "sub": "Revible Moment",
+   "price": "Last One",
+   "image": "pool/img/1kuji-onep108-LastOne.webp",
+   "name": "St. Shamrock & Cerberus Revible Moment (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027"
+  }
+ ]
+}

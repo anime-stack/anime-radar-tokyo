@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "COLLECTION",
+ "kicker": "BLEACH · Look Up",
+ "title": "BLEACH Look Up: 4 to chase",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,730"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-5940.jpg",
+   "name": "Look Up BLEACH Thousand-Year Blood War Ichigo Kurosaki",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5940/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-6070.jpg",
+   "name": "Look Up BLEACH Gin Ichimaru",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6070/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-6071.jpg",
+   "name": "Look Up BLEACH Sosuke Aizen",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6071/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-6119.jpg",
+   "name": "Look Up BLEACH Ulquiorra Cifer",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6119/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}
