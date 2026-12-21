@@ -1,0 +1,67 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "HUNTER×HUNTER · MegaHouse · all ¥4,620",
+ "title": "HxH: Gon, Killua, Chrollo & Hisoka",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620 each"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5965.jpg",
+   "name": "Look Up HUNTER×HUNTER Gon Freecss",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5965/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5964.jpg",
+   "name": "Look Up HUNTER×HUNTER Killua Zoldyck",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5964/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6185.jpg",
+   "name": "Look Up HUNTER×HUNTER Chrollo Lucilfer",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6185/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6186.jpg",
+   "name": "Rukappu HUNTER×HUNTER Hisoka",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6186/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

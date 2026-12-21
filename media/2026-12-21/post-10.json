@@ -1,0 +1,67 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "ONE PIECE · Look Up & P.O.P",
+ "title": "ONE PIECE: Perona, Ace & Shanks",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,180–¥19,800"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5827.jpg",
+   "name": "Look Up ONE PIECE Perona",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,180",
+   "image": "pool/img/megahouse-5828.jpg",
+   "name": "Look Up ONE PIECE Portgas D. Ace",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5828/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-5876.jpg",
+   "name": "Look Up ONE PIECE Shanks Childhood Ver.",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5876/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥19,800",
+   "image": "pool/img/megahouse-5852.jpg",
+   "name": "P.O.P \"Elevated Boost\" Nami",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/5852/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

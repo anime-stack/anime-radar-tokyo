@@ -1,0 +1,84 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Dragon Ball · Dragon Omnibus · ¥800/draw",
+ "title": "Dragon Ball Kuji: Goku, Frieza & Cell",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Early May 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Prizes",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-db_do2-A.webp",
+   "name": "Son Goku MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "A",
+   "label": "Goku",
+   "sub": "Masterlise · ~25 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-db_do2-C.webp",
+   "name": "Piccolo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "C",
+   "label": "Piccolo",
+   "sub": "Masterlise"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-db_do2-D.webp",
+   "name": "Frieza MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "D",
+   "label": "Frieza",
+   "sub": "Masterlise"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-db_do2-E.webp",
+   "name": "Cell MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "E",
+   "label": "Cell",
+   "sub": "Masterlise"
+  }
+ ]
+}

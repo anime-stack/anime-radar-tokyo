@@ -1,0 +1,67 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "NARUTO Shippuden · Look Up & S.H.Figuarts",
+ "title": "NARUTO: Kakashi, Obito & more",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16046.webp",
+   "name": "S.H.Figuarts Kakashi Hatake -The Legendary Hero of the Sharingan- (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/16046/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16045.webp",
+   "name": "S.H.Figuarts Uchiha Obito -Dreams of Emptiness and Despair- (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/16045/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6120.jpg",
+   "name": "Look Up NARUTO Shippuden Gaara Smiling Ver.",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6120/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6121.jpg",
+   "name": "Look Up NARUTO Shippuden Shikamaru Nara (smiling ver.)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6121/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

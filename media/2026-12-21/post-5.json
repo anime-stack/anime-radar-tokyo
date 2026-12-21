@@ -1,0 +1,67 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Chainsaw Man · Nendoroid & S.H.Figuarts",
+ "title": "Chainsaw Man: Reze, Power & Denji",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥3,900–¥9,800"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥9,800",
+   "image": "pool/img/gsc-1141783.jpg",
+   "name": "Nendoroid Doll Reze",
+   "maker": "Good Smile Company",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141783",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥3,900",
+   "image": "pool/img/gsc-1144811.jpg",
+   "name": "Nendoroid Power: Casual Outfit Ver. [Basic]",
+   "maker": "Good Smile Company",
+   "date": "2027-01",
+   "source_url": "https://www.goodsmile.com/en/product/1144811",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16238.webp",
+   "name": "S.H.Figuarts Denji (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16238/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16242.webp",
+   "name": "S.H.Figuarts Power (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16242/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  }
+ ]
+}

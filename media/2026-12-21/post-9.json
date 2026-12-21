@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "ONE PIECE · Elbaph Arc & Royal Princess",
+ "title": "One Piece Kuji: Luffy, Loki & Bonney",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb–Apr 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790–¥800/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-onep107-D.webp",
+   "name": "Jewelry Bonney MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "D",
+   "label": "Jewelry Bonney",
+   "sub": "Royal Princess · ~10 cm"
+  },
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-onep108-A.webp",
+   "name": "Monkey D. Luffy Gear 5 Elbaph MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "A",
+   "label": "Luffy Gear 5",
+   "sub": "Elbaph · ~12 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-onep108-B.webp",
+   "name": "Loki MASTERLISE EXTRA",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "B",
+   "label": "Loki",
+   "sub": "Elbaph · Masterlise Extra"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-onep108-D.webp",
+   "name": "Loki Childhood Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "D",
+   "label": "Loki",
+   "sub": "Childhood figure · ~9.5 cm"
+  }
+ ]
+}

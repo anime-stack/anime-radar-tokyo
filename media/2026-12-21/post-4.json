@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "FROM ¥880",
+ "kicker": "BLEACH · capsule minis to Look Ups",
+ "title": "BLEACH from ¥880 to ¥4,730",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥4,730"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥880",
+   "image": "pool/img/megahobby-6105.jpg",
+   "name": "Kyara Catcha TV Anime BLEACH",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6105/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-6118.jpg",
+   "name": "Look Up BLEACH Grimmjow Jaegerjaquez",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6118/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-5939.jpg",
+   "name": "Look Up BLEACH Thousand-Year Blood War Byakuya Kuchiki (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5939/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-6026.jpg",
+   "name": "Look Up BLEACH Thousand-Year Blood War Shinji Hirako",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6026/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  }
+ ]
+}

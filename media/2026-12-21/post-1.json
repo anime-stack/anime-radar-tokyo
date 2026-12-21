@@ -1,0 +1,112 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Pokémon 30th Kuji Vol. 2 · ¥750/draw",
+ "title": "Pokémon Kuji Vol. 2 starts Dec 25",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Dec 25, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥750/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Bookstores & hobby shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/kuji-pk30th_2-a.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.2 (re-release) A Prize 30th Anniversary Acrylic Perpetual Calendar",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "A",
+   "label": "30th Anniv. calendar",
+   "sub": "Acrylic calendar"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/kuji-pk30th_2-c.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.2 (re-release) C Prize Unova Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "C",
+   "label": "Unova starters",
+   "sub": "Trio plush"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/kuji-pk30th_2-d.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.2 (re-release) D Prize Kalos Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "D",
+   "label": "Kalos starters",
+   "sub": "Trio plush"
+  },
+  {
+   "price": "F Prize",
+   "image": "pool/img/kuji-pk30th_2-f.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.2 (re-release) F Prize Galar Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "F",
+   "label": "Galar starters",
+   "sub": "Trio plush"
+  },
+  {
+   "price": "G Prize",
+   "image": "pool/img/kuji-pk30th_2-g.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.2 (re-release) G Prize Paldea Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "G",
+   "label": "Paldea starters",
+   "sub": "Trio plush"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/kuji-pk30th_2-lastone.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.2 (re-release) Last One Prize Pikachu (Female) 30th Anniversary Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "Last One",
+   "label": "Pikachu (Female)",
+   "sub": "30th Anniv. plush · 50 cm"
+  }
+ ]
+}
