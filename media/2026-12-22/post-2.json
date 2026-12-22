@@ -1,0 +1,89 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "Jujutsu Kaisen · mascots, Kogane plush & Gojo · price tiers",
+ "title": "Jujutsu Kaisen from ¥935 to ¥8,250",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥8,250"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥935",
+   "image": "pool/img/megahobby-5037.jpg",
+   "name": "Chokorin Collection Jujutsu Kaisen vol.2 (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/5037/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥1,210",
+   "image": "pool/img/megahouse-6057.jpg",
+   "name": "Tobimas Jujutsu Kaisen window mascots",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6057/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥1,672",
+   "image": "pool/img/sunrisepop-1147407.jpg",
+   "name": "PU Ball Blind Box (squeeze keychain, 6 types)",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147407",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥2,156",
+   "image": "pool/img/sunrisepop-1147409.jpg",
+   "name": "Kogane Plushie (keychain, approx. 13cm)",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147409",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥4,950",
+   "image": "pool/img/megahouse-6011-gojo.jpg",
+   "name": "MEGA CAT PROJECT Big Jujutsu Nyanko Satoru Gojo",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-15887.webp",
+   "name": "S.H.Figuarts Satoru Gojo (Reissue)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15887/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  }
+ ]
+}

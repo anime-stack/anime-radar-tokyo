@@ -1,0 +1,89 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "Demon Slayer · Look Up, Rukappu & S.H.Figuarts",
+ "title": "Demon Slayer from ¥4,400 to ¥9,900",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-6116.jpg",
+   "name": "Look Up Demon Slayer Zenitsu Agatsuma \"Mun!\" Ver.",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6116/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6117.jpg",
+   "name": "Rukappu Demon Slayer Kaigaku",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6117/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-16159.webp",
+   "name": "S.H.Figuarts Nezuko Kamado",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16159/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-16224.webp",
+   "name": "Figuarts ZERO [STARTune] Tanjiro Kamado -Awakening to the Transparent World-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16224/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16147.webp",
+   "name": "S.H.Figuarts Muichiro Tokito",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16147/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16161.webp",
+   "name": "S.H.Figuarts Akaza",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16161/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  }
+ ]
+}

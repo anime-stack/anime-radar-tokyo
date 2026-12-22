@@ -1,0 +1,90 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "FROM ¥880",
+ "kicker": "Chainsaw Man · Reze Arc & TV anime · from ¥880",
+ "title": "Chainsaw Man from ¥880",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥9,800"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥880",
+   "image": "pool/img/megahobby-6172.jpg",
+   "name": "Irusta Chainsaw Man The Movie: Reze Arc",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6172/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥935",
+   "image": "pool/img/megahobby-6216.jpg",
+   "name": "Chokorin Collection Chainsaw Man The Movie: Reze Arc",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6216/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥990",
+   "image": "pool/img/megahobby-6171.jpg",
+   "name": "Ochatomo Series Chainsaw Man The Movie: Reze Arc BREAK TIME CAFE",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6171/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6005.jpg",
+   "name": "Rukappu TV Anime Chainsaw Man Denji (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6005/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6004.jpg",
+   "name": "Rukappu Chainsaw Man The Movie: Reze Arc Reze (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6004/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥9,800",
+   "image": "pool/img/gsc-1142519.jpg",
+   "name": "Nendoroid Doll Makima",
+   "maker": "Good Smile Company",
+   "date": "2027-02",
+   "source_url": "https://www.goodsmile.com/en/product/1142519",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Feb 2027"
+  }
+ ]
+}
