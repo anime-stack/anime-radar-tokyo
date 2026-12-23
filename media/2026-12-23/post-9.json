@@ -1,0 +1,67 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "ONE PIECE · kuji draw vs P.O.P statement pieces",
+ "title": "One Piece: ¥800 vs ¥27,500",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥800–¥27,500"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥800/draw",
+   "image": "pool/img/1kuji-onep108-C.webp",
+   "name": "St. Gunko (Imu Possessed) MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥19,800",
+   "image": "pool/img/megahouse-6009.jpg",
+   "name": "P.O.P \"S.O.C\" Trafalgar Law Ver.R",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/6009/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥19,800",
+   "image": "pool/img/megahouse-5852.jpg",
+   "name": "P.O.P \"Elevated Boost\" Nami",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/5852/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥27,500",
+   "image": "pool/img/megahouse-6052.jpg",
+   "name": "P.O.P SA-MAXIMUM Luffy Gear 4 10th LIMITED",
+   "maker": "MegaHouse",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6052/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  }
+ ]
+}

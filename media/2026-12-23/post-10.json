@@ -1,0 +1,83 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "NARUTO Shippuden · Sasuke vs Itachi · ¥800/draw",
+ "title": "Naruto Kuji: Itachi & Kisame",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 27, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Prizes",
+   "value": "B, C, E + Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-naruto12-B.webp",
+   "name": "Itachi Uchiha MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "B",
+   "label": "Itachi",
+   "sub": "Masterlise figure"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-naruto12-C.webp",
+   "name": "Kisame Hoshigaki MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "C",
+   "label": "Kisame",
+   "sub": "Masterlise figure"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-naruto12-E.webp",
+   "name": "Samehada MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "E",
+   "label": "Samehada",
+   "sub": "Masterlise figure"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-naruto12-LastOne.webp",
+   "name": "Susanoo (Itachi ver.) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "Last One",
+   "label": "Itachi's Susanoo",
+   "sub": "Masterlise figure"
+  }
+ ]
+}

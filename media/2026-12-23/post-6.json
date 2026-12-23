@@ -1,0 +1,89 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "Dragon Ball · Ichiban Kuji · ¥800/draw",
+ "title": "Dragon Ball kuji: ¥800 a draw",
+ "facts": [
+  {
+   "label": "Draw price",
+   "value": "¥800"
+  },
+  {
+   "label": "Release",
+   "value": "Feb–May 2027"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥800/draw",
+   "image": "pool/img/1kuji-db_do-E.webp",
+   "name": "Super Saiyan 3 Gotenks MASTERLISE (E Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥800/draw",
+   "image": "pool/img/1kuji-db_do-LastOne.webp",
+   "name": "Father-Son Kamehameha MASTERLISE PLUS (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥800/draw",
+   "image": "pool/img/1kuji-db_sc3-C.webp",
+   "name": "Yamcha & Puar SNAP FIGURE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/db_sc3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥800/draw",
+   "image": "pool/img/1kuji-db_do2-B.webp",
+   "name": "Son Gohan MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥800/draw",
+   "image": "pool/img/1kuji-db_do2-LastOne.webp",
+   "name": "Son Goku & Son Gohan MASTERLISE PLUS (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥800/draw",
+   "image": "pool/img/1kuji-db_do-A.webp",
+   "name": "Super Saiyan God Son Goku MASTERLISE (A Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027"
+  }
+ ]
+}

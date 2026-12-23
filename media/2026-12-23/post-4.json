@@ -1,0 +1,83 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "kicker": "My Hero Academia · Sports Festival · ¥790/draw",
+ "title": "My Hero Kuji: Bakugo & Shoto",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 13, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Lawson & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A, B, D + Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-myhero49-A.webp",
+   "name": "Katsuki Bakugo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "A",
+   "label": "Bakugo",
+   "sub": "Masterlise · ~21 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-myhero49-B.webp",
+   "name": "Fumikage Tokoyami MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "B",
+   "label": "Tokoyami",
+   "sub": "Masterlise · ~22 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-myhero49-D.webp",
+   "name": "Endeavor MASTERLISE EXTRA",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "D",
+   "label": "Endeavor",
+   "sub": "Masterlise EXTRA · ~29 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-myhero49-LastOne.webp",
+   "name": "Shoto Todoroki MASTERLISE (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "Last One",
+   "label": "Shoto",
+   "sub": "Masterlise · ~18 cm"
+  }
+ ]
+}

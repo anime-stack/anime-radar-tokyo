@@ -1,0 +1,83 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "kicker": "Pokémon 30th Kuji Vol. 1 · ¥750/draw",
+ "title": "Pokémon Kuji: clock, plate & more",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Dec 14, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥750/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Bookstores & hobby shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 of 12"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/kuji-pk30th_1-a.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.1 (re-release) A Prize 30th Anniversary Acrylic Clock",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "A",
+   "label": "Acrylic Clock",
+   "sub": "30th Anniv. · 18 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/kuji-pk30th_1-b.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.1 (re-release) B Prize Pikachu 30th Anniversary Plate",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "B",
+   "label": "Pikachu Plate",
+   "sub": "30th Anniv. · 19 cm"
+  },
+  {
+   "price": "G Prize",
+   "image": "pool/img/kuji-pk30th_1-g.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.1 (re-release) G Prize 30th Anniversary Glass",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "G",
+   "label": "Anniv. Glass",
+   "sub": "3 types · 14 cm"
+  },
+  {
+   "price": "J Prize",
+   "image": "pool/img/kuji-pk30th_1-j.webp",
+   "name": "Ichiban Kuji Pokémon 30th ANNIVERSARY vol.1 (re-release) J Prize 30th Anniversary Metal Charm",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_1-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Dec 2026",
+   "prize": "J",
+   "label": "Metal Charm",
+   "sub": "12 types · 4 cm"
+  }
+ ]
+}

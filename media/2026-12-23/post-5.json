@@ -1,0 +1,67 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "NARUTO Shippuden · from ¥935 to ¥8,800",
+ "title": "Naruto from ¥935 to ¥8,800",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥8,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥935",
+   "image": "pool/img/megahouse-6214.jpg",
+   "name": "Chokorin Collection NARUTO mascots (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6214/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6022.jpg",
+   "name": "Look Up NARUTO Shippuden Jiraiya",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6022/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-15910.webp",
+   "name": "Figuarts ZERO [STARTune] Naruto Uzumaki -Will to Become Hokage-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-01",
+   "source_url": "https://tamashiiweb.com/item/15910/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16244.webp",
+   "name": "S.H.Figuarts Sasuke Uchiha -Lone Shinobi Who Burns Through the Darkness-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16244/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  }
+ ]
+}

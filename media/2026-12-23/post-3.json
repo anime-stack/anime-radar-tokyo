@@ -1,0 +1,67 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "HUNTER×HUNTER · kuji prizes to S.H.Figuarts",
+ "title": "HxH from ¥850 to ¥9,900",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥850–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥850/draw",
+   "image": "pool/img/kuji-hxh12-a.webp",
+   "name": "Chrollo MASTERLISE (Kuji A Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥850/draw",
+   "image": "pool/img/kuji-hxh12-g.webp",
+   "name": "Hisoka MASTERLISE (Kuji G Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥7,700",
+   "image": "pool/img/tamashii-16226.webp",
+   "name": "S.H.Figuarts Gon -Chimera Ant Arc-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16226/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16225.webp",
+   "name": "S.H.Figuarts Neferpitou",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16225/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  }
+ ]
+}
