@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "2027 LOOK UP",
+ "kicker": "BLEACH · Look Up (MegaHouse)",
+ "title": "BLEACH Look Up: Ichigo to Grimmjow",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥4,730 each"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-5940.jpg",
+   "name": "Look Up BLEACH Thousand-Year Blood War Ichigo Kurosaki",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5940/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-5939.jpg",
+   "name": "Look Up BLEACH Thousand-Year Blood War Byakuya Kuchiki (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5939/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-6025.jpg",
+   "name": "Look Up BLEACH Thousand-Year Blood War Toshiro Hitsugaya",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6025/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥4,730",
+   "image": "pool/img/megahouse-6118.jpg",
+   "name": "Look Up BLEACH Grimmjow Jaegerjaquez",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6118/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

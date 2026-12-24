@@ -1,0 +1,67 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "Jujutsu Kaisen · mascots & Kogane goods",
+ "title": "Jujutsu Kaisen: Kogane & minis",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥825–¥3,355"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥825",
+   "image": "pool/img/megahouse-6220.jpg",
+   "name": "Colorful Clear Candy Figures Jujutsu Kaisen Culling Game (8 types)",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6220/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥935",
+   "image": "pool/img/megahouse-6056.jpg",
+   "name": "Chokorin Collection Jujutsu Kaisen mascots",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6056/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥3,355",
+   "image": "pool/img/sunrisepop-1147410.jpg",
+   "name": "Kogane Night Light",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147410",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥3,113",
+   "image": "pool/img/sunrisepop-1147411.jpg",
+   "name": "Kogane Bag",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147411",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  }
+ ]
+}

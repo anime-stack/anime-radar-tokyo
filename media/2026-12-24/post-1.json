@@ -1,0 +1,83 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "kicker": "My Hero Academia Kuji · ¥850/draw",
+ "title": "My Hero Kuji: Ochaco, Tsuyu & Toga",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Nov 30, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Official kuji shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A, B, D, Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-myhero48-A.webp",
+   "name": "Ochaco Uraraka MASTERLISE (A Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "A",
+   "label": "Ochaco Uraraka",
+   "sub": "MASTERLISE · ~22 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-myhero48-B.webp",
+   "name": "Tsuyu Asui MASTERLISE (B Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "B",
+   "label": "Tsuyu Asui",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-myhero48-D.webp",
+   "name": "Nejire Hado MASTERLISE (D Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "D",
+   "label": "Nejire Hado",
+   "sub": "MASTERLISE · ~23 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-myhero48-LastOne.webp",
+   "name": "Himiko Toga MASTERLISE (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "Last One",
+   "label": "Himiko Toga",
+   "sub": "MASTERLISE · ~23 cm"
+  }
+ ]
+}

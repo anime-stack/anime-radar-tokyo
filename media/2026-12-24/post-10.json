@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "lineup",
+ "stamp": "4 PRICE POINTS",
+ "kicker": "ONE PIECE · from a kuji draw to a statue",
+ "title": "One Piece: ¥850 to ¥22,000",
+ "facts": [
+  {
+   "label": "Price range",
+   "value": "¥850–¥22,000"
+  },
+  {
+   "label": "Release",
+   "value": "Oct 2026–May 2027"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥850/draw",
+   "image": "pool/img/1kuji-onep_o12-A.webp",
+   "name": "Monkey D. Luffy MASTERLISE EXPIECE (kuji A Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Oct 2026"
+  },
+  {
+   "price": "¥1,320",
+   "image": "pool/img/megahouse-6108.jpg",
+   "name": "RUBIK'S ID ONE PIECE",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6108/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥2,970",
+   "image": "pool/img/megahouse-6128.jpg",
+   "name": "WALLSTAR ONE PIECE Monkey D. Luffy (Elbaph Arc)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6128/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥22,000",
+   "image": "pool/img/megahouse-5737.jpg",
+   "name": "P.O.P Evolutionary History Luffy Gear 5",
+   "maker": "MegaHouse",
+   "date": "2026-10",
+   "source_url": "https://www.megahobby.jp/products/item/5737/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Oct 2026"
+  }
+ ]
+}

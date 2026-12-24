@@ -1,0 +1,67 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "NARUTO Shippuden · Look Up & Kakashi/Iruka set",
+ "title": "NARUTO Look Up: 4 for 2027",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Jul 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥4,620 each"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6228.jpg",
+   "name": "Look Up NARUTO Shippuden Kakashi Hatake ver.2",
+   "maker": "MegaHouse",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6228/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6068.jpg",
+   "name": "Look Up NARUTO Shippuden Neji Hyuga",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6068/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6069.jpg",
+   "name": "Look Up NARUTO Shippuden Rock Lee",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6069/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6023.jpg",
+   "name": "Look Up NARUTO Shippuden Naruto Uzumaki Grinning Ver.",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6023/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  }
+ ]
+}

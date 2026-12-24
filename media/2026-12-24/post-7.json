@@ -1,0 +1,67 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "Dragon Ball · 2027 figures from pocket to premium",
+ "title": "Dragon Ball: ¥1,045 to ¥8,800",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,045–¥8,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥1,045",
+   "image": "pool/img/megahouse-6016.jpg",
+   "name": "Tobimas Dragon Ball vol.3 mascots",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6016/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-15909.webp",
+   "name": "Figuarts ZERO [STARTune] Son Goku -Arrival at the Battleground-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-02",
+   "source_url": "https://tamashiiweb.com/item/15909/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16034.webp",
+   "name": "S.H.Figuarts Trunks (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16034/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16221.webp",
+   "name": "S.H.Figuarts Piccolo (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16221/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  }
+ ]
+}

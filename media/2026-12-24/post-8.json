@@ -1,0 +1,83 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "ONE PIECE Kuji · Island Song Played to the Sky",
+ "title": "One Piece Kuji: Nami, Cricket & Wyper",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Oct 29, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Kuji shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "B, C, D, Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-onep_o12-B.webp",
+   "name": "Nami MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Oct 2026",
+   "prize": "B",
+   "label": "Nami",
+   "sub": "MASTERLISE EXPIECE · ~18 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-onep_o12-C.webp",
+   "name": "Montblanc Cricket MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Oct 2026",
+   "prize": "C",
+   "label": "Montblanc Cricket",
+   "sub": "MASTERLISE EXPIECE · ~24 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-onep_o12-D.webp",
+   "name": "Wyper MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Oct 2026",
+   "prize": "D",
+   "label": "Wyper",
+   "sub": "MASTERLISE EXPIECE · ~19 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-onep_o12-LastOne.webp",
+   "name": "Golden Belfry (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-10",
+   "source_url": "https://1kuji.com/products/onep_o12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Oct 2026",
+   "prize": "Last One",
+   "label": "Golden Belfry",
+   "sub": "~11 cm"
+  }
+ ]
+}

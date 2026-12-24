@@ -1,0 +1,67 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "Demon Slayer · poseable figures vs palm-size & cat mascots",
+ "title": "Demon Slayer: ¥4,950 to ¥11,000",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "May–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,950–¥11,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16162.webp",
+   "name": "S.H.Figuarts Inosuke Hashibira",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16162/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥11,000",
+   "image": "pool/img/tamashii-16148.webp",
+   "name": "S.H.Figuarts Mitsuri Kanroji",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16148/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥4,950",
+   "image": "pool/img/megahouse-6222.jpg",
+   "name": "Nyan-tomo Big Demon Slayer Lucky Cat soft vinyl (Tanjiro / Giyu)",
+   "maker": "MegaHouse",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6222/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥8,580",
+   "image": "pool/img/megahouse-6237.jpg",
+   "name": "Palm-size Genya Shinazugawa figure",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6237/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

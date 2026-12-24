@@ -1,0 +1,83 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "kicker": "Dragon Ball Kuji · Fantastic Adventure 3",
+ "title": "Dragon Ball Kuji: Goku & Bulma",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Nov 28, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Stores & hobby shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A, C, D, Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-db_fa3-A.webp",
+   "name": "Son Goku, Bulma & Oolong - Ox-King's Car Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "A",
+   "label": "Goku, Bulma & Oolong",
+   "sub": "Ox-King's Car figure · ~20 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-db_fa3-C.webp",
+   "name": "Title-Page Style Blanket",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "C",
+   "label": "Title-Page Blanket",
+   "sub": "~100 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-db_fa3-D.webp",
+   "name": "Rice Bowl",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "D",
+   "label": "Rice Bowl",
+   "sub": "~12 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-db_fa3-LastOne.webp",
+   "name": "Son Goku & Bulma Figure (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/db_fa3",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Nov 2026",
+   "prize": "Last One",
+   "label": "Goku & Bulma",
+   "sub": "Figure · ~17 cm"
+  }
+ ]
+}
