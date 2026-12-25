@@ -1,0 +1,83 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Dragon Ball Kuji · ¥800/draw",
+ "title": "DB Kuji: Beerus, Whis & Gohan",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 6, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Lawson & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "B–E"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-db_do-B.webp",
+   "name": "Beerus, God of Destruction MASTERLISE (B Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "B",
+   "label": "Beerus",
+   "sub": "MASTERLISE · ~22 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-db_do-C.webp",
+   "name": "Whis MASTERLISE (C Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "C",
+   "label": "Whis",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-db_do-D.webp",
+   "name": "Ultimate Gohan MASTERLISE (D Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "D",
+   "label": "Ultimate Gohan",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-db_do-E.webp",
+   "name": "Super Saiyan 3 Gotenks MASTERLISE (E Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "E",
+   "label": "Super Saiyan 3 Gotenks",
+   "sub": "MASTERLISE · ~17 cm"
+  }
+ ]
+}

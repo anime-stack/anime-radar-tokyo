@@ -1,0 +1,111 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Dragon Ball Kuji · Boy Goku Arc · ¥900/draw",
+ "title": "DB Kuji: Boy Goku Returns",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Jan 16, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥900/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Official shop & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–F + Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-db_ac-2-A.webp",
+   "name": "Son Goku / Fortune Teller Baba / Son Gohan ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/db_ac-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027",
+   "prize": "A",
+   "label": "Goku & Gohan",
+   "sub": "ASSEMBLE · ~6 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-db_ac-2-B.webp",
+   "name": "Master Roshi / Sea Turtle / Ox-King ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/db_ac-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027",
+   "prize": "B",
+   "label": "Roshi & Ox-King",
+   "sub": "ASSEMBLE · ~7 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-db_ac-2-C.webp",
+   "name": "Bulma / Chi-Chi / Launch ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/db_ac-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027",
+   "prize": "C",
+   "label": "Bulma & Chi-Chi",
+   "sub": "ASSEMBLE · ~6.5 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-db_ac-2-D.webp",
+   "name": "Krillin / Oolong / Yamcha & Puar ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/db_ac-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027",
+   "prize": "D",
+   "label": "Krillin & Yamcha",
+   "sub": "ASSEMBLE · ~4.5–8.5 cm"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-db_ac-2-E.webp",
+   "name": "Tien Shinhan / Chiaotzu ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/db_ac-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027",
+   "prize": "E",
+   "label": "Tien & Chiaotzu",
+   "sub": "ASSEMBLE · ~4.5–8 cm"
+  },
+  {
+   "price": "F Prize",
+   "image": "pool/img/1kuji-db_ac-2-F.webp",
+   "name": "Emperor Pilaf / Shu / Mai ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-01",
+   "source_url": "https://1kuji.com/products/db_ac-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Jan 2027",
+   "prize": "F",
+   "label": "Pilaf Gang",
+   "sub": "ASSEMBLE · ~5–8.5 cm"
+  }
+ ]
+}

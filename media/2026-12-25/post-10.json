@@ -1,0 +1,83 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "ONE PIECE Kuji · ¥850/draw",
+ "title": "One Piece Kuji: Luffy & Shanks",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Apr 2, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "1kuji online & shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "A, B, C, Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-onep_o13-A.webp",
+   "name": "Monkey D. Luffy MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep_o13",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "A",
+   "label": "Monkey D. Luffy",
+   "sub": "MASTERLISE EXPIECE · ~13 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-onep_o13-B.webp",
+   "name": "Buggy MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep_o13",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "B",
+   "label": "Buggy",
+   "sub": "MASTERLISE EXPIECE · ~14 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-onep_o13-C.webp",
+   "name": "Kuro MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep_o13",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "C",
+   "label": "Kuro",
+   "sub": "MASTERLISE EXPIECE · ~22 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-onep_o13-LastOne.webp",
+   "name": "Shanks MASTERLISE EXPIECE (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep_o13",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Apr 2027",
+   "prize": "Last One",
+   "label": "Shanks",
+   "sub": "MASTERLISE EXPIECE · ~17 cm"
+  }
+ ]
+}

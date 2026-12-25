@@ -1,0 +1,67 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "Good Smile Company · Nendoroid",
+ "title": "Chainsaw Man from ¥3,900",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Feb 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥3,900–¥10,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥3,900",
+   "image": "pool/img/gsc-1144811.jpg",
+   "name": "Nendoroid Power: Casual Outfit Ver.",
+   "maker": "Good Smile Company",
+   "date": "2027-01",
+   "source_url": "https://www.goodsmile.com/en/product/1144811",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥7,300",
+   "image": "pool/img/gsc-1141477.jpg",
+   "name": "Nendoroid Angel Devil",
+   "maker": "Good Smile Company",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141477",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥9,800",
+   "image": "pool/img/gsc-1141783.jpg",
+   "name": "Nendoroid Doll Reze",
+   "maker": "Good Smile Company",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141783",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥10,000",
+   "image": "pool/img/gsc-1142517.jpg",
+   "name": "Nendoroid Doll Aki Hayakawa",
+   "maker": "Good Smile Company",
+   "date": "2027-02",
+   "source_url": "https://www.goodsmile.com/en/product/1142517",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Feb 2027"
+  }
+ ]
+}

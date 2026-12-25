@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "2027 LINEUP",
+ "kicker": "Demon Slayer · 2027 figures",
+ "title": "Demon Slayer: Zenitsu to Doma",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "May–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥11,000"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-6116.jpg",
+   "name": "Look Up Demon Slayer Zenitsu Agatsuma \"Mun!\" Ver.",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6116/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6117.jpg",
+   "name": "Rukappu Demon Slayer Kaigaku",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6117/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥11,000",
+   "image": "pool/img/tamashii-16164.webp",
+   "name": "S.H.Figuarts Doma (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16164/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-16224.webp",
+   "name": "Figuarts ZERO [STARTune] Tanjiro Kamado",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16224/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  }
+ ]
+}

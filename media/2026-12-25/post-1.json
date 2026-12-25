@@ -1,0 +1,67 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "ONE PIECE · princess edition",
+ "title": "One Piece princesses from ¥790",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥790–¥4,840"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "footer": "Japan retail price, tax incl. (kuji: per draw)",
+ "items": [
+  {
+   "price": "¥790",
+   "image": "pool/img/1kuji-onep107-B.webp",
+   "name": "Rebecca MASTERLISE EXPIECE (kuji B Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥790",
+   "image": "pool/img/1kuji-onep107-C.webp",
+   "name": "Vinsmoke Reiju MASTERLISE EXPIECE (kuji C Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥790",
+   "image": "pool/img/1kuji-onep107-LastOne.webp",
+   "name": "Shirahoshi MASTERLISE EXTRA (kuji Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥4,840",
+   "image": "pool/img/megahouse-6226.jpg",
+   "name": "Look Up ONE PIECE Nefeltari Vivi",
+   "maker": "MegaHouse",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6226/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  }
+ ]
+}

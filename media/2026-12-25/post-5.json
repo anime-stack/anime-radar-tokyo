@@ -1,0 +1,108 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "JoJo Golden Wind · ¥850/draw",
+ "title": "JoJo Kuji: Giorno, GER & the Gang",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "May 1, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–F + Last One"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-jojo_27-A.webp",
+   "name": "Giorno Giovanna MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "A",
+   "label": "Giorno Giovanna",
+   "sub": "MASTERLISE · ~24 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-jojo_27-B.webp",
+   "name": "Gold Experience Requiem (G.E.R.) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "B",
+   "label": "G.E.R.",
+   "sub": "MASTERLISE · ~24 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-jojo_27-C.webp",
+   "name": "Bruno Bucciarati MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "C",
+   "label": "Bruno Bucciarati",
+   "sub": "MASTERLISE · ~20 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-jojo_27-D.webp",
+   "name": "Sticky Fingers MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "D",
+   "label": "Sticky Fingers",
+   "sub": "MASTERLISE · ~23 cm"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-jojo_27-E.webp",
+   "name": "Cioccolata MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "E",
+   "label": "Cioccolata",
+   "sub": "MASTERLISE · ~26 cm"
+  },
+  {
+   "price": "F Prize",
+   "image": "pool/img/1kuji-jojo_27-F.webp",
+   "name": "Secco MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "May 2027",
+   "prize": "F",
+   "label": "Secco",
+   "sub": "MASTERLISE · ~19 cm"
+  }
+ ]
+}

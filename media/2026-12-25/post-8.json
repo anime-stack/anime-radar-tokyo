@@ -1,0 +1,83 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "kicker": "Haikyu!! Kuji · ¥900/draw",
+ "title": "Haikyu!! Kuji: ASSEMBLE Collection",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 27, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥900/draw"
+  },
+  {
+   "label": "Where",
+   "value": "FamilyMart & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "A–H figures"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-haikyu33-A.webp",
+   "name": "Shoyo Hinata / Tobio Kageyama ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/haikyu33",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "A",
+   "label": "Hinata & Kageyama",
+   "sub": "ASSEMBLE Figure · ~7 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-haikyu33-B.webp",
+   "name": "Kei Tsukishima / Tadashi Yamaguchi ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/haikyu33",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "B",
+   "label": "Tsukishima & Yamaguchi",
+   "sub": "ASSEMBLE Figure · ~8 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-haikyu33-C.webp",
+   "name": "Daichi Sawamura / Koshi Sugawara / Asahi Azumane ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/haikyu33",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "C",
+   "label": "Daichi, Suga & Asahi",
+   "sub": "ASSEMBLE Figure · ~8 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-haikyu33-D.webp",
+   "name": "Yu Nishinoya / Ryunosuke Tanaka ASSEMBLE Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/haikyu33",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "badge": "Feb 2027",
+   "prize": "D",
+   "label": "Nishinoya & Tanaka",
+   "sub": "ASSEMBLE Figure · ~6–8 cm"
+  }
+ ]
+}
