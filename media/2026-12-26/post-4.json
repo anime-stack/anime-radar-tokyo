@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "DRAGON BALL Z · Goku & Z Warriors",
+ "title": "DBZ: Goku, Chiaotzu & more",
+ "items": [
+  {
+   "price": "¥4,400",
+   "image": "pool/img/tamashii-16173.webp",
+   "name": "S.H.Figuarts Super Saiyan Son Goku <Dawn of the Decisive Battle> -Battle Scarred Edition-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/16173/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥1,980",
+   "image": "pool/img/megahouse-6060.jpg",
+   "name": "Yura-Colle Dragon Ball Z Collection 01 swaying mascots",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6060/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥6,600",
+   "image": "pool/img/tamashii-16082.webp",
+   "name": "S.H.Figuarts Chiaotzu (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16082/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16189.webp",
+   "name": "S.H.Figuarts Son Goku <Return to Earth>",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16189/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,980–¥8,800"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ]
+}

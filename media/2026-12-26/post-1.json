@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "kicker": "DEMON SLAYER · 4 to chase",
+ "title": "Demon Slayer: 4 Figuarts to Chase",
+ "items": [
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16147.webp",
+   "name": "S.H.Figuarts Muichiro Tokito",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16147/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-16159.webp",
+   "name": "S.H.Figuarts Nezuko Kamado",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16159/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16161.webp",
+   "name": "S.H.Figuarts Akaza",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16161/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,580",
+   "image": "pool/img/megahouse-5941.jpg",
+   "name": "Palm-size Shinobu Kocho figure (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/5941/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "S.H.FIGUARTS",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥8,250–¥9,900"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ]
+}

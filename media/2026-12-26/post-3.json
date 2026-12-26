@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "kicker": "JUJUTSU KAISEN · Gojo & window mascots",
+ "title": "Jujutsu Kaisen: 3 Gojos + Mascots",
+ "items": [
+  {
+   "price": "¥5,500",
+   "image": "pool/img/megahouse-4655.jpg",
+   "name": "Lookup Satoru Gojo (Reissue)",
+   "maker": "MegaHouse",
+   "date": "2026-11",
+   "source_url": "https://www.megahobby.jp/products/item/4655/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Nov 2026"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-15887.webp",
+   "name": "S.H.Figuarts Satoru Gojo (Reissue)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15887/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥9,350",
+   "image": "pool/img/tamashii-15979.webp",
+   "name": "S.H.Figuarts Satoru Gojo -Jujutsu High- (Reissue)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/15979/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥1,210",
+   "image": "pool/img/megahouse-6057.jpg",
+   "name": "Tobimas Jujutsu Kaisen window mascots",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6057/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Nov 2026–Mar 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,210–¥9,350"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ]
+}

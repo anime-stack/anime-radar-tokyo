@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "DRAGON BALL · DAIMA Look Ups, Beerus & Bulma",
+ "title": "Dragon Ball: Daima, Beerus & Bulma",
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5869.jpg",
+   "name": "Look Up Dragon Ball DAIMA Super Saiyan Vegeta (Mini)",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5869/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5870.jpg",
+   "name": "Look Up Dragon Ball DAIMA Super Saiyan Son Goku (Mini)",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5870/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥7,150",
+   "image": "pool/img/tamashii-16146.webp",
+   "name": "S.H.Figuarts Beerus <Awakened God of Destruction>",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16146/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥6,600",
+   "image": "pool/img/tamashii-16235.webp",
+   "name": "S.H.Figuarts Bulma -The Great Adventure Begins-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16235/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥7,150"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ]
+}

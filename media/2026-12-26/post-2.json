@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "MY HERO ACADEMIA · tiny goods",
+ "title": "My Hero: Tiny Goods, Big Fun",
+ "items": [
+  {
+   "price": "¥990",
+   "image": "pool/img/megahouse-6010.jpg",
+   "name": "Hitoyasumi Tea Time My Hero Academia cup-edge figures",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6010/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥1,760",
+   "image": "pool/img/megahouse-6062.jpg",
+   "name": "Oyasumi Hero Academia Nyanko (cats-in-a-bottle series)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6062/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥1,210",
+   "image": "pool/img/megahouse-6058.jpg",
+   "name": "Tobimas My Hero Academia window mascots",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6058/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥1,815",
+   "image": "pool/img/megahouse-5950.jpg",
+   "name": "Poncho for Look Up: My Hero Academia Bakudog",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5950/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "COLLECTION",
+ "facts": [
+  {
+   "label": "Items",
+   "value": "4"
+  },
+  {
+   "label": "Price range",
+   "value": "¥990–¥1,815"
+  },
+  {
+   "label": "Lines",
+   "value": "Tea Time · Nyanko · Poncho"
+  }
+ ]
+}

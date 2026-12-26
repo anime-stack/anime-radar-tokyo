@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "ONE PIECE · Luffy, Buggy & more",
+ "title": "One Piece: Luffy, Buggy & more",
+ "items": [
+  {
+   "price": "¥4,400",
+   "image": "pool/img/tamashii-16083.webp",
+   "name": "S.H.Figuarts Monkey D. Luffy -New World-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16083/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-5875.jpg",
+   "name": "Look Up ONE PIECE Buggy Childhood Ver.",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5875/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥2,970",
+   "image": "pool/img/megahouse-6079.jpg",
+   "name": "WALLSTAR Monkey D. Luffy Gear 5",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥1,980",
+   "image": "pool/img/tamashii-16213.webp",
+   "name": "LUFFY's ONE PIECE Shinkansen -Setouchi Blue-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16213/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Apr 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,980–¥4,400"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ]
+}

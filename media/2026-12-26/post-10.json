@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "ONE PIECE · Zoro to Loki",
+ "title": "One Piece: ¥2,970 to ¥55,000",
+ "items": [
+  {
+   "price": "¥2,970",
+   "image": "pool/img/megahouse-6078.jpg",
+   "name": "WALLSTAR ONE PIECE Roronoa Zoro",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6078/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥4,180",
+   "image": "pool/img/megahouse-5828.jpg",
+   "name": "Look Up ONE PIECE Portgas D. Ace",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5828/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥7,700",
+   "image": "pool/img/tamashii-16145.webp",
+   "name": "S.H.Figuarts Nami -New World-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16145/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥55,000",
+   "image": "pool/img/megahouse-6156.jpg",
+   "name": "P.O.P \"ELB-MAXIMUM\" Loki",
+   "maker": "MegaHouse",
+   "date": "2027-09",
+   "source_url": "https://www.megahobby.jp/products/item/6156/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Sep 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "BY BUDGET",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Sep 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥2,970–¥55,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ]
+}

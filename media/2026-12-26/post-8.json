@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "MY HERO ACADEMIA · minis to Figuarts",
+ "title": "My Hero: ¥880 to ¥11,000",
+ "items": [
+  {
+   "price": "¥880",
+   "image": "pool/img/megahouse-6113.jpg",
+   "name": "Miniature Collection My Hero Academia Look Up minis",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6113/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥1,815",
+   "image": "pool/img/megahouse-5951.jpg",
+   "name": "Poncho for Look Up: My Hero Academia Deku-sheep",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5951/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥11,000",
+   "image": "pool/img/tamashii-16137.webp",
+   "name": "S.H.Figuarts All For One -Final Battle Set-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16137/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥11,000",
+   "image": "pool/img/tamashii-16190.webp",
+   "name": "S.H.Figuarts Izuku Midoriya & Katsuki Bakugo -Childhood Set-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16190/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  }
+ ],
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "BY BUDGET",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥11,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ]
+}
