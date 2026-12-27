@@ -1,0 +1,90 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "HUNTER×HUNTER · Gon, Killua & more",
+ "title": "HxH: Gon, Killua & 4 more",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥9,900"
+  },
+  {
+   "label": "New items",
+   "value": "6"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5964.jpg",
+   "name": "Look Up Killua Zoldyck",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5964/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5965.jpg",
+   "name": "Look Up Gon Freecss",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5965/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6185.jpg",
+   "name": "Look Up Chrollo Lucilfer",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6185/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6186.jpg",
+   "name": "Rukappu Hisoka",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6186/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16225.webp",
+   "name": "S.H.Figuarts Neferpitou",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16225/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥7,700",
+   "image": "pool/img/tamashii-16226.webp",
+   "name": "S.H.Figuarts Gon -Chimera Ant Arc-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16226/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  }
+ ]
+}

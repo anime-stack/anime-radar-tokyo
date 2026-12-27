@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "NARUTO · mascots to premium",
+ "title": "Naruto: ¥1,980 to ¥9,900",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "BY BUDGET",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,980–¥9,900"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥1,980",
+   "image": "pool/img/megahouse-6223.jpg",
+   "name": "Nyaruto! Ninpo Shrimp Tempura Jutsu mascots",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6223/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6227.jpg",
+   "name": "Look Up NARUTO Shippuden Iruka Umino",
+   "maker": "MegaHouse",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6227/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-6167.jpg",
+   "name": "Look Up NARUTO Shippuden Sasori (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6167/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16125.webp",
+   "name": "S.H.Figuarts Hashirama Senju -Edo Tensei-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16125/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  }
+ ]
+}

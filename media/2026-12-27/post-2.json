@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "ONE PIECE · mascots to premium",
+ "title": "One Piece: ¥1,980 to ¥19,800",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "BY BUDGET",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,980–¥19,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥2,970",
+   "image": "pool/img/megahouse-6127.jpg",
+   "name": "WALLSTAR Nami (Elbaph Arc)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6127/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,840",
+   "image": "pool/img/megahouse-6182.jpg",
+   "name": "Look Up ONE PIECE Koby",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6182/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥1,980",
+   "image": "pool/img/tamashii-16213.webp",
+   "name": "LUFFY's ONE PIECE Shinkansen -Setouchi Blue-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16213/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥19,800",
+   "image": "pool/img/megahouse-6008.jpg",
+   "name": "P.O.P LIMITED EDITION Bartolomeo (reissue)",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6008/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  }
+ ]
+}

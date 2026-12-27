@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "kicker": "NARUTO · Nyaruto cat mascots",
+ "title": "Naruto Goes Cute: Nyaruto",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,210–¥1,760"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥1,650",
+   "image": "pool/img/megahouse-6061.jpg",
+   "name": "Oyasumi Nyaruto! \"Akatsuki\" Part 1",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6061/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥1,650",
+   "image": "pool/img/megahobby-6112.jpg",
+   "name": "Oyasumi Nyaruto! (MEGA CAT PROJECT)",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6112/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥1,760",
+   "image": "pool/img/megahouse-6059.jpg",
+   "name": "Chime-Mega Series Naruto Mascot Collection",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6059/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥1,210",
+   "image": "pool/img/megahobby-6110.jpg",
+   "name": "Tobimas NARUTO Shippuden",
+   "maker": "MegaHouse",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6110/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  }
+ ]
+}

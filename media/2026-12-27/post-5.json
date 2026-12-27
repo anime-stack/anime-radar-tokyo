@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "DRAGON BALL Z · mascots to S.H.Figuarts",
+ "title": "Dragon Ball Z: ¥1,980 to ¥8,800",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "BY BUDGET",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,980–¥8,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥1,980",
+   "image": "pool/img/megahouse-6060.jpg",
+   "name": "Yura-Colle Dragon Ball Z Collection 01 mascots",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6060/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥6,600",
+   "image": "pool/img/tamashii-16082.webp",
+   "name": "S.H.Figuarts Chiaotzu (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16082/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16189.webp",
+   "name": "S.H.Figuarts Son Goku <Return to Earth>",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16189/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-16081.webp",
+   "name": "S.H.Figuarts Tien Shinhan (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16081/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  }
+ ]
+}
