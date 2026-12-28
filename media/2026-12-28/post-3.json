@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "kicker": "Jujutsu Kaisen · The King of Curses & the Strongest",
+ "title": "Jujutsu Kaisen: Gojo & Sukuna",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "COLLECTION",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Nov 2026–Mar 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,950–¥9,350"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-15888.webp",
+   "name": "S.H.Figuarts Sukuna",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15888/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥5,500",
+   "image": "pool/img/megahouse-4655.jpg",
+   "name": "Look Up Satoru Gojo (reissue)",
+   "maker": "MegaHouse",
+   "date": "2026-11",
+   "source_url": "https://www.megahobby.jp/products/item/4655/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Nov 2026"
+  },
+  {
+   "price": "¥4,950",
+   "image": "pool/img/megahouse-6011.jpg",
+   "name": "Nyan-tomo Big Jujutsu Nyanko (Gojo / Geto)",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥9,350",
+   "image": "pool/img/tamashii-15979.webp",
+   "name": "S.H.Figuarts Gojo -Jujutsu High- (reissue)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/15979/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  }
+ ]
+}

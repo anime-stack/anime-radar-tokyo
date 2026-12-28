@@ -1,0 +1,90 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "Chainsaw Man · Figuarts, Nendoroid & Reze Arc minis",
+ "title": "Chainsaw Man: Aki, Makima & more",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥9,900"
+  },
+  {
+   "label": "New items",
+   "value": "6"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥7,300",
+   "image": "pool/img/gsc-1141477.jpg",
+   "name": "Nendoroid Angel Devil",
+   "maker": "Good Smile Company",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141477",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥935",
+   "image": "pool/img/megahobby-6216.jpg",
+   "name": "Chokorin Collection Reze Arc",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6216/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥990",
+   "image": "pool/img/megahobby-6171.jpg",
+   "name": "Ochatomo Reze Arc BREAK TIME CAFE",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6171/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥7,700",
+   "image": "pool/img/tamashii-16241.webp",
+   "name": "S.H.Figuarts Chainsaw Man (Reze Arc)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16241/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16240.webp",
+   "name": "S.H.Figuarts Makima (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16240/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16239.webp",
+   "name": "S.H.Figuarts Aki Hayakawa (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16239/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  }
+ ]
+}

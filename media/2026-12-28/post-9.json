@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "NARUTO · Look Up 2027",
+ "title": "NARUTO Look Up: Neji, Lee & more",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620 each"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6068.jpg",
+   "name": "Look Up Neji Hyuga",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6068/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6069.jpg",
+   "name": "Look Up Rock Lee",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6069/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6121.jpg",
+   "name": "Look Up Shikamaru Nara (smiling)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6121/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-6228.jpg",
+   "name": "Look Up Kakashi Hatake ver.2",
+   "maker": "MegaHouse",
+   "date": "2027-07",
+   "source_url": "https://www.megahobby.jp/products/item/6228/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jul 2027"
+  }
+ ]
+}

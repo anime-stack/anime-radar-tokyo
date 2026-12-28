@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "kicker": "My Hero Academia · Figuarts sets & Look Up ponchos",
+ "title": "My Hero: AFO, Deku & Bakudog",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "NEW LINEUP",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,815–¥11,000"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥11,000",
+   "image": "pool/img/tamashii-16137.webp",
+   "name": "S.H.Figuarts All For One Final Battle Set",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-04",
+   "source_url": "https://tamashiiweb.com/item/16137/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥11,000",
+   "image": "pool/img/tamashii-16190.webp",
+   "name": "S.H.Figuarts Deku & Bakugo Childhood Set",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16190/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥1,815",
+   "image": "pool/img/megahouse-5950.jpg",
+   "name": "Look Up Poncho: Bakudog",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5950/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥1,815",
+   "image": "pool/img/megahouse-5951.jpg",
+   "name": "Look Up Poncho: Deku-sheep",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/5951/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ]
+}

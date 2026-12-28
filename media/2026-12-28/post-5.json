@@ -1,0 +1,90 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "Dragon Ball · Dec 2026 drops",
+ "title": "Dragon Ball: ¥2,200 to ¥4,620",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "BY BUDGET",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026"
+  },
+  {
+   "label": "Price range",
+   "value": "¥2,200–¥4,620"
+  },
+  {
+   "label": "Items",
+   "value": "6"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥2,200",
+   "image": "pool/img/tamashii-15828.webp",
+   "name": "CHANGEARTS Bulma's Motorcycle",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15828/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥2,200",
+   "image": "pool/img/tamashii-15829.webp",
+   "name": "CHANGEARTS Capsule House",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15829/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/tamashii-16173.webp",
+   "name": "S.H.Figuarts SS Goku -Battle Scarred Ed.-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/16173/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/tamashii-16174.webp",
+   "name": "S.H.Figuarts Ultimate Gohan -Battle Scarred-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/16174/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5869.jpg",
+   "name": "Look Up DAIMA SS Vegeta (Mini)",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5869/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5870.jpg",
+   "name": "Look Up DAIMA SS Goku (Mini)",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5870/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  }
+ ]
+}

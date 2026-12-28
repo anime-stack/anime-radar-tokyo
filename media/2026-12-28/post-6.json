@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "kicker": "ONE PIECE · mascots to Look Up",
+ "title": "One Piece: ¥1,320 to ¥4,620",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "BY BUDGET",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Feb 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,320–¥4,620"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥1,320",
+   "image": "pool/img/megahouse-6108.jpg",
+   "name": "RUBIK'S ID ONE PIECE",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6108/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥2,970",
+   "image": "pool/img/megahouse-6079.jpg",
+   "name": "WALLSTAR Luffy Gear 5",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6079/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-5875.jpg",
+   "name": "Look Up Buggy Childhood Ver.",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5875/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5827.jpg",
+   "name": "Look Up Perona",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  }
+ ]
+}

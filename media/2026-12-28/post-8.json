@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "kicker": "ONE PIECE × NBA · Dec 2026",
+ "title": "One Piece: NBA Luffy, Robin & Chopper",
+ "footer": "Japan retail price, tax incl.",
+ "stamp": "DEC 2026 DROPS",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥9,900"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-15799.webp",
+   "name": "S.H.Figuarts ×NBA Luffy · Warriors ver.",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15799/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-15800.webp",
+   "name": "S.H.Figuarts ×NBA Luffy · Bulls ver.",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15800/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥9,350",
+   "image": "pool/img/tamashii-15906.webp",
+   "name": "S.H.Figuarts Nico Robin -Enies Lobby-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15906/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/tamashii-15907.webp",
+   "name": "mofamofy Tony Tony Chopper",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15907/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  }
+ ]
+}
