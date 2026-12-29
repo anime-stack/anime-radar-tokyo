@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "ONE PIECE · MegaHouse Look Up",
+ "title": "One Piece: Ace, Shanks & Koby",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,180–¥4,840"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥4,180",
+   "image": "pool/img/megahouse-5828.jpg",
+   "name": "Look Up Portgas D. Ace",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5828/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahouse-5876.jpg",
+   "name": "Look Up Shanks (Childhood)",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5876/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahouse-5827.jpg",
+   "name": "Look Up Perona",
+   "maker": "MegaHouse",
+   "date": "2026-12",
+   "source_url": "https://www.megahobby.jp/products/item/5827/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,840",
+   "image": "pool/img/megahouse-6182.jpg",
+   "name": "Look Up Koby",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6182/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}

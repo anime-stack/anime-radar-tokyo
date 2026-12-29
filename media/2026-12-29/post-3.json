@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Jujutsu Kaisen · cute goods from ¥935",
+ "title": "Jujutsu Kaisen: Gojo Nyanko & more",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Jan–Apr 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥4,950"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥935",
+   "image": "pool/img/megahobby-5037.jpg",
+   "name": "Chokorin Collection vol.2 (blind box)",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/5037/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥1,672",
+   "image": "pool/img/sunrisepop-1147407.jpg",
+   "name": "PU Ball squeeze keychain (blind box)",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147407",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥2,156",
+   "image": "pool/img/sunrisepop-1147409.jpg",
+   "name": "Kogane Plushie keychain",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147409",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥4,950",
+   "image": "pool/img/megahouse-6011-gojo.jpg",
+   "name": "Big Jujutsu Nyanko Satoru Gojo",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  }
+ ]
+}

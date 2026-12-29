@@ -1,0 +1,80 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "ONE PIECE Elbaph Arc · GIANT BOOST!!! · ¥800/draw",
+ "title": "One Piece Kuji: Gear 5 & Loki",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Late Apr 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-onep108-A.webp",
+   "name": "Monkey D. Luffy Gear 5 Elbaph MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Luffy Gear 5",
+   "sub": "MASTERLISE EXPIECE · ~12 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-onep108-B.webp",
+   "name": "Loki MASTERLISE EXTRA",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Loki",
+   "sub": "MASTERLISE EXTRA · ~25 cm"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-onep108-E.webp",
+   "name": "Hajrudin Childhood Figure",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "label": "Hajrudin",
+   "sub": "Childhood figure · ~7.5 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-onep108-LastOne.webp",
+   "name": "St. Shamrock & Cerberus Revible Moment (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-04",
+   "source_url": "https://1kuji.com/products/onep108",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Shamrock & Cerberus",
+   "sub": "Revible Moment · ~17–20 cm"
+  }
+ ]
+}

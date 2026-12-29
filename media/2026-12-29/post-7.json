@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Dragon Ball DRAGON OMNIBUS · ¥800/draw",
+ "title": "DB Kuji: Goku, Frieza & more",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "May 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Last One",
+   "value": "Goku & Gohan set"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-db_do2-A.webp",
+   "name": "Son Goku MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Son Goku",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-db_do2-C.webp",
+   "name": "Piccolo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Piccolo",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-db_do2-D.webp",
+   "name": "Frieza MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Frieza",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-db_do2-LastOne.webp",
+   "name": "Son Goku & Son Gohan MASTERLISE PLUS (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/db_do2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Goku & Gohan",
+   "sub": "MASTERLISE PLUS · 2-figure set"
+  }
+ ]
+}
