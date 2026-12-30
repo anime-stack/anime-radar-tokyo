@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "FROM ¥880",
+ "kicker": "Chainsaw Man · blind boxes to a Denji figure",
+ "title": "Chainsaw Man: ¥880 to ¥4,620",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Apr–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥4,620"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥880",
+   "image": "pool/img/megahobby-6172.jpg",
+   "name": "Irusta Reze Arc (blind box)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6172/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥935",
+   "image": "pool/img/megahobby-6216.jpg",
+   "name": "Chokorin Collection Reze Arc (blind box)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6216/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥990",
+   "image": "pool/img/megahobby-6171.jpg",
+   "name": "Ochatomo BREAK TIME CAFE Reze Arc (blind box)",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6171/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6005.jpg",
+   "name": "Rukappu Denji (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6005/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  }
+ ]
+}

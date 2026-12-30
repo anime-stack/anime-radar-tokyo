@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Dragon Ball · S.H.Figuarts Z Warriors",
+ "title": "DB Figuarts: Piccolo, Tien & more",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,400–¥8,800"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥4,400",
+   "image": "pool/img/tamashii-16174.webp",
+   "name": "S.H.Figuarts Ultimate Gohan -SUPER HERO- Battle Scarred Edition",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/16174/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-16081.webp",
+   "name": "S.H.Figuarts Tien Shinhan (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-05",
+   "source_url": "https://tamashiiweb.com/item/16081/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16080.webp",
+   "name": "S.H.Figuarts Yamcha (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16080/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16221.webp",
+   "name": "S.H.Figuarts Piccolo (Z Warriors)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16221/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  }
+ ]
+}

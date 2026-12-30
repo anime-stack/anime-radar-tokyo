@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "SMALL GOODS",
+ "kicker": "Jujutsu Kaisen · all under ¥2,200",
+ "title": "JJK: Kogane & Mini Mascots",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Apr 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥935–¥2,156"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥935",
+   "image": "pool/img/megahobby-5037.jpg",
+   "name": "Chokorin Collection Vol.2 (blind box, re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/5037/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥1,210",
+   "image": "pool/img/megahouse-6057.jpg",
+   "name": "Tobimas Window Mascots",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6057/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥1,672",
+   "image": "pool/img/sunrisepop-1147407.jpg",
+   "name": "PU Ball Blind Box (squeeze keychain)",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147407",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥2,156",
+   "image": "pool/img/sunrisepop-1147409.jpg",
+   "name": "Kogane Plushie (keychain, ~13 cm)",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147409",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Jujutsu Kaisen · from candy figures to a Sukuna Figuarts",
+ "title": "Jujutsu Kaisen: Sukuna & Kogane",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥825–¥8,250"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥8,250",
+   "image": "pool/img/tamashii-15888.webp",
+   "name": "S.H.Figuarts Sukuna",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2026-12",
+   "source_url": "https://tamashiiweb.com/item/15888/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥4,950",
+   "image": "pool/img/megahouse-6011.jpg",
+   "name": "Nyan-tomo Big Jujutsu Nyanko Soft Vinyl Figure",
+   "maker": "MegaHouse",
+   "date": "2027-01",
+   "source_url": "https://www.megahobby.jp/products/item/6011/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jan 2027"
+  },
+  {
+   "price": "¥3,355",
+   "image": "pool/img/sunrisepop-1147410.jpg",
+   "name": "Kogane Night Light",
+   "maker": "SUNRISEPOP",
+   "date": "2027-03",
+   "source_url": "https://www.goodsmile.com/en/product/1147410",
+   "image_license": "official",
+   "credit": "SUNRISEPOP / Good Smile Company",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥825",
+   "image": "pool/img/megahouse-6220.jpg",
+   "name": "Colorful Clear Candy Figures Jujutsu Kaisen",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6220/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}
