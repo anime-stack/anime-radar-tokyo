@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "My Hero Academia · Encounter with the Villains · ¥800/draw",
+ "title": "My Hero Kuji: Shigaraki & Villains",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "May 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Store sales"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-myhero50-A.webp",
+   "name": "Tomura Shigaraki MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/myhero50",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Tomura Shigaraki",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-myhero50-C.webp",
+   "name": "Kurogiri MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/myhero50",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Kurogiri",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-myhero50-D.webp",
+   "name": "Izuku Midoriya MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/myhero50",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Izuku Midoriya",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-myhero50-E.webp",
+   "name": "Katsuki Bakugo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/myhero50",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "label": "Katsuki Bakugo",
+   "sub": "MASTERLISE"
+  }
+ ]
+}

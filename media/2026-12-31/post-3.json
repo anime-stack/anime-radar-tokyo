@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "list",
+ "stamp": "FROM ¥4,620",
+ "kicker": "Chainsaw Man · Reze Arc Rukappu to Makima Nendoroid Doll",
+ "title": "Chainsaw Man: ¥4,620 to ¥9,800",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥4,620–¥9,800"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6004.jpg",
+   "name": "Rukappu Chainsaw Man The Movie: Reze Arc Reze",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6004/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16240.webp",
+   "name": "S.H.Figuarts Makima (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16240/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16242.webp",
+   "name": "S.H.Figuarts Power (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16242/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "price": "¥9,800",
+   "image": "pool/img/gsc-1142519.jpg",
+   "name": "Nendoroid Doll Makima",
+   "maker": "Good Smile Company",
+   "date": "2027-02",
+   "source_url": "https://www.goodsmile.com/en/product/1142519",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Feb 2027"
+  }
+ ]
+}

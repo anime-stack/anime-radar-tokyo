@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "ONE PIECE · WALLSTAR to P.O.P statues",
+ "title": "One Piece: Nami, Loki & more",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Sep 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥2,970–¥55,000"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥2,970",
+   "image": "pool/img/megahouse-6127.jpg",
+   "name": "WALLSTAR ONE PIECE Nami (Elbaph Arc)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6127/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥19,800",
+   "image": "pool/img/megahouse-6008.jpg",
+   "name": "P.O.P LIMITED EDITION Bartolomeo (reissue)",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6008/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥19,800",
+   "image": "pool/img/megahouse-5852.jpg",
+   "name": "P.O.P \"Elevated Boost\" Nami",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/5852/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥55,000",
+   "image": "pool/img/megahouse-6156.jpg",
+   "name": "P.O.P \"ELB-MAXIMUM\" Loki",
+   "maker": "MegaHouse",
+   "date": "2027-09",
+   "source_url": "https://www.megahobby.jp/products/item/6156/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Sep 2027"
+  }
+ ]
+}

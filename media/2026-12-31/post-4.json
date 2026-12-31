@@ -1,0 +1,80 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "ONE PIECE Memory of Heroines · Royal Princess · ¥790/draw",
+ "title": "One Piece Kuji: Rebecca & Shirahoshi",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 5, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Online + shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-onep107-B.webp",
+   "name": "Rebecca MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Rebecca",
+   "sub": "MASTERLISE EXPIECE · ~21 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-onep107-C.webp",
+   "name": "Vinsmoke Reiju MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Vinsmoke Reiju",
+   "sub": "MASTERLISE EXPIECE · ~21 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-onep107-D.webp",
+   "name": "Jewelry Bonney MASTERLISE EXPIECE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Jewelry Bonney",
+   "sub": "MASTERLISE EXPIECE · ~10 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-onep107-LastOne.webp",
+   "name": "Shirahoshi MASTERLISE EXTRA (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/onep107",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Shirahoshi",
+   "sub": "MASTERLISE EXTRA · ~22 cm"
+  }
+ ]
+}

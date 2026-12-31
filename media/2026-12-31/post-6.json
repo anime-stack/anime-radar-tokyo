@@ -1,0 +1,68 @@
+{
+ "pillar": "value",
+ "format": "lineup",
+ "stamp": "FROM ¥880",
+ "kicker": "My Hero Academia · tiny goods to a Bakugo S.H.Figuarts",
+ "title": "My Hero: ¥880 to ¥9,900",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Feb–Jun 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥9,900"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥880",
+   "image": "pool/img/megahouse-6113.jpg",
+   "name": "Miniature Collection My Hero Academia Look Up",
+   "maker": "MegaHouse",
+   "date": "2027-02",
+   "source_url": "https://www.megahobby.jp/products/item/6113/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Feb 2027"
+  },
+  {
+   "price": "¥990",
+   "image": "pool/img/megahouse-6010.jpg",
+   "name": "Hitoyasumi Tea Time My Hero Academia cup-edge figure",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6010/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥1,760",
+   "image": "pool/img/megahouse-6062.jpg",
+   "name": "Oyasumi Hero Academia Nyanko",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6062/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥9,900",
+   "image": "pool/img/tamashii-16312.webp",
+   "name": "S.H.Figuarts Katsuki Bakugo -PLUS ULTRA-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-06",
+   "source_url": "https://tamashiiweb.com/item/16312/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jun 2027"
+  }
+ ]
+}
