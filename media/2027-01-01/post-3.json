@@ -1,0 +1,80 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Demon Slayer · Demon Siblings · ¥850/draw",
+ "title": "Demon Slayer Kuji: Tengen & Daki",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Dec 21, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Online + official shops"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-kimetsu31-A.webp",
+   "name": "Tengen Uzui MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Tengen Uzui",
+   "sub": "MASTERLISE · ~26 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-kimetsu31-B.webp",
+   "name": "Gyutaro MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Gyutaro",
+   "sub": "MASTERLISE · ~19 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-kimetsu31-D.webp",
+   "name": "Big Metallic Sheet",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Big Metallic Sheet",
+   "sub": "B3 size"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-kimetsu31-LastOne.webp",
+   "name": "Daki MASTERLISE (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/kimetsu31",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Daki",
+   "sub": "MASTERLISE · ~24 cm"
+  }
+ ]
+}

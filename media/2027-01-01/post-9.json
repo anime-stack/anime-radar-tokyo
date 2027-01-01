@@ -1,0 +1,76 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "NARUTO Shippuden · ¥800/draw",
+ "title": "NARUTO Kuji: Sasuke & Itachi",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 27, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-naruto12-A.webp",
+   "name": "Sasuke Uchiha (Chidori ver.) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Sasuke Uchiha",
+   "sub": "Chidori ver. · MASTERLISE"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-naruto12-B.webp",
+   "name": "Itachi Uchiha MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Itachi Uchiha",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-naruto12-D.webp",
+   "name": "Sasuke Uchiha (Curse Mark Stage 2) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Sasuke Uchiha",
+   "sub": "Curse Mark Stage 2 · MASTERLISE"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-naruto12-LastOne.webp",
+   "name": "Susanoo (Itachi ver.) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/naruto12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Itachi's Susanoo",
+   "sub": "MASTERLISE"
+  }
+ ]
+}

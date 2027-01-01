@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "My Hero Academia · Sports Festival · ¥790/draw",
+ "title": "My Hero Kuji: Bakugo & Endeavor",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 13, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥790/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Lawson + other stores"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-myhero49-A.webp",
+   "name": "Katsuki Bakugo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Katsuki Bakugo",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-myhero49-B.webp",
+   "name": "Fumikage Tokoyami MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Fumikage Tokoyami",
+   "sub": "MASTERLISE · ~22 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-myhero49-D.webp",
+   "name": "Endeavor MASTERLISE EXTRA",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Endeavor",
+   "sub": "MASTERLISE EXTRA · ~29 cm"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-myhero49-E.webp",
+   "name": "Shoto: Origin MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/myhero49",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "label": "Shoto: Origin",
+   "sub": "MASTERLISE · ~11 cm"
+  }
+ ]
+}
