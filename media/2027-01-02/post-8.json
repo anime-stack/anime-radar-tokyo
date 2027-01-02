@@ -1,0 +1,68 @@
+{
+ "pillar": "discover",
+ "format": "list",
+ "stamp": "COLLECTION",
+ "kicker": "ONE PIECE · big statement pieces from ¥19,800",
+ "title": "ONE PIECE Grails: ¥19,800+",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar 2027 – May 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥19,800–¥27,500"
+  },
+  {
+   "label": "Items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥27,500",
+   "image": "pool/img/megahouse-6052.jpg",
+   "name": "P.O.P SA-MAXIMUM Luffy Gear 4 10th LIMITED",
+   "maker": "MegaHouse",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6052/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥22,000",
+   "image": "pool/img/megahouse-6050.jpg",
+   "name": "P.O.P Elevated Boost Gunko (Holy Knights)",
+   "maker": "MegaHouse",
+   "date": "2027-03",
+   "source_url": "https://www.megahobby.jp/products/item/6050/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥19,800",
+   "image": "pool/img/megahouse-5852.jpg",
+   "name": "P.O.P \"Elevated Boost\" Nami",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/5852/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  },
+  {
+   "price": "¥22,000",
+   "image": "pool/img/megahouse-6126.jpg",
+   "name": "ONE PIECE \"Whitebeard\" Edward Newgate Ver.1.5 (Variable Action Heroes)",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6126/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

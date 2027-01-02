@@ -1,0 +1,90 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "Chainsaw Man · Nendoroid, Figuarts & Rukappu",
+ "title": "Chainsaw Man: ¥880 to ¥11,000",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Dec 2026 – Aug 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥880–¥11,000"
+  },
+  {
+   "label": "New items",
+   "value": "6"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥9,800",
+   "image": "pool/img/gsc-1141783.jpg",
+   "name": "Nendoroid Doll Reze",
+   "maker": "Good Smile Company",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/1141783",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥11,000",
+   "image": "pool/img/gsc-11572.jpg",
+   "name": "Nendoroid Doll Denji (rerelease)",
+   "maker": "Good Smile Company",
+   "date": "2026-12",
+   "source_url": "https://www.goodsmile.com/en/product/11572",
+   "image_license": "official",
+   "credit": "Good Smile Company",
+   "badge": "Dec 2026"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16238.webp",
+   "name": "S.H.Figuarts Denji (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16238/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥8,800",
+   "image": "pool/img/tamashii-16242.webp",
+   "name": "S.H.Figuarts Power (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-08",
+   "source_url": "https://tamashiiweb.com/item/16242/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Aug 2027"
+  },
+  {
+   "price": "¥4,620",
+   "image": "pool/img/megahobby-6005.jpg",
+   "name": "Rukappu Denji (re-release)",
+   "maker": "MegaHouse",
+   "date": "2027-04",
+   "source_url": "https://www.megahobby.jp/products/item/6005/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Apr 2027"
+  },
+  {
+   "price": "¥880",
+   "image": "pool/img/megahobby-6172.jpg",
+   "name": "Irusta Reze Arc collectible",
+   "maker": "MegaHouse",
+   "date": "2027-05",
+   "source_url": "https://www.megahobby.jp/products/item/6172/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "May 2027"
+  }
+ ]
+}

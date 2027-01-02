@@ -1,0 +1,76 @@
+{
+ "pillar": "value",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "My Hero Academia Their Stories · ¥850/draw",
+ "title": "My Hero Kuji: Tsuyu, Toru & Toga",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Nov 30, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-myhero48-B.webp",
+   "name": "Tsuyu Asui MASTERLISE (B Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Tsuyu Asui",
+   "sub": "MASTERLISE · ~21 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-myhero48-C.webp",
+   "name": "Toru Hagakure MASTERLISE (C Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Toru Hagakure",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-myhero48-D.webp",
+   "name": "Nejire Hado MASTERLISE (D Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Nejire Hado",
+   "sub": "MASTERLISE · ~23 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-myhero48-LastOne.webp",
+   "name": "Himiko Toga MASTERLISE (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-11",
+   "source_url": "https://1kuji.com/products/myhero48",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Himiko Toga",
+   "sub": "MASTERLISE · ~23 cm"
+  }
+ ]
+}

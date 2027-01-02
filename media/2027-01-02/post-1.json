@@ -1,0 +1,102 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Pokémon 30th Anniversary vol.2 · ¥750/draw",
+ "title": "Pokémon Kuji: Plush & Pikachu",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Started",
+   "value": "Dec 25, 2026"
+  },
+  {
+   "label": "Price",
+   "value": "¥750/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "6 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/kuji-pk30th_2-a.webp",
+   "name": "30th Anniversary Acrylic Perpetual Calendar",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Anniversary calendar",
+   "sub": "Acrylic perpetual calendar · 20 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/kuji-pk30th_2-b.webp",
+   "name": "Pikachu (Female) 30th Anniversary Plate",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Pikachu (Female)",
+   "sub": "Anniversary plate · 19 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/kuji-pk30th_2-c.webp",
+   "name": "Unova Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Unova starters",
+   "sub": "Plush trio · 13–17 cm"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/kuji-pk30th_2-e.webp",
+   "name": "Alola Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "label": "Alola starters",
+   "sub": "Plush trio · 13 cm"
+  },
+  {
+   "price": "G Prize",
+   "image": "pool/img/kuji-pk30th_2-g.webp",
+   "name": "Paldea Starter Trio Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "G",
+   "label": "Paldea starters",
+   "sub": "Plush trio · 14 cm"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/kuji-pk30th_2-lastone.webp",
+   "name": "Pikachu (Female) 30th Anniversary Plush",
+   "maker": "BANDAI SPIRITS",
+   "date": "2026-12",
+   "source_url": "https://1kuji.com/products/pk30th_2-2",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Pikachu (Female)",
+   "sub": "Giant plush · 50 cm"
+  }
+ ]
+}

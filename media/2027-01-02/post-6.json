@@ -1,0 +1,102 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "HUNTER×HUNTER Phantom Troupe · ¥850/draw",
+ "title": "HxH Kuji: Chrollo, Hisoka & more",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Mar 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "6 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/kuji-hxh12-a.webp",
+   "name": "Ichiban Kuji HUNTER×HUNTER Phantom Troupe ① A Prize Chrollo MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Chrollo Lucilfer",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/kuji-hxh12-c.webp",
+   "name": "Ichiban Kuji HUNTER×HUNTER Phantom Troupe ① C Prize Uvogin MASTERLISE EXTRA",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Uvogin",
+   "sub": "MASTERLISE EXTRA"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/kuji-hxh12-d.webp",
+   "name": "Ichiban Kuji HUNTER×HUNTER Phantom Troupe ① D Prize Machi MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Machi",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/kuji-hxh12-e.webp",
+   "name": "Ichiban Kuji HUNTER×HUNTER Phantom Troupe ① E Prize Pakunoda MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "label": "Pakunoda",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "F Prize",
+   "image": "pool/img/kuji-hxh12-f.webp",
+   "name": "Ichiban Kuji HUNTER×HUNTER Phantom Troupe ① F Prize Kortopi MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "F",
+   "label": "Kortopi",
+   "sub": "Prize figure"
+  },
+  {
+   "price": "G Prize",
+   "image": "pool/img/kuji-hxh12-g.webp",
+   "name": "Ichiban Kuji HUNTER×HUNTER Phantom Troupe ① G Prize Hisoka MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-03",
+   "source_url": "https://1kuji.com/products/hxh12",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "G",
+   "label": "Hisoka",
+   "sub": "MASTERLISE"
+  }
+ ]
+}

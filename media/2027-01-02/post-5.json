@@ -1,0 +1,76 @@
+{
+ "pillar": "discover",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "JoJo Golden Wind STAND RUSH! · ¥850/draw",
+ "title": "JoJo Kuji: Giorno & Gold Experience",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "May 1, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥850/draw"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-jojo_27-A.webp",
+   "name": "Giorno Giovanna MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Giorno Giovanna",
+   "sub": "MASTERLISE · ~24 cm"
+  },
+  {
+   "price": "B Prize",
+   "image": "pool/img/1kuji-jojo_27-B.webp",
+   "name": "Gold Experience Requiem (G.E.R.) MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "B",
+   "label": "Gold Experience Requiem",
+   "sub": "MASTERLISE · ~24 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-jojo_27-C.webp",
+   "name": "Bruno Bucciarati MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Bruno Bucciarati",
+   "sub": "MASTERLISE · ~20 cm"
+  },
+  {
+   "price": "D Prize",
+   "image": "pool/img/1kuji-jojo_27-D.webp",
+   "name": "Sticky Fingers MASTERLISE",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-05",
+   "source_url": "https://1kuji.com/products/jojo_27",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "D",
+   "label": "Sticky Fingers",
+   "sub": "MASTERLISE · ~23 cm"
+  }
+ ]
+}

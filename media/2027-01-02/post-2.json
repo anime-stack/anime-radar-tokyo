@@ -1,0 +1,68 @@
+{
+ "pillar": "drops",
+ "format": "lineup",
+ "stamp": "NEW LINEUP",
+ "kicker": "NARUTO Shippuden · Figuarts ZERO, ramen set & Nyaruto",
+ "title": "NARUTO: Naruto, Ramen & Nyaruto",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Release",
+   "value": "Mar 2027 – Jul 2027"
+  },
+  {
+   "label": "Price range",
+   "value": "¥1,980–¥11,000"
+  },
+  {
+   "label": "New items",
+   "value": "4"
+  }
+ ],
+ "items": [
+  {
+   "price": "¥11,000",
+   "image": "pool/img/tamashii-16036.webp",
+   "name": "Figuarts ZERO Naruto Uzumaki -NARUTO 72 series-",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-03",
+   "source_url": "https://tamashiiweb.com/item/16036/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Mar 2027"
+  },
+  {
+   "price": "¥6,600",
+   "image": "pool/img/tamashii-16243.webp",
+   "name": "S.H.Figuarts Ichiraku Ramen Set (re-release)",
+   "maker": "BANDAI SPIRITS (TAMASHII NATIONS)",
+   "date": "2027-07",
+   "source_url": "https://tamashiiweb.com/item/16243/",
+   "image_license": "official",
+   "credit": "TAMASHII NATIONS",
+   "badge": "Jul 2027"
+  },
+  {
+   "price": "¥4,400",
+   "image": "pool/img/megahobby-6162.jpg",
+   "name": "MEGA CAT PROJECT Nyan-tomo Big Nyaruto!",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6162/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  },
+  {
+   "price": "¥1,980",
+   "image": "pool/img/megahouse-6223.jpg",
+   "name": "Nyaruto! Ninpo Shrimp Tempura Jutsu mascots",
+   "maker": "MegaHouse",
+   "date": "2027-06",
+   "source_url": "https://www.megahobby.jp/products/item/6223/",
+   "image_license": "official",
+   "credit": "MegaHouse",
+   "badge": "Jun 2027"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "pillar": "drops",
+ "format": "kuji",
+ "stamp": "ICHIBAN KUJI",
+ "kicker": "Dragon Ball DRAGON OMNIBUS Battle of Gods · ¥800/draw",
+ "title": "DB Kuji: Goku, Whis & Gotenks",
+ "footer": "Japan retail price, tax incl.",
+ "facts": [
+  {
+   "label": "Starts",
+   "value": "Feb 6, 2027"
+  },
+  {
+   "label": "Price",
+   "value": "¥800/draw"
+  },
+  {
+   "label": "Where",
+   "value": "Lawson & more"
+  },
+  {
+   "label": "Prizes",
+   "value": "4 shown"
+  }
+ ],
+ "items": [
+  {
+   "price": "A Prize",
+   "image": "pool/img/1kuji-db_do-A.webp",
+   "name": "Super Saiyan God Son Goku MASTERLISE (A Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "A",
+   "label": "Super Saiyan God Goku",
+   "sub": "MASTERLISE · ~25 cm"
+  },
+  {
+   "price": "C Prize",
+   "image": "pool/img/1kuji-db_do-C.webp",
+   "name": "Whis MASTERLISE (C Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "C",
+   "label": "Whis",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "E Prize",
+   "image": "pool/img/1kuji-db_do-E.webp",
+   "name": "Super Saiyan 3 Gotenks MASTERLISE (E Prize)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "E",
+   "label": "SS3 Gotenks",
+   "sub": "MASTERLISE"
+  },
+  {
+   "price": "Last One",
+   "image": "pool/img/1kuji-db_do-LastOne.webp",
+   "name": "Father-Son Kamehameha MASTERLISE PLUS (Last One)",
+   "maker": "BANDAI SPIRITS",
+   "date": "2027-02",
+   "source_url": "https://1kuji.com/products/db_do",
+   "image_license": "official",
+   "credit": "BANDAI SPIRITS",
+   "prize": "Last One",
+   "label": "Goku & Gohan",
+   "sub": "Kamehameha · MASTERLISE PLUS"
+  }
+ ]
+}
